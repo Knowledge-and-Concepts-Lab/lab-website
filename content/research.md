@@ -29,22 +29,15 @@ the goal of research in semantic cognition.
 
 In the Knowledge and Concepts Lab we are developing a computational framework for understanding human semantic
 cognition, and bringing it to bear on conceptual development, adult conceptual abilities, and impaired semantic
-cognition in patients with neurological disease. In agreement with many others, we suggest that semantic knowledge
-arises from the interactive activation of modality-specific representations of perceptual attributes such as shape,
-colour, patterns of movement and word sounds. A novel and key aspect of our theory is the proposal that these
+abilities in patients with neurological disease. In agreement with many others, we suggest that semantic knowledge
+arises from the interactive activation of modality-specific representations of perceptual, motor, linguistic, and affective properties distributed throughout cortex. We further propose that
 modality-specific representations communicate with one another through a common set of distributed, amodal
-representations. These representations (a) capture conceptual similarity structure and so promote semantic
-generalization and induction, (b) are sensitive to context, and (c) are coded in the anterior temporal lobes. The
-theory specifies that these intermediating representations are acquired through experience. Much of our work has
-used computer simulations to show how domain-general learning mechanisms can explain puzzling phenomena in semantic
-cognition. Much of this work is described in the book
-[*Semantic Cognition: A Parallel Distributed Processing Approach*](https://mitpress.mit.edu/9780262681575/semantic-cognition/)
-(MIT Press, 2004).
+representations in the anterior temporal lobes that express conceptual similarity structure and so promote semantic
+generalization and induction. This system of semantic representations influences and is influenced by a system of control which ensures that representational structure and retrieved information is suited to the immediate task at hand.
 
 Current work in the lab addresses empirical and computational puzzles arising from the basic theory, using neural
 network models, functional and intracranial brain imaging, behavioural studies with healthy, developing and
-brain-injured people, and comparisons between human concepts and those learned by artificial neural networks,
-including large language models.
+brain-injured people, and comparisons between human behavior and contemporary artificial intelligence.
 
 ## Selected publications
 
