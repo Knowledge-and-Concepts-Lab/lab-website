@@ -1,0 +1,30 @@
+{{ define "main" }}
+<article class="wrap page">
+  <header class="page-header">
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.lede }}<p class="lede">{{ . | markdownify }}</p>{{ end }}
+  </header>
+  {{ partial "legacy-note.html" . }}
+  <div class="prose">{{ .Content }}</div>
+  {{ if eq .Section "news" }}
+    <ul class="news-full">
+      {{ range .Pages.ByDate.Reverse }}
+        <li>
+          <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>
+          <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+          <p>{{ .Summary | plainify | truncate 240 }}</p>
+        </li>
+      {{ end }}
+    </ul>
+  {{ else }}
+    {{ $series := .Params.series }}
+    {{ with .Pages.ByWeight }}
+      <h2>{{ if $series }}Tutorials in this series{{ else }}In this section{{ end }}</h2>
+      {{ if $series }}<ol class="resource-list series-list">{{ else }}<ul class="resource-list">{{ end }}
+        {{ range . }}<li><a class="resource-name" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ if and .Params.legacy (not $series) }} <span class="tag">legacy</span>{{ end }}</li>{{ end }}
+      {{ if $series }}</ol>{{ else }}</ul>{{ end }}
+      {{ if $series }}<p class="crumb"><a href="{{ "resources/" | relURL }}">← All resources</a></p>{{ end }}
+    {{ end }}
+  {{ end }}
+</article>
+{{ end }}

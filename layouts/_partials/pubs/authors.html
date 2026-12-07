@@ -1,0 +1,27 @@
+{{/* "Last, Given and Last, Given" -> "Last, G., Last, G., & Last, G." with lab members bolded */}}
+{{ $lab := slice }}
+{{ range hugo.Data.people.groups }}{{ range .members }}{{ with .bib }}{{ $lab = $lab | append . }}{{ end }}{{ end }}{{ end }}
+{{ range hugo.Data.people.alumni }}{{ with .bib }}{{ $lab = $lab | append . }}{{ end }}{{ end }}
+{{ range hugo.Data.people.cosupervised }}{{ with .bib }}{{ $lab = $lab | append . }}{{ end }}{{ end }}
+{{ $fmt := slice }}
+{{ range split . " and " }}
+  {{ $n := strings.TrimSpace . }}
+  {{ if eq $n "others" }}
+    {{ $fmt = $fmt | append "et al." }}
+  {{ else }}
+    {{ $parts := split $n ", " }}
+    {{ $s := $n }}
+    {{ if ge (len $parts) 2 }}
+      {{ $inits := slice }}
+      {{ range findRESubmatch `(?:^|[\s\-.])(\p{Lu})` (index $parts 1) }}{{ $inits = $inits | append (printf "%s." (index . 1)) }}{{ end }}
+      {{ $s = printf "%s, %s" (index $parts 0) (delimit $inits " ") }}
+    {{ end }}
+    {{ $isLab := false }}
+    {{ range $lab }}{{ if hasPrefix $s . }}{{ $isLab = true }}{{ end }}{{ end }}
+    {{ if $isLab }}{{ $s = printf "<strong>%s</strong>" (htmlEscape $s) }}{{ else }}{{ $s = htmlEscape $s }}{{ end }}
+    {{ $fmt = $fmt | append $s }}
+  {{ end }}
+{{ end }}
+{{ $res := "" }}
+{{ if eq (len $fmt) 1 }}{{ $res = index $fmt 0 }}{{ else }}{{ $res = delimit $fmt ", " ", &amp; " }}{{ end }}
+{{ return (safeHTML $res) }}

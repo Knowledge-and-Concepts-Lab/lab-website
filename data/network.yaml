@@ -1,0 +1,65 @@
+# Collaborators and affiliate labs, grouped by institution (shown on /network/).
+# Fields: name, unit (department or centre, optional), url (profile or lab page, optional).
+institutions:
+  - name: University of Wisconsin–Madison
+    place: Madison, WI, USA
+    url: https://www.wisc.edu/
+    people:
+      - { name: Martha Alibali, unit: Psychology }
+      - { name: Chuck Kalish, unit: "Educational Psychology, Emeritus" }
+      - { name: Rob Nowak, unit: Electrical and Computer Engineering, url: "https://nowak.ece.wisc.edu/" }
+      - { name: Karen Schloss, unit: Psychology and Wisconsin Institute for Discovery, url: "https://schlosslab.discovery.wisc.edu/" }
+      - { name: Mark Seidenberg, unit: "Psychology, Emeritus" }
+      - { name: Dhavan Shah, unit: Center for Mass Communication Research, url: "https://dshah.sjmc.wisc.edu/" }
+      - { name: Sijia Yang, unit: School of Journalism and Mass Communication, url: "https://sjmc.wisc.edu/news/staff/yang-sijia/" }
+      - { name: Jerry (Xiaojin) Zhu, unit: Computer Sciences, url: "https://pages.cs.wisc.edu/~jerryzhu/" }
+
+  - name: MRC Cognition and Brain Sciences Unit, University of Cambridge
+    place: Cambridge, UK
+    url: https://www.mrc-cbu.cam.ac.uk/
+    people:
+      - { name: Matthew A. Lambon Ralph, unit: Unit Director, url: "https://www.mrc-cbu.cam.ac.uk/people/matt.lambon-ralph/" }
+      - { name: Ajay Halai, url: "https://www.mrc-cbu.cam.ac.uk/people/ajay.halai/" }
+      - { name: Olaf Hauk, url: "https://www.mrc-cbu.cam.ac.uk/people/olaf.hauk/" }
+      - { name: Gina Humphreys, url: "https://www.mrc-cbu.cam.ac.uk/people/gina.humphreys/" }
+      - { name: Karalyn Patterson, unit: Emeritus, url: "https://www.mrc-cbu.cam.ac.uk/people/karalyn.patterson/" }
+
+  - name: Princeton Neuroscience Institute, Princeton University
+    place: Princeton, NJ, USA
+    url: https://pni.princeton.edu/
+    people:
+      - { name: Jonathan Cohen, url: "https://pni.princeton.edu/people/jonathan-cohen" }
+      - { name: Ken Norman, url: "https://compmem.princeton.edu/" }
+
+  - name: Stanford University
+    place: Stanford, CA, USA
+    url: https://www.stanford.edu/
+    people:
+      - { name: Judith Fan, unit: Psychology, url: "https://psychology.stanford.edu/people/judith-ellen-fan" }
+      - { name: Robert Hawkins, unit: Linguistics, url: "https://rdhawkins.com/" }
+      - { name: Jay McClelland, unit: Psychology, url: "https://psychology.stanford.edu/people/jay-mcclelland" }
+
+  - name: University of York
+    place: York, UK
+    url: https://www.york.ac.uk/psychology/
+    people:
+      - { name: Beth Jefferies, unit: Psychology, url: "https://www.york.ac.uk/psychology/people/academicstaff/ej514/" }
+      - { name: Rebecca Jackson, unit: Psychology, url: "https://www.york.ac.uk/psychology/people/academicstaff/jackson,-becky/" }
+
+  - name: University of Edinburgh
+    place: Edinburgh, UK
+    url: https://www.ed.ac.uk/
+    people:
+      - { name: Paul Hoffman, unit: Psychology, url: "https://edwebprofiles.ed.ac.uk/profile/paul-hoffman" }
+
+  - name: University of Pennsylvania
+    place: Philadelphia, PA, USA
+    url: https://www.upenn.edu/
+    people:
+      - { name: Anna Schapiro, unit: Psychology, url: "https://schapirolab.org/" }
+
+  - name: Louisiana State University
+    place: Baton Rouge, LA, USA
+    url: https://www.lsu.edu/
+    people:
+      - { name: Christopher Cox, unit: Psychology, url: "https://lsu.edu/hss/psychology/faculty/cognitive/cox.php" }

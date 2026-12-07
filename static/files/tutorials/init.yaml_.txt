@@ -1,0 +1,14 @@
+app_id: PoolBasedTripletMDS
+args:
+  alg_list:
+    - {alg_id: RandomSampling, alg_label: RAND, test_alg_label: Test}
+  algorithm_management_settings:
+    mode: fixed_proportions
+    params:
+    - {alg_label: RAND, proportion: 1}
+  d: 2
+  num_tries: 100
+  debrief: "Thank you for completing the experiment! Please copy and paste the numeric code below the words User ID: into the COMPLETION CODE box in the main study browser tab. LEAVE THIS TAB OPEN while you complete the other experiments."
+  failure_probability: 0.01
+  instructions: "Choose the item most similar to the target!"
+  participant_to_algorithm_management: one_to_many

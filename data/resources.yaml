@@ -1,0 +1,75 @@
+software:
+  - name: tripletTools
+    url: https://github.com/Knowledge-and-Concepts-Lab/tripletTools
+    description: R functions for analysing triplet (triadic comparison) similarity judgements.
+  - name: Triplet experiment template
+    url: https://github.com/Knowledge-and-Concepts-Lab/triplet_experiment_template
+    description: A jsPsych template for triplet judgement tasks with random sampling, as used in the lab.
+  - name: Triplet experiment with validation and feedback
+    url: https://github.com/Knowledge-and-Concepts-Lab/triplet_experiment_wpm
+    description: An example triadic judgement experiment with validation triplets and trial feedback that saves data to OSF with DataPipe.
+  - name: CONNECT
+    url: https://github.com/Knowledge-and-Concepts-Lab/CONNECT
+    description: Contemporary neural networks for engaging cognitive theory.
+  - name: llm-interp-base
+    url: https://github.com/Knowledge-and-Concepts-Lab/llm-interp-base
+    description: A base repository for experiments probing the behaviour and representations of large language models.
+  - name: llm-alignment-benchmark
+    url: https://github.com/Knowledge-and-Concepts-Lab/llm-alignment-benchmark
+    description: Measuring human alignment of transformer models across architecture, size, training data and RL.
+  - name: Salmon
+    url: https://github.com/stsievert/salmon
+    description: Efficiently learning relative similarity embeddings with crowdsourcing (Sievert, Nowak & Rogers, 2023).
+  - name: WholeBrain_MVPA (SOS LASSO)
+    url: https://github.com/crcox/WholeBrain_MVPA
+    description: Whole-brain multivariate pattern analysis with sparse overlapping sets LASSO (Chris Cox).
+  - name: NEXT
+    url: https://github.com/nextml/NEXT
+    note: legacy
+    description: A cloud system for active-learning experiments developed at UW–Madison.
+
+tutorials:
+  - name: Graphing a semantic network in R
+    url: https://github.com/Knowledge-and-Concepts-Lab/Tutorial-Graphing-a-semantic-network
+    description: Learn to work with graphs in R by visualising the semantic network for animals.
+  - name: tripletTools documentation
+    url: https://knowledge-and-concepts-lab.github.io/tripletTools/
+    description: Guides and reference for the lab's R package for analysing triplet (triadic comparison) similarity judgements.
+  - name: LENS neural network tutorials
+    url: /resources/lens/
+    note: legacy
+    description: >-
+      A six-part series: installing LENS, building feed-forward, simple recurrent and fully recurrent networks,
+      and looking at model data with R (with an R cheat sheet).
+  - name: Building a classic feed-forward model in Keras/TensorFlow
+    url: /resources/keras-feed-forward/
+  - name: Visualising the delta rule
+    url: /delta-rule/
+    description: An Excel workbook that plots error surfaces for a three-unit network, to show gradient descent in error.
+  - name: "NEXT tutorial: running crowdsourced triplet experiments"
+    url: /next-tutorial/
+    note: legacy
+  - name: CogSci 2018 tools
+    url: /resources/cogsci-2018-tools/
+    note: legacy
+    description: An interactive graph of relations among CogSci 2018 talks, from the LUCID program.
+
+learning:
+  - name: "3Blue1Brown: Neural networks"
+    url: https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi
+    description: A visual introduction to how neural networks learn.
+  - name: "3Blue1Brown: Essence of calculus"
+    url: https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr
+    description: The calculus you need to understand backpropagation.
+  - name: PyTorch
+    url: https://pytorch.org/
+  - name: TensorFlow
+    url: https://www.tensorflow.org/
+  - name: LENS (light, efficient network simulator)
+    url: http://www.cnbc.cmu.edu/~plaut/Lens/
+    note: legacy
+  - name: R
+    url: https://www.r-project.org/
+  - name: CHILDES
+    url: https://childes.talkbank.org/
+    description: Child language data exchange.

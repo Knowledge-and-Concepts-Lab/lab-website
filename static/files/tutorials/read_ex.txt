@@ -1,0 +1,147 @@
+defI: 0
+defT: -
+actI: 1
+actT: 1
+min: .5
+max: 3
+;
+
+name: cat 4
+I: (word 0) 1 T:
+I: (word 0) 1 T: 1 0 0 0 0 0 0 0 0
+I: (word 0) 1 T: 0 0 0 1 0 0 0 0 0
+I: (word 0) 1 T: 0 0 0 0 0 0 1 0 0
+;
+
+name: cab 4
+I: (word 1) 1 T:
+I: (word 1) 1 T: 1 0 0 0 0 0 0 0 0
+I: (word 1) 1 T: 0 0 0 1 0 0 0 0 0
+I: (word 1) 1 T: 0 0 0 0 0 0 0 1 0
+;
+
+name: can 4
+I: (word 2) 1 T:
+I: (word 2) 1 T: 1 0 0 0 0 0 0 0 0
+I: (word 2) 1 T: 0 0 0 1 0 0 0 0 0
+I: (word 2) 1 T: 0 0 0 0 0 0 0 0 1
+;
+
+name: cot 4
+I: (word 3) 1 T:
+I: (word 3) 1 T: 1 0 0 0 0 0 0 0 0
+I: (word 3) 1 T: 0 0 0 0 1 0 0 0 0
+I: (word 3) 1 T: 0 0 0 0 0 0 1 0 0
+;
+
+name: cob 4
+I: (word 4) 1 T:
+I: (word 4) 1 T: 1 0 0 0 0 0 0 0 0
+I: (word 4) 1 T: 0 0 0 0 1 0 0 0 0
+I: (word 4) 1 T: 0 0 0 0 0 0 0 1 0
+;
+
+name: con 4
+I: (word 5) 1 T:
+I: (word 5) 1 T: 1 0 0 0 0 0 0 0 0
+I: (word 5) 1 T: 0 0 0 0 1 0 0 0 0
+I: (word 5) 1 T: 0 0 0 0 0 0 0 0 1
+;
+
+name: cut 4
+I: (word 6) 1 T:
+I: (word 6) 1 T: 1 0 0 0 0 0 0 0 0
+I: (word 6) 1 T: 0 0 0 0 0 1 0 0 0
+I: (word 6) 1 T: 0 0 0 0 0 0 1 0 0
+;
+
+name: cub 4
+I: (word 7) 1 T:
+I: (word 7) 1 T: 1 0 0 0 0 0 0 0 0
+I: (word 7) 1 T: 0 0 0 0 0 1 0 0 0
+I: (word 7) 1 T: 0 0 0 0 0 0 0 1 0
+;
+
+name: rat 4
+I: (word 8) 1 T:
+I: (word 8) 1 T: 0 1 0 0 0 0 0 0 0
+I: (word 8) 1 T: 0 0 0 1 0 0 0 0 0
+I: (word 8) 1 T: 0 0 0 0 0 0 1 0 0
+;
+
+name: ran 4
+I: (word 9) 1 T:
+I: (word 9) 1 T: 0 1 0 0 0 0 0 0 0
+I: (word 9) 1 T: 0 0 0 1 0 0 0 0 0
+I: (word 9) 1 T: 0 0 0 0 0 0 0 0 1
+;
+
+name: rot 4
+I: (word 10) 1 T:
+I: (word 10) 1 T: 0 1 0 0 0 0 0 0 0
+I: (word 10) 1 T: 0 0 0 0 1 0 0 0 0
+I: (word 10) 1 T: 0 0 0 0 0 0 1 0 0
+;
+
+name: rob 4
+I: (word 11) 1 T:
+I: (word 11) 1 T: 0 1 0 0 0 0 0 0 0
+I: (word 11) 1 T: 0 0 0 0 1 0 0 0 0
+I: (word 11) 1 T: 0 0 0 0 0 0 0 1 0
+;
+
+name: rut 4
+I: (word 12) 1 T:
+I: (word 12) 1 T: 0 1 0 0 0 0 0 0 0
+I: (word 12) 1 T: 0 0 0 0 0 1 0 0 0
+I: (word 12) 1 T: 0 0 0 0 0 0 1 0 0
+;
+
+name: rub 4
+I: (word 13) 1 T:
+I: (word 13) 1 T: 0 1 0 0 0 0 0 0 0
+I: (word 13) 1 T: 0 0 0 0 0 1 0 0 0
+I: (word 13) 1 T: 0 0 0 0 0 0 0 1 0
+;
+
+name: run 4
+I: (word 14) 1 T:
+I: (word 14) 1 T: 0 1 0 0 0 0 0 0 0
+I: (word 14) 1 T: 0 0 0 0 0 1 0 0 0
+I: (word 14) 1 T: 0 0 0 0 0 0 0 0 1
+;
+
+name: sat 4
+I: (word 15) 1 T:
+I: (word 15) 1 T: 0 0 1 0 0 0 0 0 0
+I: (word 15) 1 T: 0 0 0 1 0 0 0 0 0
+I: (word 15) 1 T: 0 0 0 0 0 0 1 0 0
+;
+
+name: sot 4
+I: (word 16) 1 T:
+I: (word 16) 1 T: 0 0 1 0 0 0 0 0 0
+I: (word 16) 1 T: 0 0 0 0 1 0 0 0 0
+I: (word 16) 1 T: 0 0 0 0 0 0 1 0 0
+;
+
+name: sob 4
+I: (word 17) 1 T:
+I: (word 17) 1 T: 0 0 1 0 0 0 0 0 0
+I: (word 17) 1 T: 0 0 0 0 1 0 0 0 0
+I: (word 17) 1 T: 0 0 0 0 0 0 0 1 0
+;
+
+name: son 4
+I: (word 18) 1 T:
+I: (word 18) 1 T: 0 0 1 0 0 0 0 0 0
+I: (word 18) 1 T: 0 0 0 0 1 0 0 0 0
+I: (word 18) 1 T: 0 0 0 0 0 0 0 0 1
+;
+
+name: sun 4
+I: (word 19) 1 T:
+I: (word 19) 1 T: 0 0 1 0 0 0 0 0 0
+I: (word 19) 1 T: 0 0 0 0 0 1 0 0 0
+I: (word 19) 1 T: 0 0 0 0 0 0 0 0 1
+;

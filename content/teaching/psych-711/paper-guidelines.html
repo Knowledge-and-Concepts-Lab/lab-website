@@ -1,0 +1,124 @@
+---
+title: "Psych 711 paper guidelines"
+url: "/classes/psychology-711-neural-networks-for-cognition-and-neuroscience/psych-711-syllabus/paper-guidelines/"
+weight: 5
+migrated: true
+---
+<h2>For proposal</h2>
+Please write a brief (one page maximum) description of your proposed project. Your proposal should include a short (one paragraph) high-level overview of the general issue that interests you. This could be an empirical finding or phenomenon in cognition or neuroscience, a computational question relating to neural networks, or a replication of an existing model and study in the literature. You can then proceed along two paths:
+<ul>
+<li>
+<b>Path 1: you have a good idea of what you would like to do.</b> In this case, lay out your plan: what behavior will you try to explore/capture with your model; what kind of model do you plan to use; show a picture if you have one; how will you generate training and test examples; what behavior will you look at to answer your principle question.
+</li>
+</ul>
+<ul>
+<li>
+<b>Path 2: you aren’t sure exactly how to pursue your interest.</b> In this case, provide a little more information about what you want to do and where you are getting stuck. Specifically, think about the following questions and consider which are uncertain and why. In your proposal indicate for which questions you have a good plan, and for which you are uncertain. The questions are:
+<ul>
+<li>
+<ul>
+<li>
+Is there a specific behavioral or neural phenomenon you are interested in understanding and can imagine simulating? If so, explain this in detail. If not, provide more information about the general domain of interest and the kinds of phenomena people study.
+</li>
+<li>
+What kind of model is best suited to your project: feed forward, simple recurrent, fully recurrent, self-organizing, or other?
+</li>
+<li>
+What model architecture to use: what are the inputs, outputs, and internal layers and connections that will allow you to simulate behavior in your task?
+</li>
+<li>
+What is the model environment? How will input and output patterns be structured to capture important properties of the task?
+</li>
+<li>
+How will you implement the model—LENS, or some other software environment?
+</li>
+<li>
+How will you build the environment?
+</li>
+<li>
+How will you test the model? How will you measure model success/failure?
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+<i>Note:</i> You don’t have to be Shakespeare for this assignment, and you don’t need to have clear answers to all questions. The goal is to provide me with an early perspective into your plans/thinking, so I can give you advice/guidance as needed. Just try to write down, as clearly and concisely as possible, your current thoughts.
+<h2><strong>For the final paper</strong></h2>
+<p>Your final paper should provide a brief report describing (a) the motivation for the project, (b) the approach you have taken and how it relates to material covered in class, (c) a detailed description of the model and simulation details, (d) a report of the results with evidence from the model, and (e) an interpretation of the results relating these back to the main question of interest.</p>
+<p>As in any writing assignment, the main constraint on length is to be as <em>clear</em> as you can without being too verbose. People vary greatly in their preferred writing style; some people can be clear and very concise; others (like me) sometimes feel they need more words to clearly get the point across. My strong preference is for you to write what you feel you need to write to clearly explain what you are up to and what you observed, rather than trying to fit some arbitrary word limit.</p>
+<p>With that in mind, students almost always ask me “Yeah, but still, how long should it be?” So for those students, and keeping the above paragraph in mind, as a rough guideline each of the above sections should be between 500 and 1500 words, so the full paper should be between 2500 and 7500 words total.</p>
+<p>Don’t forget to provide evidence from the simulations! This is critically important to a good grade. Working out a single example of how the network processes a single pattern can be very useful for helping the reader understand what is going on, but is not sufficient evidence for generalizations about the network’s behavior. If you say something like “the network is slower to learn atypical patterns,” for instance, you need to support this by reporting, say, the average number of epochs taken to learn *all* atypical patterns compared to *all* typical patterns. If you say something like “the network succeeds on active-voice sentences but not passive-voice sentences,” then report statistics across *all* such sentences, and not just one or two.</p>
+<p>Also: it is important, of course, to clearly explain how the network behaves—but it is equally important to explain *why* the network is doing what it is doing. This almost always involves considering other possible reasons for the network’s behavior, and ruling these out with evidence. If you think the model is good at learning typical patterns and is struggling with atypical patterns, you’d better make sure that the effect doesn’t really arise because the typical patterns are more frequent, or involve fewer active units, or some other confound. Just like in an experiment, try to think of alternative reasons for the behavior, then run a simulation to test the alternative explanation. If you can rule it out, report these “diagnostic” simulations in the paper.</p>
+<p>Also also: Don’t assume I know everything. To the contrary, you will do better to err on the side of pretending I am your grandmother and you need to explain things slowly and carefully. A common mis-step in these assignments is for the student to omit explaining anything we covered in class, assuming I know this stuff already. That may be true, but I need to know that *you* know it. So imagine that your paper is not being written for me, but for someone else who maybe has not taken the class and needs things to be explained. The trick of writing, of course, is to balance this requirement with the “don’t be too verbose” admonishment above.</p>
+<p>Finally, failure can be just as interesting as success. If you weren’t able to get your network to do what you were trying to do, clearly explaining what you tried and why you think it is failing is perfectly acceptable. It is even more acceptable if you can then comment on the implications of the failure for your central question.</p>
+<p><strong>A checklist for your paper:</strong></p>
+<p>i) What is your problem and why is it interesting? (500-1500 words)</p>
+<ul>
+<li>Can be psychological or computational</li>
+<li>Need to explain why it is interesting from the perspective of cognitive psychology or computational theory or both.</li>
+<li>Need to clearly explain how problem relates to content covered in the course.</li>
+</ul>
+<p>ii) What is your approach and model? (500-1500 words)</p>
+<ul>
+<li>How are you going to use neural network models to tackle your project?</li>
+<li>What is the architecture of your model? Show a picture!</li>
+<li>How does this model relate to your problem?
+<ul>
+<li>How does it “do” the task? What is the model analog of the behavior you are interested in?</li>
+</ul>
+</li>
+</ul>
+<p>iii)                Model details (500-1500 words)</p>
+<ul>
+<li>How are the input and output representations constructed, and how does this relate to assumptions about the “real” representations in the system?
+<ul>
+<li>If representational structure is important to your insight about how the model will behave, make this structure clear here!</li>
+</ul>
+</li>
+<li>If your model learns, what learning rule are you going to employ and why?</li>
+<li>What aspects of your model’s behavior are you going to look at as an analog of behavior?
+<ul>
+<li>Time to activate correct response?</li>
+<li>Accuracy? How are you determining accuracy and why?</li>
+<li>Behavior over the course of learning, or after fully trained?</li>
+<li>Behavior in different training regimens?</li>
+</ul>
+</li>
+<li>What evidence will bear on the question you are asking?
+<ul>
+<li>What counts as “success”?</li>
+</ul>
+</li>
+</ul>
+<p>iv) Modeling results (500-1500 words)</p>
+<ul>
+<li>Boring parameterization details.
+<ul>
+<li>How long did you train it? What learning rate? How did you decide when to stop? Etc.</li>
+</ul>
+</li>
+<li>Basic behavior
+<ul>
+<li>How did the network do on the examples you trained it with? If it fails to learn them all, which patterns does it fail to learn and why? Are these failures important and interesting or trivial?</li>
+</ul>
+</li>
+<li>Interesting behavior
+<ul>
+<li>Now report the key behaviors of interest, which you explicitly noted in the previous section.</li>
+</ul>
+</li>
+</ul>
+<p>v) Discussion / interpretation. (500-1500 words).</p>
+<ul>
+<li>Relate observations back to original problem
+<ul>
+<li>How do you interpret the network behavior with respect to deriving a theory of the behavior?</li>
+<li>If the network failed, why do you think it failed?</li>
+<li>If the network succeeded, what does this imply about behavior in the domain?</li>
+</ul>
+</li>
+<li>If you are reporting multiple simulations, repeat iii) and iv)</li>
+<li>Now summarize main points and indicate briefly what future work might look like.</li>
+</ul>

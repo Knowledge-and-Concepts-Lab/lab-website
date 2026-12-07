@@ -1,0 +1,24 @@
+{{/*
+  Parses assets/publications.bib into a list of dicts, newest first.
+  Expected format: one "field = {value}," per line (see the header of the .bib file).
+*/}}
+{{ $out := slice }}
+{{ with resources.Get "publications.bib" }}
+  {{ $text := replace .Content "\r\n" "\n" }}
+  {{ range split $text "\n@" }}
+    {{ $c := strings.TrimPrefix "@" (strings.TrimSpace .) }}
+    {{ $head := findRESubmatch `^(\w+)\s*\{\s*([^,\s]+)\s*,` $c 1 }}
+    {{ with $head }}
+      {{ $m := index . 0 }}
+      {{ $e := dict "entrytype" (lower (index $m 1)) "key" (index $m 2) "raw" (printf "@%s" $c) "keywords" "article" "year" "" }}
+      {{ range findRESubmatch `(?m)^\s*([A-Za-z_]+)\s*=\s*\{(.*)\}\s*,?\s*$` $c }}
+        {{ $val := index . 2 | replaceRE `\\&` "&" | replaceRE `[{}]` "" }}
+        {{ $e = merge $e (dict (lower (index . 1)) $val) }}
+      {{ end }}
+      {{/* sort key: year, then original file order */}}
+      {{ $e = merge $e (dict "sortkey" (printf "%s-%05d" (or $e.year "0000") (sub 99999 (len $out)))) }}
+      {{ $out = $out | append $e }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ return (sort $out "sortkey" "desc") }}

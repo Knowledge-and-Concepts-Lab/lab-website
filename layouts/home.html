@@ -1,0 +1,55 @@
+{{ define "main" }}
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="eyebrow">London · Madison</p>
+      <h1>{{ site.Params.tagline }}</h1>
+      <div class="lede">{{ .Content }}</div>
+      <p class="hero-links">
+        <a class="button" href="{{ "research/" | relURL }}">Our research</a>
+        <a class="button ghost" href="{{ "publications/" | relURL }}">Publications</a>
+      </p>
+    </div>
+    <figure class="hero-figure">
+      <img src="{{ "images/brain.jpg" | relURL }}" alt="Illustration of a human brain in pale, softly lit colours" width="300" height="327">
+    </figure>
+  </div>
+  <div class="wrap">{{ partial "affiliations.html" (dict) }}</div>
+</section>
+
+<section class="wrap section">
+  <h2 class="section-title">Research themes</h2>
+  <div class="cards">
+    {{ range hugo.Data.themes.themes }}
+      <article class="card">
+        <h3>{{ .title }}</h3>
+        <p>{{ .summary }}</p>
+      </article>
+    {{ end }}
+  </div>
+</section>
+
+<section class="wrap section two-col">
+  <div>
+    <h2 class="section-title">Recent publications</h2>
+    {{ $pubs := partialCached "pubs/load.html" . }}
+    {{ $recent := where $pubs "keywords" "ne" "abstract" }}
+    <ol class="pub-list compact">
+      {{ range first 6 $recent }}{{ partial "pubs/item.html" (dict "e" . "compact" true) }}{{ end }}
+    </ol>
+    <p><a class="more" href="{{ "publications/" | relURL }}">All publications →</a></p>
+  </div>
+  <div>
+    <h2 class="section-title">News</h2>
+    {{ with site.GetPage "/news" }}
+      <ul class="news-list">
+        {{ range first 4 .Pages.ByDate.Reverse }}
+          <li><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>
+            <a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+        {{ end }}
+      </ul>
+      <p><a class="more" href="{{ .RelPermalink }}">All news →</a></p>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

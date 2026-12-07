@@ -1,0 +1,4 @@
+{{ $pubs := partialCached "pubs/load.html" . }}
+<ol class="pub-list">
+  {{ range where $pubs "selected" "true" }}{{ partial "pubs/item.html" (dict "e" . "compact" true) }}{{ end }}
+</ol>

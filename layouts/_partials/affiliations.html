@@ -1,0 +1,16 @@
+{{/* Shows each institution's logo if the file exists in static/, otherwise its name as text. */}}
+<ul class="affiliations{{ if .compact }} compact{{ end }}">
+  {{ range hugo.Data.affiliations.institutions }}
+    <li>
+      <a href="{{ .url }}">
+        {{ $logo := .logo }}
+        {{ if and $logo (fileExists (printf "static/%s" $logo)) }}
+          <img src="{{ $logo | relURL }}" alt="{{ .name }}">
+        {{ else }}
+          <span class="affil-name">{{ .name }}</span>
+          {{ with .unit }}<span class="affil-unit">{{ . }}</span>{{ end }}
+        {{ end }}
+      </a>
+    </li>
+  {{ end }}
+</ul>

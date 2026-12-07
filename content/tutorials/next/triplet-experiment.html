@@ -1,0 +1,37 @@
+---
+title: "NEXT: Replicating a triplet experiment"
+url: "/next-tutorial/next-replicating-a-triplet-experiment/"
+weight: 31
+legacy: true
+migrated: true
+---
+<p>Download zip file of materials: <a href="/files/tutorials/NEXT-tutorial-materials.zip">NEXT-tutorial.zip</a><br />
+Materials include: init.yaml file, zip file of 20 image stimuli, example text file with experiment details.</p>
+<p><strong>Note:</strong> this tutorial requires you to set up an account (with credit card to pay for server time) at <a href="https://aws.amazon.com/">AWS</a> (Amazon Web Services). If you have not done this, go to the <a href="https://aws.amazon.com/">AWS website</a> and click <strong>Sign Up</strong>. Follow the instructions to set up an account. It may take Amazon 24 hours to verify your credit card, so when it has been verified, return here for the tutorial.</p>
+<h3><strong>Using NEXT for psychology experiments</strong></h3>
+<p>The majority of NEXT documentation is on its <a href="https://github.com/nextml/NEXT/wiki/">github wiki</a>, which we will reference throughout the tutorial. Because NEXT was developed outside of the Knowledge and Concepts Lab, any questions that are unanswered by our pages here or are not in the NEXT wiki should be directed to the <a href="http://nextml.org/">NEXT development team</a>.</p>
+<p>There are 3 key steps to getting your experiment to run on NEXT. Click each link to go to that section of the tutorial.</p>
+<p><strong><a href="/next-tutorial/replicating-a-next-experiment-step-1/">Step 1:</a></strong> Set up and launch a machine running the NEXT software using one of the remote machines available from AWS.</p>
+<p><strong><a href="/next-tutorial/replicating-a-next-experiment-step-2/">Step 2</a>:</strong> Once the NEXT instance has been launched successfully, set up and launch an experiment</p>
+<p><strong><a href="/next-tutorial/replicating-a-next-experiment-step-3/">Step 3</a>:</strong> Once your experiment has been successfully launched, manage the experiment URL and download data</p>
+
+<h4><strong>Notes</strong></h4>
+<p><strong>How many queries?</strong></p>
+<ul>
+<li>No-noise model: 2*n*d*log(n)</li>
+<li>Standard estimate: 10*n*d*log(n)</li>
+<li>High-noise model: 30*n*d*log(n)</li>
+</ul>
+<p><strong>How much does AWS cost?</strong></p>
+<p>Costs are not completely straightforward to calculate, because the charges depend on the storage requirements, computing power of the next server, market demand, and others. As an example, though: for a c3.8xlarge, 200gb server running 3 triplet experiments with simple image stimuli, charges after running for 24 hours were approximately $40.</p>
+<p>This section will be updated as we learn more about the AWS cost structure.</p>
+<p>Things AWS <em>does</em> charge for</p>
+<ul>
+<li>S3 bucket (data, for instance your stimuli)</li>
+<li>EC2 instances</li>
+<li>EC2 volumes</li>
+</ul>
+<p>Things AWS does <em>not</em> charge for</p>
+<ul>
+<li>Security groups</li>
+</ul>

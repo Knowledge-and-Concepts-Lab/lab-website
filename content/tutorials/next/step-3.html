@@ -1,0 +1,43 @@
+---
+title: "Replicating a NEXT experiment: Step 3"
+url: "/next-tutorial/replicating-a-next-experiment-step-3/"
+weight: 34
+legacy: true
+migrated: true
+---
+<p><strong>Is your NEXT instance running according to <a href="/next-tutorial/replicating-a-next-experiment-step-1/">Step 1</a>?<br />
+Have you set up and launched an experiment according to <a href="/next-tutorial/replicating-a-next-experiment-step-2/">Step 2</a>?<br />
+</strong></p>
+<p><strong>Accessing the experiment URL<br />
+</strong></p>
+<ol>
+<li>Starting from the NEXT welcome screen:<br />
+<img src="/files/tutorials/Screen-Shot-2016-12-02-at-12.37.22-PM.png" alt="" width="1262" height="502" /><img src="/files/tutorials/Screen-Shot-2016-12-02-at-12.37.22-PM.png" alt="" /></li>
+<li>Go to <strong>Experiment List</strong>. This page is a list of all experiments you have created on this instance of NEXT. They are identified by a unique string (aka Experiment ID). If you followed the instructions in Step 2, you should have a copy of the Experiment ID for each of your experiments saved in a text file. The list of experiments will resemble this:</li>
+<li>Click on the <strong>Experiment ID</strong> to access the experiment details.</li>
+<li>To access the URL you will give participants: click on <strong>Experiment Query Page</strong>. Copy the URL that appears in the browser and give this to participants.</li>
+</ol>
+<p><strong>Downloading data<br />
+</strong></p>
+<ol>
+<li>Starting from the NEXT welcome screen:<br />
+<img src="/files/tutorials/Screen-Shot-2016-12-02-at-12.37.22-PM.png" alt="" /><img src="/files/tutorials/Screen-Shot-2016-12-02-at-12.37.22-PM.png" alt="" width="1262" height="502" /></li>
+<li>Go to <strong>Experiment List</strong>. This page is a list of all experiments you have created on this instance of NEXT. They are identified by a unique string (aka Experiment ID). If you followed the instructions in Step 2, you should have a copy of the Experiment ID for each of your experiments saved in a text file. The list of experiments will resemble this:<br />
+<img src="/files/tutorials/Experiment_List.png" alt="" width="1277" height="650" /></li>
+<li>Click on the <strong>Experiment ID</strong> to access the experiment details. You will then see a page that looks like this:<br />
+<img src="/files/tutorials/Experiment_Dashboard.png" alt="" width="1269" height="558" />The letter-number string at the top after Experiment Dashboard is your unique Experiment ID.<br />
+To download participant responses, click on <strong>Participant Data</strong>.</li>
+<li>The participant data is saved in .json format. The data file needs to be parsed with some code to get it into a typical rectangular format that can be imported into R, Python, Excel, or your data analysis tool of choice.</li>
+</ol>
+<p><strong>Important Notes</strong></p>
+<ul>
+<li>A URL-shortening service like <a href="http://tinyurl.com/">tinyurl.com</a> can make it easier to copy and paste the experiment URL onto multiple browser windows for an experiment session.</li>
+<li>Remember, <strong>the Public DNS URL changes</strong> <strong>each time you start and stop an instance</strong>. For example: You have participants scheduled to do an experiment on Thursday. On Monday, you set up your experiment on NEXT and test it to make sure it works. When you are satisfied, stop the NEXT instance so charges don’t accumulate for unused server time. On Thursday, a couple hours before participants arrive, go back to the EC2 Dashboard and start your instance. This is the URL that you will give to your participants. If you are using Qualtrics to link to your NEXT study, <strong>you must update all URLs in Qualtrics to the active URL, each time you start and stop a NEXT instance</strong>.</li>
+</ul>
+
+<p>If you already have a Stopped instance of NEXT and just need to set it Running to access the NEXT welcome screen, do the following:</p>
+<ul>
+<li>Go to Amazon Web Services and log in: <a href="https://aws.amazon.com/">https://aws.amazon.com/</a></li>
+<li>Navigate to <strong>EC2 -&gt; Instances</strong>. This is the EC2 Dashboard with all the instances of NEXT you have created.</li>
+<li>Find the instance name with your experiments, and click on the tick box. Then go to <strong>Actions -&gt; Instance State -&gt; Start</strong>. It may take 15 minutes to fully load NEXT.</li>
+</ul>

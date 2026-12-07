@@ -1,0 +1,26 @@
+{{ $e := .e }}
+{{ $kind := $e.keywords }}
+{{ $venue := "" }}
+{{ $in := false }}
+{{ with $e.journal }}{{ $venue = . }}{{ end }}
+{{ if not $venue }}{{ with $e.booktitle }}{{ $venue = . }}{{ if in (slice "incollection" "inbook") $e.entrytype }}{{ $in = true }}{{ end }}{{ end }}{{ end }}
+{{ if not $venue }}{{ with $e.howpublished }}{{ $venue = . }}{{ end }}{{ end }}
+{{ if not $venue }}{{ with $e.school }}{{ $venue = printf "Doctoral dissertation, %s" . }}{{ end }}{{ end }}
+{{ if and (not $venue) (eq $e.entrytype "book") }}{{ with $e.publisher }}{{ $venue = . }}{{ end }}{{ end }}
+{{ $link := $e.url }}
+{{ if and (not $link) $e.doi }}{{ $link = printf "https://doi.org/%s" $e.doi }}{{ end }}
+<li class="pub" data-kind="{{ $kind }}" id="{{ $e.key }}">
+  <span class="pub-authors">{{ partial "pubs/authors.html" $e.author }}</span>
+  {{ with $e.year }}<span class="pub-year">({{ . }}).</span>{{ end }}
+  <span class="pub-title">{{ with $link }}<a href="{{ . }}">{{ end }}{{ $e.title }}{{ with $link }}</a>{{ end }}{{ if not (findRE `[?!.]$` $e.title) }}.{{ end }}</span>
+  {{ with $venue }}<span class="pub-venue">{{ if $in }}In {{ end }}<em>{{ . }}</em>{{ with $e.volume }}, <em>{{ . }}</em>{{ end }}{{ with $e.number }}({{ . }}){{ end }}{{ with $e.pages }}, {{ replace . "--" "–" }}{{ end }}.</span>{{ end }}
+  {{ if not .compact }}
+    <span class="pub-links">
+      {{ if ne $kind "article" }}<span class="tag tag-{{ $kind }}">{{ $kind }}</span>{{ end }}
+      {{ with $e.pdf }}<a href="{{ . | relURL }}">PDF</a>{{ end }}
+      {{ with $e.code }}<a href="{{ . }}">Code</a>{{ end }}
+      {{ with $e.data }}<a href="{{ . }}">Data</a>{{ end }}
+      <details class="bibtex"><summary>BibTeX</summary><pre>{{ $e.raw }}</pre></details>
+    </span>
+  {{ end }}
+</li>

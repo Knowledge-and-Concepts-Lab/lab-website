@@ -1,0 +1,17 @@
+{{/* Renders data/funding.yaml as "Current" and "Past" lists. */}}
+{{ $f := hugo.Data.funding }}
+{{ range $g := slice (dict "key" "current" "title" "Current") (dict "key" "past" "title" "Past") }}
+  {{ $items := index $f $g.key }}
+  {{ if $items }}
+    <h3 class="funding-head">{{ $g.title }}</h3>
+    <ul class="funding">
+      {{ range $a := $items }}
+        <li>
+          <span class="funder">{{ $a.funder }}</span>
+          {{ if $a.url }}<a href="{{ $a.url }}">{{ $a.title }}</a>{{ else }}{{ $a.title }}{{ end }}
+          <span class="muted">({{ with $a.role }}{{ . }}, {{ end }}{{ $a.start }}{{ if and $a.end (ne $a.end $a.start) }}–{{ $a.end }}{{ end }})</span>
+        </li>
+      {{ end }}
+    </ul>
+  {{ end }}
+{{ end }}

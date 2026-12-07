@@ -1,0 +1,11 @@
+{{/* Usage: {{< resource-list "software" >}} renders data/resources.yaml -> software */}}
+{{ $list := index hugo.Data.resources (.Get 0) }}
+<ul class="resource-list">
+  {{ range $list }}
+    <li>
+      <a class="resource-name" href="{{ .url }}">{{ .name }}</a>
+      {{ with .note }}<span class="tag">{{ . }}</span>{{ end }}
+      {{ with .description }}<p>{{ . | markdownify }}</p>{{ end }}
+    </li>
+  {{ end }}
+</ul>

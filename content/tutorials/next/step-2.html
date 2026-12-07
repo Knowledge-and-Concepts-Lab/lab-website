@@ -1,0 +1,39 @@
+---
+title: "Replicating a NEXT experiment: Step 2"
+url: "/next-tutorial/replicating-a-next-experiment-step-2/"
+weight: 33
+legacy: true
+migrated: true
+---
+<p><strong>Is your NEXT instance running according to <a href="/next-tutorial/replicating-a-next-experiment-step-1/">Step 1</a>?<br />
+</strong></p>
+<ol>
+<li>We are starting from the  NEXT welcome screen:<br />
+<img src="/files/tutorials/Screen-Shot-2016-12-02-at-12.37.22-PM.png" alt="" width="1262" height="502" /><img src="/files/tutorials/Screen-Shot-2016-12-02-at-12.37.22-PM.png" alt="" /></li>
+<li>Click Experiment Launch. You will then see a screen that looks like this:</li>
+</ol>
+<p><img src="/files/tutorials/Screen-Shot-2016-12-02-at-12.57.17-PM.png" alt="" /><img src="/files/tutorials/Screen-Shot-2016-12-02-at-12.57.17-PM.png" alt="" width="459" height="380" /></p>
+<ul>
+<li>Experiment arguments: The <a href="/files/tutorials/init.yaml_.txt">init.yaml</a> file* with <a href="/next-tutorial/next-replicating-a-triplet-experiment/experiment-initialization-parameters/">experiment initialization parameters</a>. (*if you download the linked file, named <em>init.yaml_.txt</em> to modify, rename it<em> init.yaml</em> before uploading to NEXT)</li>
+<li>Experiment targets: The targets are your stimuli. For image stimuli, select a zip file containing all images you want in your experiment. Images should be in .jpg or .png format. For text stimuli, create a text file with one word on each line.</li>
+<li>AWS Bucket ID: This is name of the S3 bucket you created in <a href="/next-tutorial/replicating-a-next-experiment-step-1/">Step 1</a>.</li>
+<li>AWS Key ID: This is the AWS key string you created in <a href="/next-tutorial/replicating-a-next-experiment-step-1/">Step 1 #1</a>.</li>
+<li>AWS Secret Key: This is the AWS secret string you created in <a href="/next-tutorial/replicating-a-next-experiment-step-1/">Step 1 #1</a>.</li>
+<li>Further documentation for PoolBasedTripletMDS experiment initialization arguments is on the NEXT <a href="https://github.com/nextml/NEXT/wiki/NEXT-Apps:-PoolBasedTripletMDS#initexpapp_id-args">GitHub wiki</a>.</li>
+</ul>
+<ol>
+<li>When you have loaded your files and entered in the other launch criteria, press the Launch button. If everything was done correctly, you should see the following:<br />
+<img src="/files/tutorials/Screen-Shot-2016-12-02-at-1.21.59-PM.png" alt="" /><img src="/files/tutorials/Screen-Shot-2016-12-02-at-1.21.59-PM.png" alt="" width="202" height="163" /></li>
+<li>To access the experiment details (csv file, embedding, etc) click on Experiment Dashboard.</li>
+<li>To access the actual experiment (this is the URL you will give participants): click on Experiment Query Page.</li>
+<li>In either case, if you plan to run other experiments, IMMEDIATELY copy the Experiment ID and save this in a text file or other external source with other experiment details. There is currently no way to rename an experiment from the machine-assigned numeric string, so it is important that your experiment information be saved elsewhere so you can refer back to it as needed. See Exp-Details.txt in the tutorial materials for an example of experiment data you may wish to save.</li>
+</ol>
+<p><strong>Ready for <a href="/next-tutorial/replicating-a-next-experiment-step-3/">Step 3</a>?</strong></p>
+<p><strong>What are all those parameters in the init.yaml file?<br />
+</strong>The section on <a href="/next-tutorial/next-replicating-a-triplet-experiment/experiment-initialization-parameters/">Experiment Initialization Parameters</a> provides more details on what these mean.</p>
+
+<p><strong>Important Notes</strong></p>
+<ul>
+<li><strong>The Public DNS URL changes</strong> <strong>each time you start and stop an instance</strong>. For example: You have participants scheduled to do an experiment on Thursday. On Monday, you set up your experiment on NEXT and test it to make sure it works. When you are satisfied, stop the NEXT instance so charges don’t accumulate for unused server time. On Thursday, a couple hours before participants arrive, go back to the EC2 Dashboard and start your instance. This is the URL that you will give to your participants. If you are using Qualtrics to link to your NEXT study, <strong>you must update all URLs in Qualtrics to the active URL, each time you start and stop a NEXT instance</strong>.</li>
+<li>Image stimuli should be in *.jpg or *.png format.</li>
+</ul>

@@ -1,0 +1,6 @@
+{{ if .Params.legacy }}
+  <aside class="note">{{ if .Params.series }}These tutorials use older software and are{{ else }}This tutorial uses older software and is{{ end }} kept for reference. The modelling ideas still apply, but some tools and links may no longer work as described.</aside>
+{{ end }}
+{{ if .Params.migrated }}
+  {{ with .Parent }}{{ if and (not .IsHome) (ne .Section "") (not .Params.series) }}{{ if ne .RelPermalink "/tutorials/" }}<p class="crumb">← <a href="{{ .RelPermalink }}">{{ .Title }}</a></p>{{ end }}{{ end }}{{ end }}
+{{ end }}

@@ -1,0 +1,10 @@
+{{ range hugo.Data.network.institutions }}
+  <section class="network-inst">
+    <h3>{{ with .url }}<a href="{{ . }}">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}{{ with .place }} <span class="muted">· {{ . }}</span>{{ end }}</h3>
+    <ul class="plain">
+      {{ range .people }}
+        <li>{{ with .url }}<a href="{{ . }}">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}{{ with .unit }} <span class="muted">({{ . }})</span>{{ end }}{{ with .topics }}. {{ . }}{{ end }}</li>
+      {{ end }}
+    </ul>
+  </section>
+{{ end }}

@@ -1,0 +1,11 @@
+# Logos: put the official files in static/images/logos/ with these names and they appear automatically.
+# Until then the institution name is shown as text.
+institutions:
+  - name: University College London
+    unit: Institute of Cognitive Neuroscience
+    url: https://www.ucl.ac.uk/icn/
+    logo: images/logos/ucl.svg
+  - name: University of Wisconsin–Madison
+    unit: Department of Psychology
+    url: https://psych.wisc.edu/
+    logo: images/logos/uw-madison.svg

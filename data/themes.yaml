@@ -1,0 +1,18 @@
+# Research themes on the home page. Edit freely.
+themes:
+  - title: Semantic representation in the brain
+    summary: >-
+      How the anterior temporal lobes and the wider cortex encode conceptual knowledge, studied with
+      multivariate decoding of fMRI, ECoG and 7T imaging, and with patients who have semantic impairments.
+  - title: Computational models of semantic cognition
+    summary: >-
+      Neural network models of how conceptual knowledge is learned, organised, controlled and lost, from the
+      parallel distributed processing framework to integrated models of semantics and control.
+  - title: Concepts in humans and machines
+    summary: >-
+      Comparing the conceptual structure of people with that of large language and vision models, and using
+      human–machine cooperation to build better semantic norms and benchmarks.
+  - title: Learning, belief and individual differences
+    summary: >-
+      How concepts develop and drift with experience, how people learn from diverse opinions and come to hold
+      false beliefs, and how each person's conceptual "fingerprint" differs from the group.

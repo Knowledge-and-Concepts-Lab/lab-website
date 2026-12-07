@@ -1,0 +1,14 @@
+{{ define "main" }}
+<article class="wrap page">
+  <header class="page-header">
+    {{ if eq .Section "news" }}<p class="eyebrow"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time></p>{{ end }}
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.lede }}<p class="lede">{{ . | markdownify }}</p>{{ end }}
+  </header>
+  {{ partial "legacy-note.html" . }}
+  {{ partial "series-nav.html" (dict "page" . "where" "top") }}
+  <div class="prose">{{ .Content }}</div>
+  {{ partial "series-nav.html" (dict "page" . "where" "bottom") }}
+  {{ if .Params.migrated }}<p class="crumb"><a href="{{ "resources/" | relURL }}">← All resources</a></p>{{ end }}
+</article>
+{{ end }}

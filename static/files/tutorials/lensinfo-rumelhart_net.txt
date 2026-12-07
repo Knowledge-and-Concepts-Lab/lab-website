@@ -1,0 +1,14 @@
+addNet rum 
+addGroup item 8 INPUT
+addGroup query 4 INPUT
+addGroup itemrep 8
+addGroup hidden 16
+addGroup properties 36 OUTPUT SUM_SQUARED
+
+connectGroups item itemrep hidden properties
+connectGroups query hidden
+
+loadExamples rum_pats.txt -exmode PER
+loadExamples rum_pats.txt
+
+autoPlot 8

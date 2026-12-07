@@ -1,0 +1,52 @@
+baseURL = "https://kclabgroup.org/"
+locale = "en"
+title = "Knowledge and Concepts Lab"
+disableKinds = ["taxonomy", "term"]
+enableRobotsTXT = true
+
+[params]
+  description = "The Knowledge and Concepts Lab studies human semantic cognition: how knowledge about the meanings of words, objects and events is represented, learned and used in minds, brains and machines."
+  tagline = "Semantic cognition in minds, brains and machines"
+  email = "timothy.rogers@ucl.ac.uk"
+  github = "https://github.com/Knowledge-and-Concepts-Lab"
+  address = ["Institute of Cognitive Neuroscience", "University College London", "17 Queen Square", "London WC1N 3AZ", "United Kingdom"]
+
+[menus]
+  [[menus.main]]
+    name = "Research"
+    pageRef = "/research"
+    weight = 10
+  [[menus.main]]
+    name = "People"
+    pageRef = "/people"
+    weight = 20
+  [[menus.main]]
+    name = "Publications"
+    pageRef = "/publications"
+    weight = 30
+  [[menus.main]]
+    name = "Resources"
+    pageRef = "/resources"
+    weight = 40
+  [[menus.main]]
+    name = "Network"
+    pageRef = "/network"
+    weight = 50
+  [[menus.main]]
+    name = "News"
+    pageRef = "/news"
+    weight = 60
+  [[menus.main]]
+    name = "Contact"
+    pageRef = "/contact"
+    weight = 70
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[imaging]
+  resampleFilter = "Lanczos"
+
+# The migrated tutorial pages under content/tutorials and content/teaching are HTML files.
+[security]
+  allowContent = ['^text/markdown$', '^text/html$']

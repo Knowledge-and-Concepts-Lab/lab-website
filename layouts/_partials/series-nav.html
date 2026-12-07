@@ -1,0 +1,27 @@
+{{/* For pages in a section whose _index has "series: true": a contents box (top) or previous/next links (bottom).
+     Usage: {{ partial "series-nav.html" (dict "page" . "where" "top") }} */}}
+{{ $cur := .page }}
+{{ with $cur.Parent }}{{ if .Params.series }}
+  {{ $pages := .Pages.ByWeight }}
+  {{ if eq $.where "top" }}
+    <nav class="series" aria-label="{{ .Title }}">
+      <p class="series-title">Part of <a href="{{ .RelPermalink }}">{{ .Title }}</a></p>
+      <ol>
+        {{ range $pages }}
+          <li>{{ if eq .RelPermalink $cur.RelPermalink }}<strong aria-current="page">{{ .Title }}</strong>{{ else }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</li>
+        {{ end }}
+      </ol>
+    </nav>
+  {{ else }}
+    {{ $prev := "" }}{{ $next := "" }}{{ $found := false }}
+    {{ range $pages }}
+      {{ if eq .RelPermalink $cur.RelPermalink }}{{ $found = true }}
+      {{ else if not $found }}{{ $prev = . }}
+      {{ else if not $next }}{{ $next = . }}{{ end }}
+    {{ end }}
+    <nav class="series-pager">
+      {{ with $prev }}<a class="prev" href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ else }}<span></span>{{ end }}
+      {{ with $next }}<a class="next" href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}
+    </nav>
+  {{ end }}
+{{ end }}{{ end }}

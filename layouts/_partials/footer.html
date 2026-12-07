@@ -1,0 +1,24 @@
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h2 class="footer-title">Knowledge and Concepts Lab</h2>
+      <address>
+        {{ range site.Params.address }}{{ . }}<br>{{ end }}
+        <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>
+      </address>
+    </div>
+    <div>
+      <h2 class="footer-title">Affiliations</h2>
+      {{ partial "affiliations.html" (dict "compact" true) }}
+    </div>
+    <div>
+      <h2 class="footer-title">Elsewhere</h2>
+      <ul class="plain">
+        <li><a href="{{ site.Params.github }}">GitHub</a></li>
+        {{ range hugo.Data.social.accounts }}<li><a href="{{ .url }}" rel="me">{{ .name }}</a></li>{{ end }}
+        <li><a href="{{ "news/index.xml" | relURL }}">News feed (RSS)</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-base">© {{ now.Year }} Knowledge and Concepts Lab</div>
+</footer>

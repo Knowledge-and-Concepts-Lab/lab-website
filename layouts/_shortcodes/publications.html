@@ -1,0 +1,57 @@
+{{ $pubs := partialCached "pubs/load.html" . }}
+{{ $kinds := slice
+  (dict "id" "article" "label" "Journal articles")
+  (dict "id" "proceedings" "label" "Conference papers")
+  (dict "id" "chapter" "label" "Chapters")
+  (dict "id" "book" "label" "Books")
+  (dict "id" "preprint" "label" "Preprints")
+  (dict "id" "thesis" "label" "Thesis")
+  (dict "id" "abstract" "label" "Abstracts")
+}}
+<div class="pub-controls" role="search">
+  <label class="visually-hidden" for="pub-search">Search publications</label>
+  <input id="pub-search" type="search" placeholder="Search by title, author, journal or year…">
+  <div class="chips" role="group" aria-label="Filter by type">
+    <button class="chip" data-filter="all" aria-pressed="true">All <span>{{ len (where $pubs "keywords" "ne" "abstract") }}</span></button>
+    {{ range $kinds }}
+      {{ $n := len (where $pubs "keywords" .id) }}
+      {{ if $n }}<button class="chip" data-filter="{{ .id }}" aria-pressed="false">{{ .label }} <span>{{ $n }}</span></button>{{ end }}
+    {{ end }}
+  </div>
+  <p class="pub-note">"All" leaves out conference abstracts. Names in bold are lab members.</p>
+</div>
+<div id="pub-results">
+  {{ $years := slice }}{{ range $pubs }}{{ $years = $years | append .year }}{{ end }}
+  {{ range uniq $years }}
+    {{ $y := . }}
+    <section class="pub-year-group">
+      <h2 class="pub-year-head">{{ with $y }}{{ . }}{{ else }}Undated{{ end }}</h2>
+      <ol class="pub-list">
+        {{ range where $pubs "year" $y }}{{ partial "pubs/item.html" (dict "e" .) }}{{ end }}
+      </ol>
+    </section>
+  {{ end }}
+</div>
+<p id="pub-empty" hidden>No publications match.</p>
+<script>
+(function(){
+  var items=[].slice.call(document.querySelectorAll('#pub-results .pub')),
+      groups=[].slice.call(document.querySelectorAll('.pub-year-group')),
+      chips=[].slice.call(document.querySelectorAll('.chip')),
+      input=document.getElementById('pub-search'), filter='all';
+  function apply(){
+    var q=input.value.trim().toLowerCase(), shown=0;
+    items.forEach(function(li){
+      var k=li.dataset.kind, okType = filter==='all' ? k!=='abstract' : k===filter;
+      var okText = !q || li.textContent.toLowerCase().indexOf(q)>-1;
+      li.hidden=!(okType&&okText); if(!li.hidden) shown++;
+    });
+    groups.forEach(function(g){ g.hidden=!g.querySelector('.pub:not([hidden])'); });
+    document.getElementById('pub-empty').hidden = shown>0;
+  }
+  chips.forEach(function(c){ c.addEventListener('click',function(){
+    filter=c.dataset.filter; chips.forEach(function(x){x.setAttribute('aria-pressed', x===c)}); apply(); }); });
+  input.addEventListener('input',apply);
+  apply();
+})();
+</script>

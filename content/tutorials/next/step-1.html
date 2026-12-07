@@ -1,0 +1,27 @@
+---
+title: "Replicating a NEXT experiment: Step 1"
+url: "/next-tutorial/replicating-a-next-experiment-step-1/"
+weight: 32
+legacy: true
+migrated: true
+---
+<p>This step largely references the instructions on the NEXT wiki, <a href="https://github.com/nextml/NEXT/wiki/AMI-launch">Launching NEXT on EC2</a></p>
+<ol>
+<li>Follow the steps on the NEXT wiki, <a href="https://github.com/nextml/NEXT/wiki/Launching-on-EC2-via-AMI">Launching NEXT on EC2</a>. When your instance has a status of <strong>Running</strong>, return to this page.</li>
+<li>For persistent data storage, we need to create a bucket in AWS S3. From AWS, click on the orange cube, then Storage-&gt;S3.<a href="/files/tutorials/AWS-bucket.png"><img src="/files/tutorials/AWS-bucket.png" alt="" width="822" height="621" /></a></li>
+<li>Click Create Bucket.<br />
+<img src="/files/tutorials/CreateBucket1.png" alt="" width="620" height="148" /></li>
+<li>Give your bucket a meaningful name, and save the name in your Experiment Details file. The bucket name is required each time you launch a new experiment. Create the name, make sure Region is set to Oregon, and click Create.<br />
+<img src="/files/tutorials/CreateBucket2.png" alt="" width="721" height="346" /></li>
+<li>Now that your bucket has been created and your instance is set up and running, you can start setting up and running experiments from your web browser. The URL for your instance is the Public DNS that appears in the bottom frame once your instance is running. It will look something like this: <strong>ec2-35-163-34-6.us-west-2.compute.amazonaws.com </strong>(but with different numbers before us-west-2.computer.amazonaws.com)<strong><br />
+</strong><strong><br />
+</strong>Copy the Public DNS and paste it into a new browser tab AND ADD <strong>:8000/home</strong>/ AFTER <strong>amazonaws.com</strong>.<strong> </strong>So the full URL should look like:<strong> http://ec2-35-162-166-198.us-west-2.compute.amazonaws.com:8000/home/ </strong>If everything has been set up correctly, you will see a screen that looks like this:<img src="/files/tutorials/Screen-Shot-2016-12-02-at-12.37.22-PM.png" alt="" width="1262" height="502" /></p>
+<p><img src="/files/tutorials/Screen-Shot-2016-12-02-at-12.37.22-PM.png" alt="" />HOORAY. You are now ready to set up and/or run experiments! When you have finished setting up and/or running your experiment, return to the EC2 Dashboard and select your instance name. Then go to <strong>Actions -&gt; Instance State -&gt; Stop</strong>. <strong>DO NOT CLICK TERMINATE</strong>. Terminating your instance will erase all your data!</li>
+</ol>
+<p><strong>Ready for <a href="/next-tutorial/replicating-a-next-experiment-step-2/">Step 2</a>?</strong></p>
+
+<p><strong>Important Notes</strong></p>
+<ul>
+<li>You do not need to create an access key, secret key, bucket name, and keypair each time you want to run an experiment. A typical use case would be to set up a NEXT instance and use that instance for multiple experiments, stopping and starting the instance in between participant sessions. When the instance is in a <strong>Stopped</strong> state, you may accumulate small charges for S3 data storage, but most charges arise from keeping the instance <strong>Running</strong>.</li>
+<li><strong>The Public DNS URL changes</strong> <strong>each time you start and stop an instance</strong>. For example: You have participants scheduled to do an experiment on Thursday. On Monday, you set up your experiment on NEXT and test it to make sure it works. When you are satisfied, stop the NEXT instance so charges don’t accumulate for unused server time. On Thursday, a couple hours before participants arrive, go back to the EC2 Dashboard and start your instance. This is the URL that you will give to your participants. If you are using Qualtrics to link to your NEXT study, <strong>you must update all URLs in Qualtrics to the active URL, each time you start and stop a NEXT instance</strong>.</li>
+</ul>
