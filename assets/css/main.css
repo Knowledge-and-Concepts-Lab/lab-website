@@ -268,3 +268,6 @@ ul.former li.who { break-inside: avoid; }
 /* Small floated picture inside page text ({{< inset >}}) */
 .prose img.inset { float: left; height: auto; margin: .3rem 1.5rem .8rem 0; border: 0; border-radius: 0; background: none; mix-blend-mode: multiply; shape-outside: margin-box; }
 @media (max-width: 600px) { .prose img.inset { float: none; margin: 0 auto 1rem; } }
+
+/* Short highlighted note at the top of a page (e.g. the publication-map link on /publications/) */
+.callout { max-width: 48rem; box-sizing: border-box; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--violet); border-radius: var(--radius); padding: .7rem 1.1rem; font-size: .95rem; }

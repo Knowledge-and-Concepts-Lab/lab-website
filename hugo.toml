@@ -12,7 +12,7 @@ enableRobotsTXT = true
   address = ["Institute of Cognitive Neuroscience", "University College London", "17 Queen Square", "London WC1N 3AZ", "United Kingdom"]
   # "Open in Colab" buttons on the TensorFlow tutorials. Colab opens notebooks from GitHub, so turn this on
   # only once the lab-website repository is public (at launch).
-  colab = false
+  colab = true
   notebookRepo = "Knowledge-and-Concepts-Lab/lab-website/blob/main"
 
 [menus]
