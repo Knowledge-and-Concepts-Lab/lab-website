@@ -1,14 +1,11 @@
 # Builds the site with Hugo and deploys it to GitHub Pages.
-# Until launch it only runs when started by hand (Actions tab → Deploy site → Run workflow).
-# At launch: enable Pages (Settings → Pages → Source: GitHub Actions) and uncomment the push trigger
-# below so every push to main redeploys.
-# Once the repository is public, also set colab = true in hugo.toml to show the "Open in Colab" buttons.
+# Runs on every push to main, or by hand (Actions tab → Deploy site → Run workflow).
 
 name: Deploy site
 
 on:
-  # push:
-  #   branches: [main]
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
