@@ -54,33 +54,33 @@ groups:
 # Alumni table: "url" links the name (personal site); "now" is the Next column and "now_url" links it.
 # "with" (optional) notes a co-supervised student's home institution and primary supervisor.
 alumni:
-  - { name: Ivette Colón, role: PhD, year: 2026, bib: "Colón, Y.", url: "https://ivettecolon.org/", now: "Postdoctoral fellow, McGill University" }
-  - { name: Siddharth Suresh, role: PhD, year: 2026, bib: "Suresh, S.", url: "https://www.sidsuresh.com/", now: "Amazon" }
-  - { name: Kushin Mukherjee, role: PhD, year: 2025, bib: "Mukherjee, K.", url: "https://kushinm.com/", now: "Postdoctoral scholar with Judy Fan, Stanford University", now_url: "https://profiles.stanford.edu/kushin-mukherjee" }
-  - { name: Clint Jensen, role: PhD, year: 2025, bib: "Jensen, C.", now: "Lecturer, Department of Psychology, UW–Madison" }
+  - { name: Ivette Colón, photo: ivette-colon.jpg, role: PhD, year: 2026, bib: "Colón, Y.", url: "https://ivettecolon.org/", now: "Postdoctoral fellow, McGill University" }
+  - { name: Siddharth Suresh, photo: siddharth-suresh.jpg, role: PhD, year: 2026, bib: "Suresh, S.", url: "https://www.sidsuresh.com/", now: "Amazon" }
+  - { name: Kushin Mukherjee, photo: kushin-mukherjee.jpg, role: PhD, year: 2025, bib: "Mukherjee, K.", url: "https://kushinm.com/", now: "Postdoctoral scholar with Judy Fan, Stanford University", now_url: "https://profiles.stanford.edu/kushin-mukherjee" }
+  - { name: Clint Jensen, photo: clint-jensen.jpg, role: PhD, year: 2025, bib: "Jensen, C.", now: "Lecturer, Department of Psychology, UW–Madison" }
   # Sean is moving to Microsoft AI soon: update "now" when he does.
-  - { name: Sean Yun-Shiuan Chuang, role: PhD, year: 2024, bib: "Chuang, Y.", now: "Data scientist, PayPal" }
-  - { name: Vincent Frigo, role: PhD, year: 2022, bib: "Frigo, V.", now: "Postdoctoral researcher, UW–Madison" }
+  - { name: Sean Yun-Shiuan Chuang, photo: sean-chuang.png, role: PhD, year: 2024, bib: "Chuang, Y.", now: "Data scientist, PayPal" }
+  - { name: Vincent Frigo, photo: vince-frigo.jpg, role: PhD, year: 2022, bib: "Frigo, V.", now: "Postdoctoral researcher, UW–Madison" }
   # Pablo: Tim thinks JPMorgan Chase but has lost track. Confirm before publishing.
-  - { name: Pablo Caceres Maldonado, role: PhD, year: 2022, url: "https://github.com/pabloinsente", now: "JPMorgan Chase" }
-  - { name: April Murphy, role: PhD, year: 2018, bib: "Murphy, A.", now: "Data scientist, Carnegie Learning", now_url: "https://www.carnegielearning.com/" }
-  - { name: Chris Cox, role: PhD, year: 2017, bib: "Cox, C.", now: "Associate Professor, Louisiana State University", now_url: "https://lsu.edu/hss/psychology/faculty/cognitive/cox.php" }
-  - { name: Lang Chen, role: PhD, year: 2014, bib: "Chen, L.", now: "Associate Professor, Santa Clara University", now_url: "https://www.scu.edu/cas/psychology/faculty-and-staff/lang-chen/" }
+  - { name: Pablo Caceres Maldonado, photo: pablo-maldonado.jpg, role: PhD, year: 2022, url: "https://github.com/pabloinsente", now: "JPMorgan Chase" }
+  - { name: April Murphy, photo: april-murphy.jpg, role: PhD, year: 2018, bib: "Murphy, A.", now: "Data scientist, Carnegie Learning", now_url: "https://www.carnegielearning.com/" }
+  - { name: Chris Cox, photo: chris-cox.jpg, role: PhD, year: 2017, bib: "Cox, C.", now: "Associate Professor, Louisiana State University", now_url: "https://lsu.edu/hss/psychology/faculty/cognitive/cox.php" }
+  - { name: Lang Chen, photo: lang-chen.jpg, role: PhD, year: 2014, bib: "Chen, L.", now: "Associate Professor, Santa Clara University", now_url: "https://www.scu.edu/cas/psychology/faculty-and-staff/lang-chen/" }
 
 # Co-supervised PhD graduates: closely involved with the lab, primary supervisor elsewhere.
 # "home" is their department or institution; "supervisor" is the primary supervisor. Newest first.
 cosupervised:
-  - { name: Tyler Giallanza, year: 2025, home: "Princeton Neuroscience Institute, Princeton University", supervisor: Jon Cohen, bib: "Giallanza, T.", url: "https://tylergiallanza.github.io", now: "Amazon" }
-  - { name: Saskia Frisby, year: 2024, home: "MRC Cognition and Brain Sciences Unit, University of Cambridge", supervisor: Matt Lambon Ralph, bib: "Frisby, S.", now: "Lambon Ralph group, MRC Cognition and Brain Sciences Unit", now_url: "https://www.mrc-cbu.cam.ac.uk/people/saskia-frisby/" }
+  - { name: Tyler Giallanza, photo: tyler-giallanza.png, year: 2025, home: "Princeton Neuroscience Institute, Princeton University", supervisor: Jon Cohen, bib: "Giallanza, T.", url: "https://tylergiallanza.github.io", now: "Amazon" }
+  - { name: Saskia Frisby, photo: saskia-frisby.png, year: 2024, home: "MRC Cognition and Brain Sciences Unit, University of Cambridge", supervisor: Matt Lambon Ralph, bib: "Frisby, S.", now: "Lambon Ralph group, MRC Cognition and Brain Sciences Unit", now_url: "https://www.mrc-cbu.cam.ac.uk/people/saskia-frisby/" }
   - { name: Blake J. Mason, year: 2020, home: "Electrical and Computer Engineering, UW–Madison", supervisor: Rob Nowak, bib: "Mason, B.", now: "Amazon" }
-  - { name: Urvashi Oswal, year: 2019, home: "Electrical and Computer Engineering, UW–Madison", supervisor: Rob Nowak, bib: "Oswal, U.", now: "Oracle" }
+  - { name: Urvashi Oswal, photo: urvashi-oswal.jpg, year: 2019, home: "Electrical and Computer Engineering, UW–Madison", supervisor: Rob Nowak, bib: "Oswal, U.", now: "Oracle" }
   - { name: Bryan R. Gibson, year: 2014, home: "Computer Sciences, UW–Madison", supervisor: Jerry (Xiaojin) Zhu, bib: "Gibson, B.", now: "Director of AI & Data Science, Russell Reynolds Associates" }
   - { name: Nikhil Rao, year: 2014, home: "Electrical and Computer Engineering, UW–Madison", supervisor: Rob Nowak, bib: "Rao, N.", url: "https://sites.google.com/view/raonikhil/home", now: "Amazon" }
 
 former:
   - { name: Claire Peplinski, role: research assistant }
   - { name: Zach Studdiford, role: undergraduate RA, bib: "Studdiford, Z.", now: "graduate student, UC San Diego" }
-  - { name: Declan Campbell, role: undergraduate RA, now: "PhD student, Princeton University" }
+  - { name: Declan Campbell, photo: declan-campbell.png, role: undergraduate RA, now: "PhD student, Princeton University" }
   - { name: Qihong Lu, role: undergraduate RA, now: "PhD, Princeton University" }
   - { name: Laura Battaglia, role: undergraduate RA, now: "PhD student, University of Manchester" }
   - { name: Michelle Dunk, role: undergraduate RA, now: "PhD, University of Wisconsin–Milwaukee" }

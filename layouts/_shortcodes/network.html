@@ -1,10 +1,20 @@
+{{- /* {{< network >}}: current collaborators grouped by institution. {{< network "mentors" >}} or {{< network "prior" >}}:
+  a flat list from data/network.yaml, each person with an affiliation. */ -}}
+{{ with .Get 0 }}
+  <ul class="plain network-flat">
+    {{ range index hugo.Data.network . }}
+      <li class="who">{{ partial "avatar.html" . }}<span>{{ with .url }}<a href="{{ . }}">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}{{ with .affiliation }} <span class="muted">· {{ . }}</span>{{ end }}{{ with .note }} <span class="muted">({{ . }})</span>{{ end }}</span></li>
+    {{ end }}
+  </ul>
+{{ else }}
 {{ range hugo.Data.network.institutions }}
   <section class="network-inst">
     <h3>{{ with .url }}<a href="{{ . }}">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}{{ with .place }} <span class="muted">· {{ . }}</span>{{ end }}</h3>
     <ul class="plain">
       {{ range .people }}
-        <li>{{ with .url }}<a href="{{ . }}">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}{{ with .unit }} <span class="muted">({{ . }})</span>{{ end }}{{ with .topics }}. {{ . }}{{ end }}</li>
+        <li class="who">{{ partial "avatar.html" . }}<span>{{ with .url }}<a href="{{ . }}">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}{{ with .unit }} <span class="muted">({{ . }})</span>{{ end }}{{ with .topics }}. {{ . }}{{ end }}</span></li>
       {{ end }}
     </ul>
   </section>
+{{ end }}
 {{ end }}

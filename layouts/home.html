@@ -11,7 +11,7 @@
       </p>
     </div>
     <figure class="hero-figure">
-      <img src="{{ "images/brain.jpg" | relURL }}" alt="Illustration of a human brain in pale, softly lit colours" width="300" height="327">
+      {{ partial "pubmap-thumb.html" . }}
     </figure>
   </div>
   <div class="wrap">{{ partial "affiliations.html" (dict) }}</div>

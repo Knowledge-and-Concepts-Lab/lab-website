@@ -1,0 +1,100 @@
+# Topic labels for the publication map (/publications/map/). Edit freely; Hugo reads this file directly.
+#   name:  shown in the legend, tooltips and the list of papers by topic
+#   lines: the label drawn on the map, one item per line (defaults to name on one line)
+#   x, y:  where the label's centre goes, in map coordinates: x 0-1000 left to right, y 0-700 top to
+#          bottom (the same coordinates as the dots in pubmap.json). place_labels.py sets them so labels sit
+#          beside their cluster without covering dots; rerun it after changing lines. To fix a label by
+#          hand, set x and y and add pinned: true under it, and place_labels.py will leave it alone.
+# Keys are cluster numbers from build_map.py. Rebuilding the map can renumber clusters: if it does, delete
+# this file, rerun build_map.py to regenerate it, and redo the edits.
+
+0:
+  name: "Semantic cognition: theory and models"
+  lines: ["Semantic cognition:", "theory and models"]
+  x: 408
+  y: 569
+  pinned: true
+  # members: 56 papers; words: semantic, knowledge, memory, neural, cognitive, representations
+
+1:
+  name: "Semantic impairment"
+  lines: ["Semantic", "impairment"]
+  x: 107
+  y: 83
+  pinned: true
+  # members: 32 papers; words: semantic, patients, dementia, knowledge, words, impairment
+
+2:
+  name: "Language models, agents and beliefs"
+  lines: ["Language models,", "agents and beliefs"]
+  x: 925
+  y: 309
+  pinned: true
+  # members: 23 papers; words: human, beliefs, llms, language, opinion, learning
+
+3:
+  name: "Human and machine learning"
+  lines: ["Human and", "machine learning"]
+  x: 745
+  y: -10
+  pinned: true
+  # members: 19 papers; words: learning, human, category, semi-supervised, unlabeled, categorization
+
+4:
+  name: "Vision, drawings and deep networks"
+  lines: ["Vision, drawings", "and deep networks"]
+  x: 702
+  y: 694
+  pinned: true
+  # members: 15 papers; words: visual, human, drawings, structure, object, semantic
+
+5:
+  name: "Colour concepts"
+  lines: ["Colour", "concepts"]
+  x: 800
+  y: 544
+  pinned: true
+  # members: 13 papers; words: color, associations, space, ratings, concepts, learning
+
+6:
+  name: "Distributed codes in brain imaging"
+  lines: ["Distributed codes", "in brain imaging"]
+  x: 663
+  y: 430
+  pinned: true
+  # members: 11 papers; words: distributed, neural, fmri, brain, imaging, functional
+
+7:
+  name: "Object recognition"
+  lines: ["Object", "recognition"]
+  x: 267
+  y: 73
+  pinned: true
+  # members: 10 papers; words: animals, preference, damage, objects, fusiform, activation
+
+8:
+  name: "Auditory perception"
+  lines: ["Auditory", "perception"]
+  x: 629
+  y: 182
+  pinned: true
+  # members: 5 papers; words: correlation, sounds, complex, efficient, correlated, dimensions
+
+# Smaller labels for sub-groups of papers, drawn in the colour of "cluster". "papers" lists the bib keys of the
+# papers labelled; place_labels.py puts the label next to them (or set x, y and pinned: true to place it by hand).
+sublabels:
+  - lines: ["Sleep and", "consolidation"]
+    cluster: 0
+    papers: [Schapiro2017sleep, Schapiro2013role]
+    x: 301
+    y: 639
+  - lines: ["Mathematics", "learning"]
+    cluster: 5
+    papers: [Murphy2022models, Jensen2019symbol, Alibali2015connecting, Murphy2015beyond]
+    x: 986
+    y: 448
+  - lines: ["Lateralization", "in the mouse"]
+    cluster: 7
+    papers: [Rogers1998arousal, BulmanFleming1997mouse]
+    x: 353
+    y: 12

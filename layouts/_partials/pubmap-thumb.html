@@ -1,0 +1,25 @@
+{{- /*
+  Small square picture of the publication map (dots and links only), linking to the full map. Drawn from
+  data/pubmap.json, so it follows the map whenever build_map.py is rerun. The map's 1000 x 700 layout is stretched to
+  a square, which is fine at this size.
+*/ -}}
+{{- $m := hugo.Data.pubmap -}}
+{{- $palette := slice "#257de0" "#f47230" "#00b894" "#f2a600" "#ee7fac" "#008a17" "#6a4ce2" "#ec4647" "#8a8f98" -}}
+{{- $S := 300.0 }}{{ $pad := 14.0 }}{{ $k := div (sub $S (mul 2 $pad)) 1000.0 }}{{ $ky := div (sub $S (mul 2 $pad)) 700.0 -}}
+{{- $pos := dict -}}
+{{- range $m.nodes }}{{ $pos = merge $pos (dict .key (dict "x" (add $pad (mul .x $k)) "y" (add $pad (mul .y $ky)))) }}{{ end -}}
+<a class="pubmap-thumb" href="{{ "publications/map/" | relURL }}">
+  <svg viewBox="0 0 {{ $S }} {{ $S }}" width="300" height="300" role="img" aria-label="Map of the lab's {{ len $m.nodes }} publications, grouped by topic">
+    <g stroke="#cfc8bd" stroke-width=".5" stroke-opacity=".7">
+      {{- range $m.edges }}{{ $a := index $pos (index . 0) }}{{ $b := index $pos (index . 1) }}
+      <line x1="{{ $a.x | lang.FormatNumber 1 }}" y1="{{ $a.y | lang.FormatNumber 1 }}" x2="{{ $b.x | lang.FormatNumber 1 }}" y2="{{ $b.y | lang.FormatNumber 1 }}"/>
+      {{- end }}
+    </g>
+    <g>
+      {{- range $m.nodes }}{{ $p := index $pos .key }}
+      <circle cx="{{ $p.x | lang.FormatNumber 1 }}" cy="{{ $p.y | lang.FormatNumber 1 }}" r="{{ if eq .kind "abstract" }}2.2{{ else }}3.2{{ end }}" fill="{{ index $palette (mod (int .cluster) 9) }}"/>
+      {{- end }}
+    </g>
+  </svg>
+  <span class="pubmap-thumb-caption">Explore a map of our publications →</span>
+</a>

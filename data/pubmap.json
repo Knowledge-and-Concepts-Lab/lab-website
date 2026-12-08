@@ -1,0 +1,6026 @@
+{
+ "generated": "2026-12-08",
+ "model": "sentence-transformers/all-mpnet-base-v2",
+ "k": 5,
+ "clusters": [
+  {
+   "id": 0,
+   "size": 56,
+   "words": [
+    "semantic",
+    "knowledge",
+    "memory",
+    "neural",
+    "cognitive",
+    "representations"
+   ],
+   "label": "Semantic cognition: theory and models",
+   "lx": 416,
+   "ly": 353
+  },
+  {
+   "id": 1,
+   "size": 32,
+   "words": [
+    "semantic",
+    "patients",
+    "dementia",
+    "knowledge",
+    "words",
+    "impairment"
+   ],
+   "label": "Semantic impairment: dementia and aphasia",
+   "lx": 144,
+   "ly": 213
+  },
+  {
+   "id": 2,
+   "size": 23,
+   "words": [
+    "human",
+    "beliefs",
+    "llms",
+    "language",
+    "opinion",
+    "learning"
+   ],
+   "label": "Language models, agents and beliefs",
+   "lx": 911,
+   "ly": 125
+  },
+  {
+   "id": 3,
+   "size": 19,
+   "words": [
+    "learning",
+    "human",
+    "category",
+    "semi-supervised",
+    "unlabeled",
+    "categorization"
+   ],
+   "label": "Category and semi-supervised learning",
+   "lx": 676,
+   "ly": 41
+  },
+  {
+   "id": 4,
+   "size": 15,
+   "words": [
+    "visual",
+    "human",
+    "drawings",
+    "structure",
+    "object",
+    "semantic"
+   ],
+   "label": "Vision, drawings and deep networks",
+   "lx": 658,
+   "ly": 599
+  },
+  {
+   "id": 5,
+   "size": 13,
+   "words": [
+    "color",
+    "associations",
+    "space",
+    "ratings",
+    "concepts",
+    "learning"
+   ],
+   "label": "Colour concepts and mental representation",
+   "lx": 833,
+   "ly": 473
+  },
+  {
+   "id": 6,
+   "size": 11,
+   "words": [
+    "distributed",
+    "neural",
+    "fmri",
+    "brain",
+    "imaging",
+    "functional"
+   ],
+   "label": "Distributed codes in brain imaging",
+   "lx": 671,
+   "ly": 342
+  },
+  {
+   "id": 7,
+   "size": 10,
+   "words": [
+    "animals",
+    "preference",
+    "damage",
+    "objects",
+    "fusiform",
+    "activation"
+   ],
+   "label": "Animals, objects and the fusiform",
+   "lx": 315,
+   "ly": 144
+  },
+  {
+   "id": 8,
+   "size": 5,
+   "words": [
+    "correlation",
+    "sounds",
+    "complex",
+    "efficient",
+    "correlated",
+    "dimensions"
+   ],
+   "label": "Auditory perception and efficient coding",
+   "lx": 603,
+   "ly": 208
+  }
+ ],
+ "nodes": [
+  {
+   "key": "Li2026faces",
+   "title": "Are Faces, Places, and Objects Encoded in the Same Locations across Individual Brains?",
+   "year": "2026",
+   "kind": "proceedings",
+   "cluster": 6,
+   "abstract": true,
+   "x": 683.6,
+   "y": 395.9,
+   "neighbours": [
+    "Li2025iterated",
+    "Cox2021finding",
+    "Liknow",
+    "Oswal2016representational",
+    "Rao2013sparse"
+   ]
+  },
+  {
+   "key": "Suresh2026semantic",
+   "title": "AI‐Enhanced Semantic Feature Norms for 786 Concepts",
+   "year": "2026",
+   "kind": "article",
+   "cluster": 2,
+   "abstract": true,
+   "x": 853.7,
+   "y": 258.9,
+   "neighbours": [
+    "Mukherjee2023humanmachine",
+    "Suresh2023semantic",
+    "Studdiford2026uncovering",
+    "Studdiford2026evaluating",
+    "Suresh2023conceptual"
+   ]
+  },
+  {
+   "key": "Frisby2026spectral",
+   "title": "All spectral frequencies of neural activity reveal semantic representation in the human anterior ventral temporal cortex",
+   "year": "2026",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 552.4,
+   "y": 313.7,
+   "neighbours": [
+    "Frisby2026multidimensional",
+    "Rogers2021evidence",
+    "Frisby2025comparative",
+    "Cox2024representational",
+    "ROGERS2018x"
+   ]
+  },
+  {
+   "key": "Giallanza2026integrated",
+   "title": "An Integrated Model of Semantics and Control, Part 2: Solving the Similarity Paradox Through Context Inference",
+   "year": "2026",
+   "kind": "preprint",
+   "cluster": 0,
+   "abstract": true,
+   "x": 463.8,
+   "y": 472.2,
+   "neighbours": [
+    "Giallanza2025integrated",
+    "Rogers2024human",
+    "Rogers2000theories",
+    "Rogers2004semantic",
+    "Rogers2008ofsemantic"
+   ]
+  },
+  {
+   "key": "Coln2026idiosyncratic",
+   "title": "Idiosyncratic codes in distributed minds",
+   "year": "2026",
+   "kind": "proceedings",
+   "cluster": 0,
+   "abstract": false,
+   "x": 535.4,
+   "y": 418.8,
+   "neighbours": [
+    "Rogers2016understanding",
+    "Rogers2021evidence",
+    "Rogers2014parallel",
+    "Rogers2008simple",
+    "Mukherjee2022images"
+   ]
+  },
+  {
+   "key": "Zimnicki2026motifs",
+   "title": "Motifs in mental representations of low-level perceptual features",
+   "year": "2026",
+   "kind": "proceedings",
+   "cluster": 5,
+   "abstract": true,
+   "x": 774.1,
+   "y": 517.5,
+   "neighbours": [
+    "Zimnicki2025triadic",
+    "Coln2025finding",
+    "Colon2023yours",
+    "Mukherjee2022colorconcept",
+    "Mukherjee2026colorconcept"
+   ]
+  },
+  {
+   "key": "Mukherjee2026colorconcept",
+   "title": "Color–concept associations reveal a new conceptual space",
+   "year": "2026",
+   "kind": "article",
+   "cluster": 5,
+   "abstract": true,
+   "x": 816.7,
+   "y": 477.7,
+   "neighbours": [
+    "Mukherjee2022colorconcept",
+    "Mukherjee2026large",
+    "Mukherjee2024estimating",
+    "Mukherjee2021mapping",
+    "Zimnicki2025triadic"
+   ]
+  },
+  {
+   "key": "Frisby2026multidimensional",
+   "title": "Multidimensional semantic representations emerge from multi-frequency representational similarity learning",
+   "year": "2026",
+   "kind": "preprint",
+   "cluster": 0,
+   "abstract": true,
+   "x": 542.7,
+   "y": 324.9,
+   "neighbours": [
+    "Frisby2026spectral",
+    "Cox2024representational",
+    "Frisby2025comparative",
+    "Rogers2021evidence",
+    "Frisby2023decoding"
+   ]
+  },
+  {
+   "key": "Rogers2026understanding",
+   "title": "Understanding Understanding: Reconnecting Theories of Human Semantic Knowledge",
+   "year": "2026",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 432.8,
+   "y": 404.3,
+   "neighbours": [
+    "Rogers2024human",
+    "Rogers2004semantic",
+    "Rogers2016conceptual",
+    "Frisby2023decoding",
+    "McClelland2009semantic"
+   ]
+  },
+  {
+   "key": "Mukherjee2026large",
+   "title": "Large Language Models Estimate Fine‐Grained Human Color–Concept Associations",
+   "year": "2026",
+   "kind": "article",
+   "cluster": 5,
+   "abstract": true,
+   "x": 843.4,
+   "y": 485.6,
+   "neighbours": [
+    "Mukherjee2024estimating",
+    "Mukherjee2021mapping",
+    "Mukherjee2026colorconcept",
+    "Mukherjee2022colorconcept",
+    "Zimnicki2025triadic"
+   ]
+  },
+  {
+   "key": "Rouse2026social",
+   "title": "Social concepts rely on a domain-general anterior-temporal hub and social “spokes” in ventral prefrontal cortex and insula",
+   "year": "2026",
+   "kind": "preprint",
+   "cluster": 1,
+   "abstract": true,
+   "x": 96.1,
+   "y": 117.5,
+   "neighbours": [
+    "Rouse2024socialsemantic",
+    "Adlam2005semantic",
+    "Rogers2006semantic",
+    "Rogers2022semantic",
+    "Adlam2006semantic"
+   ]
+  },
+  {
+   "key": "Frisby2026optimising",
+   "title": "Optimising 7T ‐ fMRI for Imaging Regions of Magnetic Susceptibility",
+   "year": "2026",
+   "kind": "article",
+   "cluster": 6,
+   "abstract": true,
+   "x": 640.1,
+   "y": 321.3,
+   "neighbours": [
+    "Cox2018connecting",
+    "Cox2015connecting",
+    "Frisby2025comparative",
+    "Liknow",
+    "Cox2021finding"
+   ]
+  },
+  {
+   "key": "Li2025iterated",
+   "title": "Iterated LASSO reveals highly distributed and variable representations of faces, places, and objects.",
+   "year": "2025",
+   "kind": "proceedings",
+   "cluster": 6,
+   "abstract": true,
+   "x": 682.9,
+   "y": 380.3,
+   "neighbours": [
+    "Li2026faces",
+    "Cox2021finding",
+    "Liknow",
+    "Oswal2016representational",
+    "Rao2013sparse"
+   ]
+  },
+  {
+   "key": "Zimnicki2025triadic",
+   "title": "Triadic comparisons reveal representational motifs in human color perception.",
+   "year": "2025",
+   "kind": "proceedings",
+   "cluster": 5,
+   "abstract": true,
+   "x": 791.2,
+   "y": 510.5,
+   "neighbours": [
+    "Zimnicki2026motifs",
+    "Mukherjee2022colorconcept",
+    "Mukherjee2026colorconcept",
+    "Mukherjee2021mapping",
+    "Mukherjee2026large"
+   ]
+  },
+  {
+   "key": "Mukherjee2025using",
+   "title": "Using drawings and deep neural networks to characterize the building blocks of human visual similarity",
+   "year": "2025",
+   "kind": "article",
+   "cluster": 4,
+   "abstract": true,
+   "x": 657.3,
+   "y": 612.9,
+   "neighbours": [
+    "Mukherjee2020finding",
+    "Suresh2023deep",
+    "Suresh2024categories",
+    "Jensen2023human",
+    "Mukherjee2020task"
+   ]
+  },
+  {
+   "key": "Chuang2025delusional",
+   "title": "The Delusional Hedge Algorithm as a Model of Human Learning From Diverse Opinions",
+   "year": "2025",
+   "kind": "article",
+   "cluster": 2,
+   "abstract": true,
+   "x": 955.9,
+   "y": 50.3,
+   "neighbours": [
+    "Frigo2023evidence",
+    "Frigo2020cognitive",
+    "Frigo2018other",
+    "Chuang2023wisdom",
+    "Chuang2024simulating"
+   ]
+  },
+  {
+   "key": "Jensen2025better",
+   "title": "Better than Goodenough? Evaluating new computational techniques for finding diagnostic structure in children’s drawings",
+   "year": "2025",
+   "kind": "article",
+   "cluster": 4,
+   "abstract": true,
+   "x": 674.4,
+   "y": 539.2,
+   "neighbours": [
+    "Jensen2023human",
+    "Jensen2024unfolding",
+    "Mukherjee2022images",
+    "Bozeat2003duck",
+    "Jensen2018children"
+   ]
+  },
+  {
+   "key": "Coln2025finding",
+   "title": "Finding motifs in mental representations of faces, places, and objects",
+   "year": "2025",
+   "kind": "proceedings",
+   "cluster": 5,
+   "abstract": false,
+   "x": 753.3,
+   "y": 529.6,
+   "neighbours": [
+    "Zimnicki2026motifs",
+    "Zimnicki2025triadic",
+    "Rogers2021evidence",
+    "Chen2012knowing",
+    "Hauk2007camel"
+   ]
+  },
+  {
+   "key": "Zhou2025bridging",
+   "title": "Bridging the Creativity Understanding Gap: Small-Scale Human Alignment Enables Expert-Level Humor Ranking in LLMs",
+   "year": "2025",
+   "kind": "proceedings",
+   "cluster": 2,
+   "abstract": true,
+   "x": 834.8,
+   "y": 167.3,
+   "neighbours": [
+    "Zhang2024humor",
+    "Vartanian2023learning",
+    "Studdiford2026uncovering",
+    "Mukherjee2026large",
+    "Chuang2025probing"
+   ]
+  },
+  {
+   "key": "Studdiford2026uncovering",
+   "title": "Uncovering the computational ingredients that support human-like conceptual representations in large language models",
+   "year": "2026",
+   "kind": "proceedings",
+   "cluster": 2,
+   "abstract": true,
+   "x": 907.1,
+   "y": 242.3,
+   "neighbours": [
+    "Studdiford2026evaluating",
+    "Suresh2023conceptual",
+    "Suresh2023semantic",
+    "Suresh2026semantic",
+    "Giallanza2026integrated"
+   ]
+  },
+  {
+   "key": "Chuang2026debate",
+   "title": "DEBATE: A Large-Scale Benchmark for Evaluating Opinion Dynamics in Role-Playing LLM Agents",
+   "year": "2026",
+   "kind": "proceedings",
+   "cluster": 2,
+   "abstract": true,
+   "x": 918.2,
+   "y": 113.4,
+   "neighbours": [
+    "Chuang2024simulating",
+    "Chuang2023wisdom",
+    "Chuang2024beyond",
+    "Chuang2023computational",
+    "Chuang2025delusional"
+   ]
+  },
+  {
+   "key": "Chuang2025probing",
+   "title": "Probing LLM World Models: Enhancing Guesstimation with Wisdom of Crowds Decoding",
+   "year": "2025",
+   "kind": "proceedings",
+   "cluster": 2,
+   "abstract": true,
+   "x": 912.1,
+   "y": 169.7,
+   "neighbours": [
+    "Chuang2023wisdom",
+    "Chuang2024beyond",
+    "Studdiford2026uncovering",
+    "Chuang2024simulating",
+    "Zhou2025bridging"
+   ]
+  },
+  {
+   "key": "Giallanza2025integrated",
+   "title": "An integrated model of semantics and control.",
+   "year": "2025",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 454.4,
+   "y": 452.3,
+   "neighbours": [
+    "Rogers2024human",
+    "Rogers2026understanding",
+    "Giallanza2026integrated",
+    "Jackson2021reverseengineering",
+    "Musslick2019understanding"
+   ]
+  },
+  {
+   "key": "Jackson2025late",
+   "title": "Late maturation of semantic control promotes conceptual development",
+   "year": "2025",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 317.4,
+   "y": 395.1,
+   "neighbours": [
+    "Jackson2020positive",
+    "Rogers2004semantic",
+    "McClelland2009semantic",
+    "Jackson2021reverseengineering",
+    "McClelland2003parallel"
+   ]
+  },
+  {
+   "key": "Studdiford2026evaluating",
+   "title": "Evaluating steering techniques using human similarity judgments",
+   "year": "2026",
+   "kind": "proceedings",
+   "cluster": 2,
+   "abstract": true,
+   "x": 910.8,
+   "y": 254.9,
+   "neighbours": [
+    "Studdiford2026uncovering",
+    "Suresh2023conceptual",
+    "Suresh2023semantic",
+    "Suresh2026semantic",
+    "Giallanza2026integrated"
+   ]
+  },
+  {
+   "key": "Frisby2025comparative",
+   "title": "Comparative multivariate decoding adjudicates theories of semantic representation in the anterior temporal lobes and the rest of the cortex",
+   "year": "2025",
+   "kind": "preprint",
+   "cluster": 0,
+   "abstract": true,
+   "x": 524.0,
+   "y": 358.0,
+   "neighbours": [
+    "Frisby2023decoding",
+    "Cox2024representational",
+    "Rogers2021evidence",
+    "Rogers2022semantic",
+    "Frisby2026multidimensional"
+   ]
+  },
+  {
+   "key": "Coln2024semanticb",
+   "title": "Semantic distance organizes social knowledge: Insights from semantic dementia and cross-modal conceptual space",
+   "year": "2024",
+   "kind": "proceedings",
+   "cluster": 1,
+   "abstract": false,
+   "x": 32.5,
+   "y": 175.2,
+   "neighbours": [
+    "Coln2024semantic",
+    "Rouse2024socialsemantic",
+    "Patterson2006cognition",
+    "Jefferies2011premorbid",
+    "Hornberger2009judgments"
+   ]
+  },
+  {
+   "key": "Cox2024representational",
+   "title": "Representational similarity learning reveals a graded multidimensional semantic space in the human anterior temporal cortex",
+   "year": "2024",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 513.5,
+   "y": 333.2,
+   "neighbours": [
+    "Rogers2021evidence",
+    "Frisby2023decoding",
+    "Chen2017unified",
+    "Frisby2026multidimensional",
+    "Frisby2025comparative"
+   ]
+  },
+  {
+   "key": "Jensen2024unfolding",
+   "title": "Unfolding Structure in the Drawings of Cubes",
+   "year": "2024",
+   "kind": "proceedings",
+   "cluster": 4,
+   "abstract": true,
+   "x": 678.6,
+   "y": 564.9,
+   "neighbours": [
+    "Jensen2023human",
+    "Jensen2025better",
+    "Mukherjee2022images",
+    "Mukherjee2025using",
+    "Mukherjee2020finding"
+   ]
+  },
+  {
+   "key": "Suresh2024categories",
+   "title": "Categories vs Semantic Features: What shape the similarities people discern in photographs of objects?",
+   "year": "2024",
+   "kind": "proceedings",
+   "cluster": 4,
+   "abstract": true,
+   "x": 646.1,
+   "y": 633.2,
+   "neighbours": [
+    "Suresh2023deep",
+    "Mukherjee2025using",
+    "Mukherjee2020finding",
+    "Mukherjee2020task",
+    "Cox2024representational"
+   ]
+  },
+  {
+   "key": "Rouse2024socialsemantic",
+   "title": "Social-semantic knowledge in frontotemporal dementia and after anterior temporal lobe resection",
+   "year": "2024",
+   "kind": "article",
+   "cluster": 1,
+   "abstract": true,
+   "x": 106.0,
+   "y": 129.7,
+   "neighbours": [
+    "Rouse2026social",
+    "Rogers2006semantic",
+    "LambonRalph2012semantic",
+    "Rogers2015disorders",
+    "Adlam2005semantic"
+   ]
+  },
+  {
+   "key": "Coln2024semantic",
+   "title": "Semantic distance organizes social knowledge: Insights from semantic dementia and cross-modal conceptual space",
+   "year": "2024",
+   "kind": "preprint",
+   "cluster": 1,
+   "abstract": true,
+   "x": 36.7,
+   "y": 184.7,
+   "neighbours": [
+    "Coln2024semanticb",
+    "Hornberger2009judgments",
+    "Patterson2006cognition",
+    "Rogers2003there",
+    "Colon2023yours"
+   ]
+  },
+  {
+   "key": "Chuang2024beyond",
+   "title": "Beyond Demographics: Aligning Role-playing LLM-based Agents Using Human Belief Networks",
+   "year": "2024",
+   "kind": "proceedings",
+   "cluster": 2,
+   "abstract": true,
+   "x": 939.5,
+   "y": 144.7,
+   "neighbours": [
+    "Chuang2023wisdom",
+    "Chuang2026debate",
+    "Chuang2024simulating",
+    "Chuang2025probing",
+    "Studdiford2026evaluating"
+   ]
+  },
+  {
+   "key": "Zhang2024humor",
+   "title": "Humor in AI: Massive Scale Crowd-Sourced Preferences and Benchmarks for Cartoon Captioning",
+   "year": "2024",
+   "kind": "proceedings",
+   "cluster": 2,
+   "abstract": true,
+   "x": 838.1,
+   "y": 174.6,
+   "neighbours": [
+    "Zhou2025bridging",
+    "Mukherjee2026large",
+    "Studdiford2026uncovering",
+    "Vartanian2023learning",
+    "Chuang2025probing"
+   ]
+  },
+  {
+   "key": "Mukherjee2024estimating",
+   "title": "Estimating human color-concept associations from multimodal language models",
+   "year": "2024",
+   "kind": "abstract",
+   "cluster": 5,
+   "abstract": true,
+   "x": 840.1,
+   "y": 470.9,
+   "neighbours": [
+    "Mukherjee2026large",
+    "Mukherjee2026colorconcept",
+    "Mukherjee2022colorconcept",
+    "Mukherjee2021mapping",
+    "Zimnicki2025triadic"
+   ]
+  },
+  {
+   "key": "Chuang2024simulating",
+   "title": "Simulating Opinion Dynamics with Networks of LLM-based Agents",
+   "year": "2024",
+   "kind": "proceedings",
+   "cluster": 2,
+   "abstract": true,
+   "x": 938.4,
+   "y": 114.3,
+   "neighbours": [
+    "Chuang2026debate",
+    "Chuang2023wisdom",
+    "Chuang2023computational",
+    "Chuang2024beyond",
+    "Frigo2020cognitive"
+   ]
+  },
+  {
+   "key": "Rogers2024human",
+   "title": "Human Memory as a Magic Library",
+   "year": "2024",
+   "kind": "chapter",
+   "cluster": 0,
+   "abstract": true,
+   "x": 415.6,
+   "y": 414.6,
+   "neighbours": [
+    "Rogers2004semantic",
+    "Rogers2026understanding",
+    "Chen2014revisiting",
+    "Patterson2007where",
+    "Rogers2008ofsemantic"
+   ]
+  },
+  {
+   "key": "Jensen2023human",
+   "title": "Human perception and machine vision reveal rich latent structure in human figure drawings",
+   "year": "2023",
+   "kind": "article",
+   "cluster": 4,
+   "abstract": true,
+   "x": 669.0,
+   "y": 559.3,
+   "neighbours": [
+    "Jensen2024unfolding",
+    "Jensen2025better",
+    "Mukherjee2020finding",
+    "Mukherjee2025using",
+    "Mukherjee2022images"
+   ]
+  },
+  {
+   "key": "Frisby2023decoding",
+   "title": "Decoding semantic representations in mind and brain",
+   "year": "2023",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 485.2,
+   "y": 367.9,
+   "neighbours": [
+    "Chen2017unified",
+    "Chen2014revisiting",
+    "Frisby2025comparative",
+    "Cox2024representational",
+    "Ralph2017neural"
+   ]
+  },
+  {
+   "key": "Mukherjee2023humanmachine",
+   "title": "Human-machine cooperation for semantic feature listing",
+   "year": "2023",
+   "kind": "preprint",
+   "cluster": 2,
+   "abstract": true,
+   "x": 856.6,
+   "y": 244.5,
+   "neighbours": [
+    "Suresh2026semantic",
+    "Suresh2023semantic",
+    "Studdiford2026uncovering",
+    "Studdiford2026evaluating",
+    "Suresh2023conceptual"
+   ]
+  },
+  {
+   "key": "Sievert2023efficiently",
+   "title": "Efficiently Learning Relative Similarity Embeddings with Crowdsourcing",
+   "year": "2023",
+   "kind": "article",
+   "cluster": 2,
+   "abstract": true,
+   "x": 795.9,
+   "y": 269.4,
+   "neighbours": [
+    "Xu2012metric",
+    "Suresh2026semantic",
+    "Chuang2025probing",
+    "Castro2008human",
+    "Suresh2023deep"
+   ]
+  },
+  {
+   "key": "Frigo2023evidence",
+   "title": "Evidence for heuristic evidence weighting in real-world beliefs",
+   "year": "2023",
+   "kind": "proceedings",
+   "cluster": 2,
+   "abstract": true,
+   "x": 942.2,
+   "y": 32.3,
+   "neighbours": [
+    "Frigo2020cognitive",
+    "Chuang2025delusional",
+    "Frigo2018other",
+    "Frigo2019investigating",
+    "Kalish2011semisupervised"
+   ]
+  },
+  {
+   "key": "Colon2023yours",
+   "title": "Yours and ours: Individual and group differences in semantic organization from triplet judgements of faces",
+   "year": "2023",
+   "kind": "proceedings",
+   "cluster": 5,
+   "abstract": true,
+   "x": 764.8,
+   "y": 477.3,
+   "neighbours": [
+    "Coln2024semantic",
+    "Zimnicki2026motifs",
+    "Zimnicki2025triadic",
+    "Mukherjee2022colorconcept",
+    "Mukherjee2026colorconcept"
+   ]
+  },
+  {
+   "key": "Suresh2023semantic",
+   "title": "Semantic Feature Verification in FLAN-T5",
+   "year": "2023",
+   "kind": "preprint",
+   "cluster": 2,
+   "abstract": true,
+   "x": 872.3,
+   "y": 265.3,
+   "neighbours": [
+    "Suresh2026semantic",
+    "Mukherjee2023humanmachine",
+    "Suresh2023conceptual",
+    "Studdiford2026evaluating",
+    "Studdiford2026uncovering"
+   ]
+  },
+  {
+   "key": "Vartanian2023learning",
+   "title": "Learning interactions to boost human creativity with bandits and GPT-4",
+   "year": "2023",
+   "kind": "preprint",
+   "cluster": 2,
+   "abstract": true,
+   "x": 807.3,
+   "y": 140.0,
+   "neighbours": [
+    "Zhou2025bridging",
+    "Jun2013learning",
+    "Zhang2024humor",
+    "Rogers2017lucid",
+    "Mukherjee2022images"
+   ]
+  },
+  {
+   "key": "Chuang2023wisdom",
+   "title": "The Wisdom of Partisan Crowds: Comparing Collective Intelligence in Humans and LLM-based Agents",
+   "year": "2023",
+   "kind": "preprint",
+   "cluster": 2,
+   "abstract": true,
+   "x": 924.4,
+   "y": 134.5,
+   "neighbours": [
+    "Chuang2024simulating",
+    "Chuang2026debate",
+    "Chuang2024beyond",
+    "Chuang2025probing",
+    "Frigo2020cognitive"
+   ]
+  },
+  {
+   "key": "Suresh2023conceptual",
+   "title": "Conceptual structure coheres in human cognition but not in large language models",
+   "year": "2023",
+   "kind": "proceedings",
+   "cluster": 2,
+   "abstract": true,
+   "x": 893.2,
+   "y": 277.3,
+   "neighbours": [
+    "Suresh2023semantic",
+    "Rogers2026understanding",
+    "Studdiford2026evaluating",
+    "Studdiford2026uncovering",
+    "Rogers2016conceptual"
+   ]
+  },
+  {
+   "key": "Chuang2023computational",
+   "title": "Computational Agent-based Models in Opinion Dynamics: A Survey on Social Simulations and Empirical Studies",
+   "year": "2023",
+   "kind": "preprint",
+   "cluster": 2,
+   "abstract": true,
+   "x": 948.8,
+   "y": 96.6,
+   "neighbours": [
+    "Chuang2024simulating",
+    "Chuang2026debate",
+    "Frigo2020cognitive",
+    "Chuang2023wisdom",
+    "Chuang2024beyond"
+   ]
+  },
+  {
+   "key": "Suresh2023deep",
+   "title": "Can deep convolutional networks explain the semantic structure that humans see in photographs?",
+   "year": "2023",
+   "kind": "abstract",
+   "cluster": 4,
+   "abstract": true,
+   "x": 658.4,
+   "y": 638.4,
+   "neighbours": [
+    "Suresh2024categories",
+    "Mukherjee2020finding",
+    "Mukherjee2025using",
+    "Mukherjee2020task",
+    "Campbell2020disentangling"
+   ]
+  },
+  {
+   "key": "Chuang2023evolving",
+   "title": "Evolving Domain Adaptation of Pretrained Language Models for Text Classification",
+   "year": "2023",
+   "kind": "preprint",
+   "cluster": 2,
+   "abstract": true,
+   "x": 889.1,
+   "y": 109.1,
+   "neighbours": [
+    "Chuang2026debate",
+    "Chuang2024simulating",
+    "Studdiford2026uncovering",
+    "Chuang2023wisdom",
+    "Zhou2025bridging"
+   ]
+  },
+  {
+   "key": "Rogers2022semantic",
+   "title": "Semantic tiles or hub-and-spokes?",
+   "year": "2022",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 452.0,
+   "y": 325.9,
+   "neighbours": [
+    "Chen2017unified",
+    "Patterson2007where",
+    "Jackson2021reverseengineering",
+    "Frisby2023decoding",
+    "Rogers2021evidence"
+   ]
+  },
+  {
+   "key": "Mukherjee2022images",
+   "title": "From images to symbols: Drawing as a window into the mind",
+   "year": "2022",
+   "kind": "proceedings",
+   "cluster": 4,
+   "abstract": true,
+   "x": 646.6,
+   "y": 554.2,
+   "neighbours": [
+    "Jensen2023human",
+    "Jensen2024unfolding",
+    "Mukherjee2020finding",
+    "Jensen2025better",
+    "Mukherjee2025using"
+   ]
+  },
+  {
+   "key": "Murphy2022models",
+   "title": "Can models of learning in non-mathematical domains explain knowledge transfer in arithmetic?",
+   "year": "2022",
+   "kind": "preprint",
+   "cluster": 5,
+   "abstract": true,
+   "x": 1000.0,
+   "y": 485.9,
+   "neighbours": [
+    "Alibali2015connecting",
+    "Jensen2019symbol",
+    "Murphy2015beyond",
+    "Rogers2024human",
+    "Rogers2000theories"
+   ]
+  },
+  {
+   "key": "Mukherjee2022colorconcept",
+   "title": "Color-concept associations reveal an abstract conceptual space",
+   "year": "2022",
+   "kind": "abstract",
+   "cluster": 5,
+   "abstract": true,
+   "x": 812.9,
+   "y": 493.4,
+   "neighbours": [
+    "Mukherjee2026colorconcept",
+    "Zimnicki2025triadic",
+    "Mukherjee2021mapping",
+    "Mukherjee2026large",
+    "Mukherjee2024estimating"
+   ]
+  },
+  {
+   "key": "Jackson2021reverseengineering",
+   "title": "Reverse-engineering the cortical architecture for controlled semantic cognition",
+   "year": "2021",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 454.6,
+   "y": 359.1,
+   "neighbours": [
+    "Chen2017unified",
+    "Rogers2022semantic",
+    "Rogers2024human",
+    "Frisby2023decoding",
+    "Rogers2021evidence"
+   ]
+  },
+  {
+   "key": "Cox2021finding",
+   "title": "Finding Distributed Needles in Neural Haystacks",
+   "year": "2021",
+   "kind": "article",
+   "cluster": 6,
+   "abstract": true,
+   "x": 671.4,
+   "y": 362.4,
+   "neighbours": [
+    "Li2025iterated",
+    "Li2026faces",
+    "Cox2018connecting",
+    "Oswal2016representational",
+    "Liknow"
+   ]
+  },
+  {
+   "key": "Mukherjee2021mapping",
+   "title": "Mapping a low-dimensional space of color-concept associations",
+   "year": "2021",
+   "kind": "abstract",
+   "cluster": 5,
+   "abstract": true,
+   "x": 832.8,
+   "y": 504.8,
+   "neighbours": [
+    "Mukherjee2026large",
+    "Mukherjee2026colorconcept",
+    "Mukherjee2022colorconcept",
+    "Mukherjee2024estimating",
+    "Zimnicki2025triadic"
+   ]
+  },
+  {
+   "key": "Hoffman2021semantic",
+   "title": "Semantic diversity is best measured with unscaled vectors: Reply to Cevoli, Watkins and Rastle (2020)",
+   "year": "2021",
+   "kind": "article",
+   "cluster": 1,
+   "abstract": true,
+   "x": 0.0,
+   "y": 333.8,
+   "neighbours": [
+    "Hoffman2013semantic",
+    "Hoffman2011semantic",
+    "Rogers2016understanding",
+    "Mukherjee2022colorconcept",
+    "Suresh2026semantic"
+   ]
+  },
+  {
+   "key": "Rogers2021evidence",
+   "title": "Evidence for a deep, distributed and dynamic code for animacy in human ventral anterior temporal cortex",
+   "year": "2021",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 496.7,
+   "y": 330.1,
+   "neighbours": [
+    "Cox2024representational",
+    "Chen2017unified",
+    "Rogers2022semantic",
+    "Jackson2021reverseengineering",
+    "Patterson2007where"
+   ]
+  },
+  {
+   "key": "Campbell2020disentangling",
+   "title": "Disentangling Generativity in Visual Cognition",
+   "year": "2020",
+   "kind": "proceedings",
+   "cluster": 4,
+   "abstract": true,
+   "x": 682.2,
+   "y": 659.5,
+   "neighbours": [
+    "Suresh2023deep",
+    "Mukherjee2025using",
+    "Mukherjee2020task",
+    "Mukherjee2020finding",
+    "Suresh2024categories"
+   ]
+  },
+  {
+   "key": "Jackson2020positive",
+   "title": "Positive Effects of a Developmental Period Without Control",
+   "year": "2020",
+   "kind": "proceedings",
+   "cluster": 0,
+   "abstract": true,
+   "x": 306.3,
+   "y": 397.8,
+   "neighbours": [
+    "Jackson2025late",
+    "Musslick2019understanding",
+    "Rogers2024human",
+    "Rogers2004semantic",
+    "McClelland2009semantic"
+   ]
+  },
+  {
+   "key": "Mukherjee2020task",
+   "title": "How does task structure shape representations in deep neural networks?",
+   "year": "2020",
+   "kind": "proceedings",
+   "cluster": 4,
+   "abstract": true,
+   "x": 692.1,
+   "y": 631.4,
+   "neighbours": [
+    "Mukherjee2020finding",
+    "Suresh2023deep",
+    "Mukherjee2025using",
+    "Suresh2024categories",
+    "Campbell2020disentangling"
+   ]
+  },
+  {
+   "key": "Mukherjee2020finding",
+   "title": "Finding meaning in simple sketches: How do humans and deep networks compare?",
+   "year": "2020",
+   "kind": "abstract",
+   "cluster": 4,
+   "abstract": true,
+   "x": 671.5,
+   "y": 619.1,
+   "neighbours": [
+    "Mukherjee2025using",
+    "Suresh2023deep",
+    "Suresh2024categories",
+    "Mukherjee2020task",
+    "Jensen2023human"
+   ]
+  },
+  {
+   "key": "Frigo2020cognitive",
+   "title": "A cognitive mechanism for the persistence of widespread false beliefs",
+   "year": "2020",
+   "kind": "preprint",
+   "cluster": 2,
+   "abstract": true,
+   "x": 935.7,
+   "y": 49.1,
+   "neighbours": [
+    "Frigo2023evidence",
+    "Chuang2025delusional",
+    "Frigo2019investigating",
+    "Chuang2024simulating",
+    "Frigo2018other"
+   ]
+  },
+  {
+   "key": "Rogers2020neural",
+   "title": "Neural networks as a critical level of description for cognitive neuroscience",
+   "year": "2020",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 471.8,
+   "y": 256.8,
+   "neighbours": [
+    "Chen2017unified",
+    "Patterson2007where",
+    "Rogers2024human",
+    "Rogers2014parallel",
+    "Frisby2023decoding"
+   ]
+  },
+  {
+   "key": "Jensen2019symbol",
+   "title": "Symbol grounding boosts transfer in addition learning",
+   "year": "2019",
+   "kind": "proceedings",
+   "cluster": 5,
+   "abstract": true,
+   "x": 991.2,
+   "y": 499.8,
+   "neighbours": [
+    "Murphy2022models",
+    "Alibali2015connecting",
+    "Murphy2015beyond",
+    "Rogers2000theories",
+    "Rogers2002connectionist"
+   ]
+  },
+  {
+   "key": "Frigo2019investigating",
+   "title": "Investigating the factorial structure of widespread false beliefs",
+   "year": "2019",
+   "kind": "proceedings",
+   "cluster": 2,
+   "abstract": true,
+   "x": 917.6,
+   "y": 30.0,
+   "neighbours": [
+    "Frigo2020cognitive",
+    "Frigo2023evidence",
+    "Frigo2018other",
+    "Chuang2025delusional",
+    "Chuang2024beyond"
+   ]
+  },
+  {
+   "key": "Poldrack2019importance",
+   "title": "The Importance of Standards for Sharing of Computational Models and Data",
+   "year": "2019",
+   "kind": "article",
+   "cluster": 6,
+   "abstract": true,
+   "x": 610.9,
+   "y": 376.4,
+   "neighbours": [
+    "Cox2015connecting",
+    "Cox2018connecting",
+    "Cox2021finding",
+    "Rogers2020neural",
+    "ROGERS2018x"
+   ]
+  },
+  {
+   "key": "Musslick2019understanding",
+   "title": "Understanding interactions amongst cognitive control, learning and representation",
+   "year": "2019",
+   "kind": "abstract",
+   "cluster": 0,
+   "abstract": true,
+   "x": 434.1,
+   "y": 440.6,
+   "neighbours": [
+    "Rogers2024human",
+    "Giallanza2025integrated",
+    "Jackson2020positive",
+    "Rogers2026understanding",
+    "Jackson2025late"
+   ]
+  },
+  {
+   "key": "ROGERS2018x",
+   "title": "ヒトの神経―意味コードにおける普遍性と多様性",
+   "year": "2018",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 430.2,
+   "y": 304.4,
+   "neighbours": [
+    "Chen2017unified",
+    "Patterson2007where",
+    "Chen2014revisiting",
+    "Rogers2022semantic",
+    "Rogers2004semantic"
+   ]
+  },
+  {
+   "key": "Jensen2018children",
+   "title": "Children regularize object shape but not object color in visual recognition tasks",
+   "year": "2018",
+   "kind": "proceedings",
+   "cluster": 1,
+   "abstract": true,
+   "x": 233.4,
+   "y": 324.6,
+   "neighbours": [
+    "Rogers2003object",
+    "Jensen2016modeling",
+    "Rogers2007object",
+    "Rogers2007colour",
+    "Rogers2003colour"
+   ]
+  },
+  {
+   "key": "Frigo2018other",
+   "title": "The other Fox News effect: Attractive people and women more strongly impactbelief formation",
+   "year": "2018",
+   "kind": "proceedings",
+   "cluster": 2,
+   "abstract": true,
+   "x": 946.2,
+   "y": 10.3,
+   "neighbours": [
+    "Frigo2023evidence",
+    "Frigo2020cognitive",
+    "Kalish2011semisupervised",
+    "Chuang2025delusional",
+    "Kalish2015drift"
+   ]
+  },
+  {
+   "key": "Schapiro2018human",
+   "title": "Human hippocampal replay during rest prioritizes weakly learned information and predicts memory performance",
+   "year": "2018",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 290.6,
+   "y": 610.6,
+   "neighbours": [
+    "Schapiro2013role",
+    "Barense2005functional",
+    "Schapiro2017sleep",
+    "Schapiro2010structure",
+    "Frisby2023decoding"
+   ]
+  },
+  {
+   "key": "Cox2018connecting",
+   "title": "Connecting natural and artificial neural networks in functional brain imaging using structured sparsity",
+   "year": "2018",
+   "kind": "preprint",
+   "cluster": 6,
+   "abstract": true,
+   "x": 646.3,
+   "y": 356.1,
+   "neighbours": [
+    "Cox2021finding",
+    "Cox2015connecting",
+    "Liknow",
+    "Li2025iterated",
+    "Oswal2016representational"
+   ]
+  },
+  {
+   "key": "Sen2018machine",
+   "title": "Machine Beats Human at Sequencing Visuals for Perceptual-Fluency Practice.",
+   "year": "2018",
+   "kind": "proceedings",
+   "cluster": 4,
+   "abstract": true,
+   "x": 735.5,
+   "y": 148.6,
+   "neighbours": [
+    "Rogers2017lucid",
+    "Jensen2023human",
+    "Mukherjee2022images",
+    "Jun2013learning",
+    "Mukherjee2026large"
+   ]
+  },
+  {
+   "key": "Rogers2017lucid",
+   "title": "LUCID science: Advancing learning through human-machine cooperation.",
+   "year": "2017",
+   "kind": "abstract",
+   "cluster": 3,
+   "abstract": true,
+   "x": 735.4,
+   "y": 139.2,
+   "neighbours": [
+    "Sen2018machine",
+    "Castro2008human",
+    "Zhu2007humans",
+    "Zhu2011human",
+    "Gibson2013human"
+   ]
+  },
+  {
+   "key": "Ralph2017neural",
+   "title": "The neural and computational bases of semantic cognition",
+   "year": "2017",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": false,
+   "x": 466.9,
+   "y": 395.0,
+   "neighbours": [
+    "Frisby2023decoding",
+    "McClelland2009semantic",
+    "Rogers2026understanding",
+    "Chen2014revisiting",
+    "Rogers2004semantic"
+   ]
+  },
+  {
+   "key": "Schapiro2017sleep",
+   "title": "Sleep Benefits Memory for Semantic Category Structure While Preserving Exemplar-Specific Information",
+   "year": "2017",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 307.2,
+   "y": 583.7,
+   "neighbours": [
+    "Schapiro2013role",
+    "Rogers2000theories",
+    "Chen2014revisiting",
+    "Rogers2002connectionist",
+    "Rogers2004semantic"
+   ]
+  },
+  {
+   "key": "Chen2017unified",
+   "title": "A unified model of human semantic knowledge and its disorders",
+   "year": "2017",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 424.4,
+   "y": 325.0,
+   "neighbours": [
+    "Chen2014revisiting",
+    "Rogers2022semantic",
+    "Frisby2023decoding",
+    "Rogers2004semantic",
+    "ROGERS2018x"
+   ]
+  },
+  {
+   "key": "Jensen2016modeling",
+   "title": "Modeling the Influence of Knowledge on Recognition: Connecting visualrecognition behavior across development to PDP computational models ofsemantic knowledge",
+   "year": "2016",
+   "kind": "proceedings",
+   "cluster": 3,
+   "abstract": true,
+   "x": 248.4,
+   "y": 337.8,
+   "neighbours": [
+    "Jensen2018children",
+    "Rogers2005parallel",
+    "Kalish2015drift",
+    "Rogers2000theories",
+    "Rogers2007object"
+   ]
+  },
+  {
+   "key": "Lu2016interactive",
+   "title": "An interactive model accounts for both ultra-rapid superordinate classificationand basic-level advantage in object recognition",
+   "year": "2016",
+   "kind": "proceedings",
+   "cluster": 3,
+   "abstract": true,
+   "x": 309.5,
+   "y": 231.8,
+   "neighbours": [
+    "Rogers2007object",
+    "Rogers2005basiclevel",
+    "Verheyen2008learningb",
+    "Verheyen2008learning",
+    "Rogers2021evidence"
+   ]
+  },
+  {
+   "key": "Rao2016classification",
+   "title": "Classification With the Sparse Group Lasso",
+   "year": "2016",
+   "kind": "article",
+   "cluster": 6,
+   "abstract": true,
+   "x": 730.5,
+   "y": 360.5,
+   "neighbours": [
+    "Rao2013sparse",
+    "Oswal2016representational",
+    "Cox2021finding",
+    "Li2025iterated",
+    "Liknow"
+   ]
+  },
+  {
+   "key": "Rogers2016understanding",
+   "title": "Understanding the diversity and consistency of neural codes for human semantic representations",
+   "year": "2016",
+   "kind": "abstract",
+   "cluster": 0,
+   "abstract": false,
+   "x": 520.5,
+   "y": 392.6,
+   "neighbours": [
+    "Frisby2023decoding",
+    "Frisby2025comparative",
+    "Rogers2021evidence",
+    "Ralph2017neural",
+    "Chen2017unified"
+   ]
+  },
+  {
+   "key": "Oswal2016representational",
+   "title": "Representational similarity learning with application to brain networks",
+   "year": "2016",
+   "kind": "proceedings",
+   "cluster": 6,
+   "abstract": true,
+   "x": 698.7,
+   "y": 351.5,
+   "neighbours": [
+    "Rao2013sparse",
+    "Cox2021finding",
+    "Li2025iterated",
+    "Li2026faces",
+    "Liknow"
+   ]
+  },
+  {
+   "key": "Rogers2016conceptual",
+   "title": "Conceptual knowledge representation: A cross-section of current research",
+   "year": "2016",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 400.1,
+   "y": 379.4,
+   "neighbours": [
+    "McClelland2009semantic",
+    "Rogers2004semantic",
+    "Patterson2007where",
+    "Rogers2026understanding",
+    "Rogers2024human"
+   ]
+  },
+  {
+   "key": "Alibali2015connecting",
+   "title": "Connecting learning, memory, and representation in math education",
+   "year": "2015",
+   "kind": "abstract",
+   "cluster": 5,
+   "abstract": true,
+   "x": 990.2,
+   "y": 479.8,
+   "neighbours": [
+    "Murphy2022models",
+    "Jensen2019symbol",
+    "Rogers2000theories",
+    "Murphy2015beyond",
+    "Rogers2024human"
+   ]
+  },
+  {
+   "key": "Rogers2015neural",
+   "title": "The neural bases of conceptual knowledge: Revisiting a Golden Age hypothesis in the era of cognitive neuroscience",
+   "year": "2015",
+   "kind": "chapter",
+   "cluster": 0,
+   "abstract": true,
+   "x": 360.1,
+   "y": 366.6,
+   "neighbours": [
+    "McClelland2009semantic",
+    "Patterson2007where",
+    "Rogers2016conceptual",
+    "Rogers2024human",
+    "Chen2017unified"
+   ]
+  },
+  {
+   "key": "Murphy2015beyond",
+   "title": "Beyond magnitude: How math expertise guides number representation",
+   "year": "2015",
+   "kind": "proceedings",
+   "cluster": 5,
+   "abstract": true,
+   "x": 996.6,
+   "y": 518.7,
+   "neighbours": [
+    "Jensen2019symbol",
+    "Murphy2022models",
+    "Alibali2015connecting",
+    "Zimnicki2026motifs",
+    "Zimnicki2025triadic"
+   ]
+  },
+  {
+   "key": "Gibson2015causes",
+   "title": "What causes category-shifting in human semi-supervised learning",
+   "year": "2015",
+   "kind": "proceedings",
+   "cluster": 3,
+   "abstract": true,
+   "x": 701.9,
+   "y": 36.4,
+   "neighbours": [
+    "Zhu2007humans",
+    "Gibson2013human",
+    "Zhu2010cognitive",
+    "Rogers2010semisupervised",
+    "Kalish2011semisupervised"
+   ]
+  },
+  {
+   "key": "Jun2015human",
+   "title": "Human memory search as initial-visit emitting random walk",
+   "year": "2015",
+   "kind": "proceedings",
+   "cluster": 0,
+   "abstract": true,
+   "x": 494.6,
+   "y": 69.5,
+   "neighbours": [
+    "Rogers2005basiclevel",
+    "Rogers2008computational",
+    "Rogers2006semanticb",
+    "Jun2013learning",
+    "Giallanza2026integrated"
+   ]
+  },
+  {
+   "key": "Brown2015impact",
+   "title": "Impact of dialect use on a basic component of learning to read",
+   "year": "2015",
+   "kind": "article",
+   "cluster": 1,
+   "abstract": true,
+   "x": 194.4,
+   "y": 467.2,
+   "neighbours": [
+    "Sahni2008sound",
+    "Kluender2009vowelinherent",
+    "Chen2010nonverbal",
+    "Hauk2005early",
+    "Hauk2006would"
+   ]
+  },
+  {
+   "key": "Chen2015model",
+   "title": "A Model of Emergent Category-specific Activation in the Posterior Fusiform Gyrus of Sighted and Congenitally Blind Populations",
+   "year": "2015",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 402.5,
+   "y": 276.1,
+   "neighbours": [
+    "Chen2017unified",
+    "Rogers2004semantic",
+    "Rogers2022semantic",
+    "Chen2014revisiting",
+    "Rogers2002connectionist"
+   ]
+  },
+  {
+   "key": "Kalish2015drift",
+   "title": "Drift in children's categories: when experienced distributions conflict with prior learning",
+   "year": "2015",
+   "kind": "article",
+   "cluster": 3,
+   "abstract": true,
+   "x": 621.9,
+   "y": 66.0,
+   "neighbours": [
+    "Kalish2011semisupervised",
+    "Rogers2000theories",
+    "Jensen2016modeling",
+    "Jensen2018children",
+    "Rogers2008ofsemantic"
+   ]
+  },
+  {
+   "key": "Rogers2015disorders",
+   "title": "Disorders of representation and control in semantic cognition: Effects of familiarity, typicality, and specificity",
+   "year": "2015",
+   "kind": "article",
+   "cluster": 1,
+   "abstract": true,
+   "x": 158.9,
+   "y": 196.6,
+   "neighbours": [
+    "Jefferies2010cognition",
+    "Adlam2006semantic",
+    "Adlam2005semantic",
+    "Rogers2006semantic",
+    "Patterson2006cognition"
+   ]
+  },
+  {
+   "key": "Rogers2015semantic",
+   "title": "Semantic impairment disrupts perception, memory, and naming of secondary but not primary colours.",
+   "year": "2015",
+   "kind": "article",
+   "cluster": 1,
+   "abstract": true,
+   "x": 96.6,
+   "y": 305.1,
+   "neighbours": [
+    "Rogers2007colour",
+    "Rogers2003colour",
+    "Adlam2005semantic",
+    "Patterson2006cognition",
+    "Rogers2005basiclevel"
+   ]
+  },
+  {
+   "key": "Cox2015connecting",
+   "title": "Connecting functional brain imaging and Parallel Distributed Processing",
+   "year": "2015",
+   "kind": "article",
+   "cluster": 6,
+   "abstract": true,
+   "x": 620.8,
+   "y": 350.4,
+   "neighbours": [
+    "Cox2018connecting",
+    "Frisby2025comparative",
+    "Cox2021finding",
+    "Rogers2021evidence",
+    "ROGERS2018x"
+   ]
+  },
+  {
+   "key": "Chen2014revisiting",
+   "title": "Revisiting domain‐general accounts of category specificity in mind and brain",
+   "year": "2014",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 395.0,
+   "y": 328.3,
+   "neighbours": [
+    "Chen2017unified",
+    "Rogers2002connectionist",
+    "Frisby2023decoding",
+    "Rogers2024human",
+    "Rogers2004semantic"
+   ]
+  },
+  {
+   "key": "Rogers2014parallel",
+   "title": "Parallel Distributed Processing at 25: Further Explorations in the Microstructure of Cognition",
+   "year": "2014",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 502.8,
+   "y": 222.9,
+   "neighbours": [
+    "Rogers2008simple",
+    "Rogers2020neural",
+    "McClelland2003parallel",
+    "Rogers2004semantic",
+    "Rogers2008ofsemantic"
+   ]
+  },
+  {
+   "key": "Schapiro2013neural",
+   "title": "Neural representations of events arise from temporal community structure",
+   "year": "2013",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 436.9,
+   "y": 120.9,
+   "neighbours": [
+    "Schapiro2010structure",
+    "Chen2017unified",
+    "Rogers2004semantic",
+    "Rogers2021evidence",
+    "Cox2024representational"
+   ]
+  },
+  {
+   "key": "Rao2013sparse",
+   "title": "Sparse overlapping sets lasso for multitask learning and its application to fMRI analysis",
+   "year": "2013",
+   "kind": "proceedings",
+   "cluster": 6,
+   "abstract": true,
+   "x": 710.9,
+   "y": 367.4,
+   "neighbours": [
+    "Oswal2016representational",
+    "Cox2021finding",
+    "Rao2016classification",
+    "Li2025iterated",
+    "Li2026faces"
+   ]
+  },
+  {
+   "key": "Gibson2013human",
+   "title": "Human Semi‐Supervised Learning",
+   "year": "2013",
+   "kind": "article",
+   "cluster": 3,
+   "abstract": true,
+   "x": 712.8,
+   "y": 61.0,
+   "neighbours": [
+    "Zhu2007humans",
+    "Gibson2015causes",
+    "Zhu2010cognitive",
+    "Rogers2010semisupervised",
+    "Castro2008human"
+   ]
+  },
+  {
+   "key": "Jun2013learning",
+   "title": "Learning from human-generated lists",
+   "year": "2013",
+   "kind": "proceedings",
+   "cluster": 3,
+   "abstract": true,
+   "x": 775.7,
+   "y": 105.3,
+   "neighbours": [
+    "Gibson2013human",
+    "Mukherjee2023humanmachine",
+    "Vartanian2023learning",
+    "Castro2008human",
+    "Gibson2015causes"
+   ]
+  },
+  {
+   "key": "Schapiro2013bilateral",
+   "title": "Why Bilateral Damage Is Worse than Unilateral Damage to the Brain",
+   "year": "2013",
+   "kind": "article",
+   "cluster": 7,
+   "abstract": true,
+   "x": 291.9,
+   "y": 118.9,
+   "neighbours": [
+    "Barense2005feature",
+    "Barense2005functional",
+    "Ueno2011lichtheim",
+    "Rogers2022semantic",
+    "Rogers2020neural"
+   ]
+  },
+  {
+   "key": "Hoffman2013semantic",
+   "title": "Semantic diversity: A measure of semantic ambiguity based on variability in the contextual usage of words",
+   "year": "2013",
+   "kind": "article",
+   "cluster": 1,
+   "abstract": true,
+   "x": 2.8,
+   "y": 326.8,
+   "neighbours": [
+    "Hoffman2021semantic",
+    "Hoffman2011semantic",
+    "Coln2024semantic",
+    "Mukherjee2022colorconcept",
+    "Rogers2016understanding"
+   ]
+  },
+  {
+   "key": "Schapiro2013role",
+   "title": "The role of sleep in consolidating semantic knowledge",
+   "year": "2013",
+   "kind": "abstract",
+   "cluster": 0,
+   "abstract": true,
+   "x": 300.2,
+   "y": 595.4,
+   "neighbours": [
+    "Schapiro2017sleep",
+    "Schapiro2018human",
+    "Rogers2004semantic",
+    "Patterson2007where",
+    "Rogers2002connectionist"
+   ]
+  },
+  {
+   "key": "LambonRalph2012semantic",
+   "title": "Semantic memory is impaired in patients with unilateral anterior temporal lobe resection for temporal lobe epilepsy",
+   "year": "2012",
+   "kind": "article",
+   "cluster": 1,
+   "abstract": true,
+   "x": 125.5,
+   "y": 147.2,
+   "neighbours": [
+    "Rouse2024socialsemantic",
+    "Rogers2015disorders",
+    "Adlam2006semantic",
+    "Rogers2006semantic",
+    "Adlam2005semantic"
+   ]
+  },
+  {
+   "key": "Chen2012knowing",
+   "title": "Knowing where to look: Conceptual knowledge guides fixation in an object categorization task.",
+   "year": "2012",
+   "kind": "proceedings",
+   "cluster": 4,
+   "abstract": false,
+   "x": 285.4,
+   "y": 284.2,
+   "neighbours": [
+    "Rogers2007object",
+    "Rogers2016conceptual",
+    "Coln2025finding",
+    "Rogers2000theories",
+    "Rogers2001modeling"
+   ]
+  },
+  {
+   "key": "Xu2012metric",
+   "title": "Metric Learning for Estimating Psychological Similarities",
+   "year": "2012",
+   "kind": "article",
+   "cluster": 2,
+   "abstract": true,
+   "x": 782.0,
+   "y": 281.9,
+   "neighbours": [
+    "Sievert2023efficiently",
+    "Oswal2016representational",
+    "Rogers2010humans",
+    "Colon2023yours",
+    "Frisby2026multidimensional"
+   ]
+  },
+  {
+   "key": "Rogers2011distinguishing",
+   "title": "Distinguishing literal from metaphorical applications of Bayesian approaches",
+   "year": "2011",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 526.8,
+   "y": 178.9,
+   "neighbours": [
+    "Rogers2008simple",
+    "McClelland2010letting",
+    "Poldrack2019importance",
+    "Frigo2023evidence",
+    "Chuang2023computational"
+   ]
+  },
+  {
+   "key": "Kalish2011semisupervised",
+   "title": "Can semi-supervised learning explain incorrect beliefs about categories?",
+   "year": "2011",
+   "kind": "article",
+   "cluster": 3,
+   "abstract": true,
+   "x": 643.4,
+   "y": 59.4,
+   "neighbours": [
+    "Rogers2010semisupervised",
+    "Zhu2007humans",
+    "Kalish2015drift",
+    "Zhu2010cognitive",
+    "Gibson2015causes"
+   ]
+  },
+  {
+   "key": "Rogers2011semantics",
+   "title": "Semantics without categorization",
+   "year": "2011",
+   "kind": "chapter",
+   "cluster": 0,
+   "abstract": true,
+   "x": 406.3,
+   "y": 476.2,
+   "neighbours": [
+    "Rogers2008ofsemantic",
+    "Rogers2000theories",
+    "Chen2014revisiting",
+    "Rogers2024human",
+    "Rogers2002connectionist"
+   ]
+  },
+  {
+   "key": "Zhu2011human",
+   "title": "Co-Training as a Human Collaboration Policy",
+   "year": "2011",
+   "kind": "article",
+   "cluster": 3,
+   "abstract": true,
+   "x": 717.9,
+   "y": 86.5,
+   "neighbours": [
+    "Gibson2013human",
+    "Castro2008human",
+    "Zhu2010cognitive",
+    "Zhu2007humans",
+    "Gibson2015causes"
+   ]
+  },
+  {
+   "key": "Ueno2011lichtheim",
+   "title": "Lichtheim 2: Synthesizing Aphasia and the Neural Basis of Language in a Neurocomputational Model of the Dual Dorsal-Ventral Language Pathways",
+   "year": "2011",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 471.1,
+   "y": 297.3,
+   "neighbours": [
+    "Rogers2022semantic",
+    "Adlam2005semantic",
+    "Adlam2006semantic",
+    "Chen2017unified",
+    "Ralph2017neural"
+   ]
+  },
+  {
+   "key": "Jefferies2011premorbid",
+   "title": "Premorbid expertise produces category-specific impairment in a domain-general semantic disorder",
+   "year": "2011",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 331.0,
+   "y": 299.6,
+   "neighbours": [
+    "Chen2014revisiting",
+    "Rogers2002connectionist",
+    "Chen2017unified",
+    "Rogers2005basiclevel",
+    "Verheyen2010using"
+   ]
+  },
+  {
+   "key": "Hoffman2011semantic",
+   "title": "Semantic Diversity Accounts for the “Missing” Word Frequency Effect in Stroke Aphasia: Insights Using a Novel Method to Quantify Contextual Variability in Meaning",
+   "year": "2011",
+   "kind": "article",
+   "cluster": 1,
+   "abstract": true,
+   "x": 171.3,
+   "y": 223.0,
+   "neighbours": [
+    "Rogers2015disorders",
+    "Jefferies2010cognition",
+    "Hoffman2013semantic",
+    "Rogers2006semantic",
+    "Adlam2006semantic"
+   ]
+  },
+  {
+   "key": "Rogers2010humans",
+   "title": "Humans learn using manifolds, reluctantly",
+   "year": "2010",
+   "kind": "proceedings",
+   "cluster": 3,
+   "abstract": true,
+   "x": 729.0,
+   "y": 34.3,
+   "neighbours": [
+    "Zhu2007humans",
+    "Gibson2015causes",
+    "Gibson2013human",
+    "Rogers2010semisupervised",
+    "Zhu2010cognitive"
+   ]
+  },
+  {
+   "key": "Chen2010nonverbal",
+   "title": "Nonverbal semantic processing disrupts visual word recognition in healthy adults",
+   "year": "2010",
+   "kind": "proceedings",
+   "cluster": 1,
+   "abstract": true,
+   "x": 157.1,
+   "y": 367.4,
+   "neighbours": [
+    "Rogers2002recognition",
+    "Hauk2005early",
+    "Hauk2006would",
+    "Patterson2006cognition",
+    "Rogers2004natural"
+   ]
+  },
+  {
+   "key": "Schapiro2010structure",
+   "title": "The structure of event representations: behavioral, imaging, and computational investigations",
+   "year": "2010",
+   "kind": "proceedings",
+   "cluster": 0,
+   "abstract": true,
+   "x": 437.1,
+   "y": 114.9,
+   "neighbours": [
+    "Schapiro2013neural",
+    "Rogers2004semantic",
+    "Cox2024representational",
+    "Rogers2007object",
+    "Rogers2024human"
+   ]
+  },
+  {
+   "key": "Zhu2010cognitive",
+   "title": "Cognitive models of test-item effects in human category learning",
+   "year": "2010",
+   "kind": "proceedings",
+   "cluster": 3,
+   "abstract": true,
+   "x": 676.1,
+   "y": 28.9,
+   "neighbours": [
+    "Zhu2007humans",
+    "Rogers2010semisupervised",
+    "Gibson2015causes",
+    "Gibson2013human",
+    "Verheyen2008learning"
+   ]
+  },
+  {
+   "key": "Jefferies2010cognition",
+   "title": "“Pre-semantic” cognition revisited: Critical differences between semantic aphasia and semantic dementia",
+   "year": "2010",
+   "kind": "article",
+   "cluster": 1,
+   "abstract": true,
+   "x": 148.3,
+   "y": 213.1,
+   "neighbours": [
+    "Patterson2006cognition",
+    "Rogers2015disorders",
+    "Rogers2006semantic",
+    "Hoffman2011semantic",
+    "Adlam2005semantic"
+   ]
+  },
+  {
+   "key": "Rogers2010semisupervised",
+   "title": "Semi-supervised learning is observed in a speeded but not an unspeeded 2D categorization task",
+   "year": "2010",
+   "kind": "proceedings",
+   "cluster": 3,
+   "abstract": true,
+   "x": 668.1,
+   "y": 49.9,
+   "neighbours": [
+    "Zhu2007humans",
+    "Zhu2010cognitive",
+    "Kalish2011semisupervised",
+    "Gibson2015causes",
+    "Gibson2013human"
+   ]
+  },
+  {
+   "key": "Barense2010influence",
+   "title": "Influence of Conceptual Knowledge on Visual Object Discrimination: Insights from Semantic Dementia and MTL Amnesia",
+   "year": "2010",
+   "kind": "article",
+   "cluster": 7,
+   "abstract": true,
+   "x": 230.7,
+   "y": 168.5,
+   "neighbours": [
+    "Rogers2003object",
+    "Adlam2005semantic",
+    "Rogers2006anterior",
+    "Rogers2015disorders",
+    "Patterson2006cognition"
+   ]
+  },
+  {
+   "key": "Rao2010using",
+   "title": "Using machines to improve human saliency detection",
+   "year": "2010",
+   "kind": "proceedings",
+   "cluster": 4,
+   "abstract": true,
+   "x": 607.8,
+   "y": 700.0,
+   "neighbours": [
+    "Rogers2003simple",
+    "Rogers2006looking",
+    "Suresh2023deep",
+    "Mukherjee2020finding",
+    "Chen2012knowing"
+   ]
+  },
+  {
+   "key": "Stilp2010rapid",
+   "title": "Rapid efficient coding of correlated complex acoustic properties",
+   "year": "2010",
+   "kind": "article",
+   "cluster": 8,
+   "abstract": true,
+   "x": 599.3,
+   "y": 228.3,
+   "neighbours": [
+    "Stilp2008rapid",
+    "Stilp2010efficient",
+    "Stilp2009efficient",
+    "Frisby2026multidimensional",
+    "Kluender2009vowelinherent"
+   ]
+  },
+  {
+   "key": "Verheyen2010using",
+   "title": "Using it and losing it: When does premorbid expertise protect against semantic impairment?",
+   "year": "2010",
+   "kind": "abstract",
+   "cluster": 1,
+   "abstract": false,
+   "x": 211.9,
+   "y": 96.6,
+   "neighbours": [
+    "Jefferies2011premorbid",
+    "Jefferies2010cognition",
+    "Patterson2006cognition",
+    "Rogers2015disorders",
+    "McClelland2009semantic"
+   ]
+  },
+  {
+   "key": "McClelland2010letting",
+   "title": "Letting structure emerge: connectionist and dynamical systems approaches to cognition",
+   "year": "2010",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 479.9,
+   "y": 193.6,
+   "neighbours": [
+    "Rogers2008simple",
+    "Rogers2009connectionist",
+    "Rogers2004semantic",
+    "Rogers2000theories",
+    "Rogers2020neural"
+   ]
+  },
+  {
+   "key": "Stilp2010efficient",
+   "title": "Efficient coding of attenuated correlation among complex acoustic dimensions.",
+   "year": "2010",
+   "kind": "abstract",
+   "cluster": 8,
+   "abstract": true,
+   "x": 617.6,
+   "y": 229.7,
+   "neighbours": [
+    "Stilp2009efficient",
+    "Stilp2008rapid",
+    "Stilp2010rapid",
+    "Frisby2026multidimensional",
+    "Kluender2009vowelinherent"
+   ]
+  },
+  {
+   "key": "Kluender2009vowelinherent",
+   "title": "Vowel‐inherent spectral change enhances adaptive dispersion.",
+   "year": "2009",
+   "kind": "abstract",
+   "cluster": 8,
+   "abstract": true,
+   "x": 186.1,
+   "y": 496.6,
+   "neighbours": [
+    "Stilp2010rapid",
+    "Stilp2008rapid",
+    "Stilp2010efficient",
+    "Brown2015impact",
+    "Sahni2008sound"
+   ]
+  },
+  {
+   "key": "Rogers2009connectionist",
+   "title": "Connectionist Models",
+   "year": "2009",
+   "kind": "chapter",
+   "cluster": 0,
+   "abstract": true,
+   "x": 464.7,
+   "y": 203.0,
+   "neighbours": [
+    "McClelland2010letting",
+    "Rogers2014parallel",
+    "Rogers2020neural",
+    "Rogers2008simple",
+    "Rogers2000theories"
+   ]
+  },
+  {
+   "key": "Zhu2009human",
+   "title": "Human rademacher complexity",
+   "year": "2009",
+   "kind": "proceedings",
+   "cluster": 3,
+   "abstract": true,
+   "x": 760.7,
+   "y": 44.9,
+   "neighbours": [
+    "Castro2008human",
+    "Rogers2010humans",
+    "Gibson2015causes",
+    "Jun2013learning",
+    "Zhu2007humans"
+   ]
+  },
+  {
+   "key": "Hornberger2009judgments",
+   "title": "Are judgments of semantic relatedness systematically impaired in Alzheimer's disease?",
+   "year": "2009",
+   "kind": "article",
+   "cluster": 1,
+   "abstract": true,
+   "x": 58.7,
+   "y": 229.2,
+   "neighbours": [
+    "Rogers2003there",
+    "Hornberger2004judgments",
+    "Coln2024semantic",
+    "Rogers2004natural",
+    "Patterson2006cognition"
+   ]
+  },
+  {
+   "key": "Stilp2009efficient",
+   "title": "Efficient coding of correlated complex acoustic dimensions through active listening.",
+   "year": "2009",
+   "kind": "abstract",
+   "cluster": 8,
+   "abstract": true,
+   "x": 619.7,
+   "y": 213.7,
+   "neighbours": [
+    "Stilp2010efficient",
+    "Stilp2008rapid",
+    "Stilp2010rapid",
+    "Frisby2026multidimensional",
+    "Frisby2026spectral"
+   ]
+  },
+  {
+   "key": "McClelland2009semantic",
+   "title": "Semantic Cognition: Its Nature, Its Development, and Its Neural Basis",
+   "year": "2009",
+   "kind": "chapter",
+   "cluster": 0,
+   "abstract": true,
+   "x": 381.4,
+   "y": 377.7,
+   "neighbours": [
+    "Rogers2016conceptual",
+    "Rogers2004semantic",
+    "Chen2014revisiting",
+    "Chen2017unified",
+    "McClelland2003parallel"
+   ]
+  },
+  {
+   "key": "Verheyen2008learningb",
+   "title": "Learning a hierarchical organization of categories",
+   "year": "2008",
+   "kind": "proceedings",
+   "cluster": 3,
+   "abstract": true,
+   "x": 639.4,
+   "y": 0.0,
+   "neighbours": [
+    "Verheyen2008learning",
+    "Zhu2010cognitive",
+    "Rogers2007object",
+    "Zhu2007humans",
+    "Gibson2015causes"
+   ]
+  },
+  {
+   "key": "Verheyen2008learning",
+   "title": "Learning categories at different levels of abstraction",
+   "year": "2008",
+   "kind": "abstract",
+   "cluster": 3,
+   "abstract": true,
+   "x": 633.7,
+   "y": 4.0,
+   "neighbours": [
+    "Verheyen2008learningb",
+    "Zhu2010cognitive",
+    "Rogers2007object",
+    "Zhu2007humans",
+    "Rogers2010semisupervised"
+   ]
+  },
+  {
+   "key": "Castro2008human",
+   "title": "Human active learning",
+   "year": "2008",
+   "kind": "proceedings",
+   "cluster": 3,
+   "abstract": true,
+   "x": 739.7,
+   "y": 70.9,
+   "neighbours": [
+    "Gibson2013human",
+    "Zhu2011human",
+    "Zhu2007humans",
+    "Gibson2015causes",
+    "Zhu2010cognitive"
+   ]
+  },
+  {
+   "key": "Rogers2008computational",
+   "title": "Computational models of semantic memory",
+   "year": "2008",
+   "kind": "chapter",
+   "cluster": 0,
+   "abstract": true,
+   "x": 379.1,
+   "y": 508.9,
+   "neighbours": [
+    "Rogers2006semanticb",
+    "Rogers2005parallel",
+    "Rogers2000theories",
+    "McClelland2003parallel",
+    "Rogers2024human"
+   ]
+  },
+  {
+   "key": "Rogers2008ofsemantic",
+   "title": "Précis of Semantic Cognition: A Parallel Distributed Processing Approach",
+   "year": "2008",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 380.0,
+   "y": 437.6,
+   "neighbours": [
+    "Rogers2004semantic",
+    "McClelland2003parallel",
+    "Rogers2005parallel",
+    "Rogers2000theories",
+    "Rogers2024human"
+   ]
+  },
+  {
+   "key": "Rogers2008simple",
+   "title": "A simple model from a powerful framework that spans levels of analysis",
+   "year": "2008",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 507.7,
+   "y": 208.5,
+   "neighbours": [
+    "Rogers2014parallel",
+    "McClelland2010letting",
+    "Rogers2020neural",
+    "McClelland2003parallel",
+    "Rogers2008ofsemantic"
+   ]
+  },
+  {
+   "key": "Sahni2008sound",
+   "title": "Sound versus meaning: What matters most in early word learning?",
+   "year": "2008",
+   "kind": "proceedings",
+   "cluster": 0,
+   "abstract": true,
+   "x": 220.6,
+   "y": 466.8,
+   "neighbours": [
+    "Rogers2008ofsemantic",
+    "McClelland2009semantic",
+    "Rogers2005parallel",
+    "Brown2015impact",
+    "Rogers2002recognition"
+   ]
+  },
+  {
+   "key": "Stilp2008rapid",
+   "title": "Rapid efficient encoding of correlated complex acoustic properties.",
+   "year": "2008",
+   "kind": "abstract",
+   "cluster": 8,
+   "abstract": true,
+   "x": 603.1,
+   "y": 211.4,
+   "neighbours": [
+    "Stilp2009efficient",
+    "Stilp2010efficient",
+    "Stilp2010rapid",
+    "Frisby2026multidimensional",
+    "Kluender2009vowelinherent"
+   ]
+  },
+  {
+   "key": "Zhu2007humans",
+   "title": "Humans perform semi-supervised classification too",
+   "year": "2007",
+   "kind": "proceedings",
+   "cluster": 3,
+   "abstract": true,
+   "x": 693.8,
+   "y": 48.8,
+   "neighbours": [
+    "Gibson2015causes",
+    "Gibson2013human",
+    "Zhu2010cognitive",
+    "Rogers2010semisupervised",
+    "Kalish2011semisupervised"
+   ]
+  },
+  {
+   "key": "Rogers2007colour",
+   "title": "Colour knowledge in semantic dementia: It is not all black and white",
+   "year": "2007",
+   "kind": "article",
+   "cluster": 1,
+   "abstract": true,
+   "x": 111.3,
+   "y": 306.5,
+   "neighbours": [
+    "Rogers2015semantic",
+    "Rogers2003colour",
+    "Adlam2005semantic",
+    "Rogers2003object",
+    "Rogers2004natural"
+   ]
+  },
+  {
+   "key": "Rogers2007object",
+   "title": "Object categorization: Reversals and explanations of the basic-level advantage.",
+   "year": "2007",
+   "kind": "article",
+   "cluster": 3,
+   "abstract": true,
+   "x": 285.8,
+   "y": 248.5,
+   "neighbours": [
+    "Rogers2005basiclevel",
+    "Jefferies2011premorbid",
+    "Rogers2003object",
+    "Rogers2004semantic",
+    "Lu2016interactive"
+   ]
+  },
+  {
+   "key": "Hauk2007camel",
+   "title": "How the Camel Lost Its Hump: The Impact of Object Typicality on Event-related Potential Signals in Object Decision",
+   "year": "2007",
+   "kind": "article",
+   "cluster": 7,
+   "abstract": true,
+   "x": 367.3,
+   "y": 194.8,
+   "neighbours": [
+    "Hauk2006would",
+    "Hocking2003fusiform",
+    "Rogers2005fusiform",
+    "Rogers2021evidence",
+    "Coln2025finding"
+   ]
+  },
+  {
+   "key": "Patterson2007where",
+   "title": "Where do you know what you know? The representation of semantic knowledge in the human brain",
+   "year": "2007",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 416.6,
+   "y": 357.2,
+   "neighbours": [
+    "Rogers2024human",
+    "Rogers2016conceptual",
+    "Rogers2004semantic",
+    "Chen2017unified",
+    "Chen2014revisiting"
+   ]
+  },
+  {
+   "key": "Rogers2006looking",
+   "title": "Looking to see: A simple model of active vision for object recognition",
+   "year": "2006",
+   "kind": "abstract",
+   "cluster": 4,
+   "abstract": true,
+   "x": 585.9,
+   "y": 678.9,
+   "neighbours": [
+    "Rogers2003simple",
+    "Chen2012knowing",
+    "Mukherjee2025using",
+    "Suresh2023deep",
+    "Lu2016interactive"
+   ]
+  },
+  {
+   "key": "Rogers2006semantic",
+   "title": "Semantic memory in Alzheimer's disease and the frontotemporal dementias: A longitudinal study of 236 patients.",
+   "year": "2006",
+   "kind": "article",
+   "cluster": 1,
+   "abstract": true,
+   "x": 140.6,
+   "y": 177.6,
+   "neighbours": [
+    "Adlam2006semantic",
+    "Adlam2005semantic",
+    "Rogers2015disorders",
+    "Jefferies2010cognition",
+    "Patterson2006cognition"
+   ]
+  },
+  {
+   "key": "Rogers2006semanticb",
+   "title": "Semantic Memory: Computational Models",
+   "year": "2006",
+   "kind": "chapter",
+   "cluster": 0,
+   "abstract": true,
+   "x": 391.7,
+   "y": 525.5,
+   "neighbours": [
+    "Rogers2000parallel",
+    "Rogers2008computational",
+    "Rogers2004structure",
+    "Rogers2024human",
+    "Rogers2002connectionist"
+   ]
+  },
+  {
+   "key": "Patterson2006cognition",
+   "title": "“Presemantic” Cognition in Semantic Dementia: Six Deficits in Search of an Explanation",
+   "year": "2006",
+   "kind": "article",
+   "cluster": 1,
+   "abstract": true,
+   "x": 134.2,
+   "y": 226.8,
+   "neighbours": [
+    "Jefferies2010cognition",
+    "Rogers2015disorders",
+    "Rogers2006semantic",
+    "Bozeat2003duck",
+    "Rogers2004natural"
+   ]
+  },
+  {
+   "key": "Adlam2006semantic",
+   "title": "Semantic dementia and fluent primary progressive aphasia: two sides of the same coin?",
+   "year": "2006",
+   "kind": "article",
+   "cluster": 1,
+   "abstract": true,
+   "x": 160.7,
+   "y": 169.3,
+   "neighbours": [
+    "Adlam2005semantic",
+    "Rogers2006semantic",
+    "Rogers2015disorders",
+    "Patterson2006cognition",
+    "Jefferies2010cognition"
+   ]
+  },
+  {
+   "key": "LambonRalph2006neural",
+   "title": "Neural basis of category-specific semantic deficits for living things: evidence from semantic dementia, HSVE and a neural network model",
+   "year": "2006",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 362.2,
+   "y": 294.2,
+   "neighbours": [
+    "Chen2017unified",
+    "Chen2014revisiting",
+    "Rogers2002connectionist",
+    "Jefferies2011premorbid",
+    "McClelland2009semantic"
+   ]
+  },
+  {
+   "key": "Hauk2006would",
+   "title": "[Q:] When Would You Prefer a SOSSAGE to a SAUSAGE? [A:] At about 100 msec. ERP Correlates of Orthographic Typicality and Lexicality in Written Word Recognition",
+   "year": "2006",
+   "kind": "article",
+   "cluster": 1,
+   "abstract": true,
+   "x": 151.2,
+   "y": 413.0,
+   "neighbours": [
+    "Hauk2005early",
+    "Hauk2007camel",
+    "Rogers2002recognition",
+    "Chen2010nonverbal",
+    "Frisby2026spectral"
+   ]
+  },
+  {
+   "key": "Rogers2006anterior",
+   "title": "Anterior temporal cortex and semantic memory: Reconciling findings from neuropsychology and functional imaging",
+   "year": "2006",
+   "kind": "article",
+   "cluster": 7,
+   "abstract": true,
+   "x": 217.3,
+   "y": 192.7,
+   "neighbours": [
+    "Adlam2005semantic",
+    "Barense2010influence",
+    "Rogers2005basiclevel",
+    "Rogers2015disorders",
+    "Rogers2022semantic"
+   ]
+  },
+  {
+   "key": "Adlam2005semantic",
+   "title": "Semantic dementia and primary progressive aphasia: two sides of the same coin?",
+   "year": "2005",
+   "kind": "abstract",
+   "cluster": 1,
+   "abstract": true,
+   "x": 178.3,
+   "y": 176.9,
+   "neighbours": [
+    "Adlam2006semantic",
+    "Rogers2006semantic",
+    "Rogers2015disorders",
+    "Patterson2006cognition",
+    "Jefferies2010cognition"
+   ]
+  },
+  {
+   "key": "Barense2005feature",
+   "title": "Feature ambiguity influences performance on novel object discriminations in patients with damage to perirhinal cortex",
+   "year": "2005",
+   "kind": "abstract",
+   "cluster": 7,
+   "abstract": false,
+   "x": 269.8,
+   "y": 144.9,
+   "neighbours": [
+    "Barense2010influence",
+    "Barense2005functional",
+    "Rogers2006anterior",
+    "Hocking2003fusiform",
+    "Rogers2005fusiform"
+   ]
+  },
+  {
+   "key": "Rogers2005basiclevel",
+   "title": "A basic-level disadvantage for speeded category verification",
+   "year": "2005",
+   "kind": "abstract",
+   "cluster": 0,
+   "abstract": true,
+   "x": 271.0,
+   "y": 244.4,
+   "neighbours": [
+    "Rogers2007object",
+    "Rogers2006anterior",
+    "Rogers2002connectionist",
+    "Jefferies2011premorbid",
+    "Rogers2003object"
+   ]
+  },
+  {
+   "key": "Bak2005cognitive",
+   "title": "Cognitive bedside assessment in atypical parkinsonian syndromes",
+   "year": "2005",
+   "kind": "article",
+   "cluster": 1,
+   "abstract": true,
+   "x": 162.9,
+   "y": 131.4,
+   "neighbours": [
+    "Rogers2006semantic",
+    "Adlam2006semantic",
+    "Adlam2005semantic",
+    "Patterson2006cognition",
+    "Rouse2024socialsemantic"
+   ]
+  },
+  {
+   "key": "Barense2005functional",
+   "title": "Functional Specialization in the Human Medial Temporal Lobe",
+   "year": "2005",
+   "kind": "article",
+   "cluster": 7,
+   "abstract": true,
+   "x": 252.1,
+   "y": 159.7,
+   "neighbours": [
+    "Barense2010influence",
+    "Barense2005feature",
+    "Rogers2006anterior",
+    "Schapiro2018human",
+    "Rogers2002connectionist"
+   ]
+  },
+  {
+   "key": "Rogers2005parallel",
+   "title": "A Parallel Distributed Processing Approach to Semantic Cognition: Applications to Conceptual Development",
+   "year": "2005",
+   "kind": "chapter",
+   "cluster": 0,
+   "abstract": true,
+   "x": 358.2,
+   "y": 447.9,
+   "neighbours": [
+    "Rogers2008ofsemantic",
+    "Rogers2004semantic",
+    "Rogers2000theories",
+    "McClelland2003parallel",
+    "Rogers2024human"
+   ]
+  },
+  {
+   "key": "Rogers2005fusiform",
+   "title": "Fusiform Activation to Animals is Driven by the Process, Not the Stimulus",
+   "year": "2005",
+   "kind": "article",
+   "cluster": 7,
+   "abstract": true,
+   "x": 340.4,
+   "y": 174.1,
+   "neighbours": [
+    "Hocking2003fusiform",
+    "Rogers2007object",
+    "Rogers2006anterior",
+    "Hauk2007camel",
+    "Chen2015model"
+   ]
+  },
+  {
+   "key": "Rogers2004curves",
+   "title": "U-Shaped Curves in Development: A PDP Approach",
+   "year": "2004",
+   "kind": "article",
+   "cluster": 3,
+   "abstract": true,
+   "x": 264.7,
+   "y": 371.9,
+   "neighbours": [
+    "Jensen2016modeling",
+    "Kalish2015drift",
+    "Jackson2020positive",
+    "Jensen2018children",
+    "Jackson2025late"
+   ]
+  },
+  {
+   "key": "Rogers2004structure",
+   "title": "Structure and Deterioration of Semantic Memory: A Neuropsychological and Computational Investigation.",
+   "year": "2004",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 317.8,
+   "y": 455.9,
+   "neighbours": [
+    "Rogers2002connectionist",
+    "Rogers2004semantic",
+    "McClelland2003parallel",
+    "Rogers1999recurrent",
+    "McClelland2009semantic"
+   ]
+  },
+  {
+   "key": "Rogers2004semantic",
+   "title": "Semantic cognition: A parallel distributed processing approach",
+   "year": "2004",
+   "kind": "book",
+   "cluster": 0,
+   "abstract": true,
+   "x": 382.7,
+   "y": 411.6,
+   "neighbours": [
+    "McClelland2003parallel",
+    "Rogers2008ofsemantic",
+    "Rogers2024human",
+    "McClelland2009semantic",
+    "Rogers2005parallel"
+   ]
+  },
+  {
+   "key": "Rogers2004natural",
+   "title": "Natural selection: The impact of semantic impairment on lexical and object decision",
+   "year": "2004",
+   "kind": "article",
+   "cluster": 1,
+   "abstract": true,
+   "x": 149.4,
+   "y": 273.1,
+   "neighbours": [
+    "Rogers2003object",
+    "Patterson2006cognition",
+    "Rogers2003colour",
+    "Hornberger2009judgments",
+    "Rogers2007colour"
+   ]
+  },
+  {
+   "key": "Rogers2003simple",
+   "title": "A simple recurrent network model of active vision for object recognition",
+   "year": "2003",
+   "kind": "abstract",
+   "cluster": 4,
+   "abstract": true,
+   "x": 590.7,
+   "y": 678.4,
+   "neighbours": [
+    "Rogers2006looking",
+    "Suresh2023deep",
+    "Mukherjee2025using",
+    "Mukherjee2020task",
+    "Suresh2024categories"
+   ]
+  },
+  {
+   "key": "Bozeat2003duck",
+   "title": "A duck with four legs: Investigating the structure of conceptual knowledge using picture drawing in semantic dementia",
+   "year": "2003",
+   "kind": "article",
+   "cluster": 1,
+   "abstract": true,
+   "x": 117.4,
+   "y": 242.4,
+   "neighbours": [
+    "Patterson2006cognition",
+    "Rogers2003object",
+    "Jefferies2010cognition",
+    "Rogers2007colour",
+    "Rogers2003colour"
+   ]
+  },
+  {
+   "key": "McClelland2003parallel",
+   "title": "The parallel distributed processing approach to semantic cognition",
+   "year": "2003",
+   "kind": "article",
+   "cluster": 0,
+   "abstract": true,
+   "x": 363.8,
+   "y": 417.5,
+   "neighbours": [
+    "Rogers2004semantic",
+    "Rogers2008ofsemantic",
+    "Rogers2005parallel",
+    "McClelland2009semantic",
+    "Rogers2004structure"
+   ]
+  },
+  {
+   "key": "Rogers2003object",
+   "title": "Object recognition under semantic impairment: The effects of conceptual regularities on perceptual decisions",
+   "year": "2003",
+   "kind": "article",
+   "cluster": 1,
+   "abstract": true,
+   "x": 167.5,
+   "y": 288.6,
+   "neighbours": [
+    "Rogers2001modeling",
+    "Rogers2004natural",
+    "Patterson2006cognition",
+    "Rogers2003colour",
+    "Barense2010influence"
+   ]
+  },
+  {
+   "key": "Rogers2003there",
+   "title": "Is there madness in the method? A comment on Storms et al. (2003).",
+   "year": "2003",
+   "kind": "article",
+   "cluster": 1,
+   "abstract": true,
+   "x": 69.6,
+   "y": 230.4,
+   "neighbours": [
+    "Hornberger2009judgments",
+    "Hornberger2004judgments",
+    "Patterson2006cognition",
+    "Rogers2004natural",
+    "Rogers2003object"
+   ]
+  },
+  {
+   "key": "Rogers2002goal",
+   "title": "Goal attribution without goal representation: A PDP approach to infants' early understanding of intentional actions",
+   "year": "2002",
+   "kind": "abstract",
+   "cluster": 0,
+   "abstract": false,
+   "x": 282.9,
+   "y": 417.4,
+   "neighbours": [
+    "Jackson2020positive",
+    "Rogers2005parallel",
+    "Jackson2025late",
+    "Musslick2019understanding",
+    "Rogers2000theories"
+   ]
+  },
+  {
+   "key": "Rogers2002connectionist",
+   "title": "Connectionist perspectives on category-specific deficits",
+   "year": "2002",
+   "kind": "chapter",
+   "cluster": 0,
+   "abstract": true,
+   "x": 367.6,
+   "y": 328.1,
+   "neighbours": [
+    "Chen2014revisiting",
+    "Rogers2004structure",
+    "Rogers2008ofsemantic",
+    "Chen2017unified",
+    "Rogers2004semantic"
+   ]
+  },
+  {
+   "key": "Rogers2000parallel",
+   "title": "A parallel distributed processing theory of semantic memory",
+   "year": "2000",
+   "kind": "thesis",
+   "cluster": 0,
+   "abstract": false,
+   "x": 409.2,
+   "y": 536.1,
+   "neighbours": [
+    "Rogers2006semanticb",
+    "Ralph2017neural",
+    "Rogers2008ofsemantic",
+    "Rogers2004structure",
+    "Rogers2002connectionist"
+   ]
+  },
+  {
+   "key": "Rogers2000theories",
+   "title": "Are theories necessary to constrain concepts?",
+   "year": "2000",
+   "kind": "abstract",
+   "cluster": 0,
+   "abstract": true,
+   "x": 381.6,
+   "y": 458.0,
+   "neighbours": [
+    "Rogers2008ofsemantic",
+    "Rogers2004semantic",
+    "Rogers2005parallel",
+    "Rogers2024human",
+    "Rogers2002connectionist"
+   ]
+  },
+  {
+   "key": "Rogers1999recurrent",
+   "title": "A recurrent connectionist model of semantic dementia",
+   "year": "1999",
+   "kind": "abstract",
+   "cluster": 0,
+   "abstract": true,
+   "x": 300.9,
+   "y": 474.2,
+   "neighbours": [
+    "Rogers2004structure",
+    "Rogers2005basiclevel",
+    "Rogers2002connectionist",
+    "LambonRalph2006neural",
+    "Bozeat2003duck"
+   ]
+  },
+  {
+   "key": "Rogers1998arousal",
+   "title": "Arousal mediates relations among medial paw preference, lateral paw preference, and spatial preference in the mouse",
+   "year": "1998",
+   "kind": "article",
+   "cluster": 7,
+   "abstract": true,
+   "x": 349.1,
+   "y": 44.9,
+   "neighbours": [
+    "BulmanFleming1997mouse",
+    "Hocking2003fusiform",
+    "Schapiro2013bilateral",
+    "Rogers2005fusiform",
+    "Zimnicki2026motifs"
+   ]
+  },
+  {
+   "key": "BulmanFleming1997mouse",
+   "title": "Mouse paw preference: effects of variations in testing protocol",
+   "year": "1997",
+   "kind": "article",
+   "cluster": 7,
+   "abstract": true,
+   "x": 350.3,
+   "y": 41.6,
+   "neighbours": [
+    "Rogers1998arousal",
+    "Rogers2004curves",
+    "Hocking2003fusiform",
+    "Musslick2019understanding",
+    "Schapiro2013bilateral"
+   ]
+  },
+  {
+   "key": "Liknow",
+   "title": "How Do You Know It’s Real? Controlling False Positives in Whole-Brain Neural Decoding",
+   "year": "2025",
+   "kind": "proceedings",
+   "cluster": 6,
+   "abstract": true,
+   "x": 663.5,
+   "y": 388.0,
+   "neighbours": [
+    "Li2025iterated",
+    "Cox2021finding",
+    "Li2026faces",
+    "Cox2018connecting",
+    "Rao2013sparse"
+   ]
+  },
+  {
+   "key": "Hauk2005early",
+   "title": "Early interaction of orthographic typicality and lexicality in written word recognition: ERP evidence",
+   "year": "2005",
+   "kind": "abstract",
+   "cluster": 1,
+   "abstract": false,
+   "x": 151.3,
+   "y": 407.3,
+   "neighbours": [
+    "Hauk2006would",
+    "Chen2010nonverbal",
+    "Rogers2002recognition",
+    "Hauk2007camel",
+    "Rogers2001modeling"
+   ]
+  },
+  {
+   "key": "Hornberger2004judgments",
+   "title": "Are judgments of semantic similarity across different animal categories systematically disrupted in Alzheimer's disease?",
+   "year": "2004",
+   "kind": "abstract",
+   "cluster": 1,
+   "abstract": false,
+   "x": 41.3,
+   "y": 236.1,
+   "neighbours": [
+    "Hornberger2009judgments",
+    "Rogers2003there",
+    "LambonRalph2006neural",
+    "Rogers2005basiclevel",
+    "Coln2024semantic"
+   ]
+  },
+  {
+   "key": "Hocking2003fusiform",
+   "title": "Is fusiform activation to animals driven by the stimulus or process?",
+   "year": "2003",
+   "kind": "abstract",
+   "cluster": 7,
+   "abstract": true,
+   "x": 338.7,
+   "y": 179.3,
+   "neighbours": [
+    "Rogers2005fusiform",
+    "Rogers2007object",
+    "Chen2015model",
+    "Rogers2006anterior",
+    "Chen2014revisiting"
+   ]
+  },
+  {
+   "key": "Rogers2003colour",
+   "title": "Colour knowledge in semantic dementia: It's not all black and white",
+   "year": "2003",
+   "kind": "abstract",
+   "cluster": 1,
+   "abstract": true,
+   "x": 111.4,
+   "y": 291.3,
+   "neighbours": [
+    "Rogers2007colour",
+    "Rogers2015semantic",
+    "Rogers2003object",
+    "Rogers2004natural",
+    "Adlam2005semantic"
+   ]
+  },
+  {
+   "key": "Rogers2002recognition",
+   "title": "When recognition is dominated by regularity: The effects of semantic impairment on perceptual and lexical decisions",
+   "year": "2002",
+   "kind": "abstract",
+   "cluster": 1,
+   "abstract": false,
+   "x": 166.2,
+   "y": 332.2,
+   "neighbours": [
+    "Rogers2001modeling",
+    "Rogers2003object",
+    "Jefferies2010cognition",
+    "Rogers2004natural",
+    "Patterson2006cognition"
+   ]
+  },
+  {
+   "key": "Rogers2001modeling",
+   "title": "Modeling object recognition under semantic impairment: The effects of conceptual regularities on perceptual decisions",
+   "year": "2001",
+   "kind": "abstract",
+   "cluster": 1,
+   "abstract": false,
+   "x": 174.3,
+   "y": 314.8,
+   "neighbours": [
+    "Rogers2002recognition",
+    "Rogers2003object",
+    "Rogers2004natural",
+    "Barense2010influence",
+    "Jensen2018children"
+   ]
+  }
+ ],
+ "edges": [
+  [
+   "Li2026faces",
+   "Li2025iterated"
+  ],
+  [
+   "Li2026faces",
+   "Cox2021finding"
+  ],
+  [
+   "Li2026faces",
+   "Liknow"
+  ],
+  [
+   "Li2026faces",
+   "Oswal2016representational"
+  ],
+  [
+   "Li2026faces",
+   "Rao2013sparse"
+  ],
+  [
+   "Suresh2026semantic",
+   "Mukherjee2023humanmachine"
+  ],
+  [
+   "Suresh2026semantic",
+   "Suresh2023semantic"
+  ],
+  [
+   "Suresh2026semantic",
+   "Studdiford2026uncovering"
+  ],
+  [
+   "Suresh2026semantic",
+   "Studdiford2026evaluating"
+  ],
+  [
+   "Suresh2026semantic",
+   "Suresh2023conceptual"
+  ],
+  [
+   "Suresh2026semantic",
+   "Sievert2023efficiently"
+  ],
+  [
+   "Suresh2026semantic",
+   "Hoffman2021semantic"
+  ],
+  [
+   "Frisby2026spectral",
+   "Frisby2026multidimensional"
+  ],
+  [
+   "Frisby2026spectral",
+   "Rogers2021evidence"
+  ],
+  [
+   "Frisby2026spectral",
+   "Frisby2025comparative"
+  ],
+  [
+   "Frisby2026spectral",
+   "Cox2024representational"
+  ],
+  [
+   "Frisby2026spectral",
+   "ROGERS2018x"
+  ],
+  [
+   "Frisby2026spectral",
+   "Stilp2009efficient"
+  ],
+  [
+   "Frisby2026spectral",
+   "Hauk2006would"
+  ],
+  [
+   "Giallanza2026integrated",
+   "Giallanza2025integrated"
+  ],
+  [
+   "Giallanza2026integrated",
+   "Rogers2024human"
+  ],
+  [
+   "Giallanza2026integrated",
+   "Rogers2000theories"
+  ],
+  [
+   "Giallanza2026integrated",
+   "Rogers2004semantic"
+  ],
+  [
+   "Giallanza2026integrated",
+   "Rogers2008ofsemantic"
+  ],
+  [
+   "Giallanza2026integrated",
+   "Studdiford2026uncovering"
+  ],
+  [
+   "Giallanza2026integrated",
+   "Studdiford2026evaluating"
+  ],
+  [
+   "Giallanza2026integrated",
+   "Jun2015human"
+  ],
+  [
+   "Coln2026idiosyncratic",
+   "Rogers2016understanding"
+  ],
+  [
+   "Coln2026idiosyncratic",
+   "Rogers2021evidence"
+  ],
+  [
+   "Coln2026idiosyncratic",
+   "Rogers2014parallel"
+  ],
+  [
+   "Coln2026idiosyncratic",
+   "Rogers2008simple"
+  ],
+  [
+   "Coln2026idiosyncratic",
+   "Mukherjee2022images"
+  ],
+  [
+   "Zimnicki2026motifs",
+   "Zimnicki2025triadic"
+  ],
+  [
+   "Zimnicki2026motifs",
+   "Coln2025finding"
+  ],
+  [
+   "Zimnicki2026motifs",
+   "Colon2023yours"
+  ],
+  [
+   "Zimnicki2026motifs",
+   "Mukherjee2022colorconcept"
+  ],
+  [
+   "Zimnicki2026motifs",
+   "Mukherjee2026colorconcept"
+  ],
+  [
+   "Zimnicki2026motifs",
+   "Murphy2015beyond"
+  ],
+  [
+   "Zimnicki2026motifs",
+   "Rogers1998arousal"
+  ],
+  [
+   "Mukherjee2026colorconcept",
+   "Mukherjee2022colorconcept"
+  ],
+  [
+   "Mukherjee2026colorconcept",
+   "Mukherjee2026large"
+  ],
+  [
+   "Mukherjee2026colorconcept",
+   "Mukherjee2024estimating"
+  ],
+  [
+   "Mukherjee2026colorconcept",
+   "Mukherjee2021mapping"
+  ],
+  [
+   "Mukherjee2026colorconcept",
+   "Zimnicki2025triadic"
+  ],
+  [
+   "Mukherjee2026colorconcept",
+   "Colon2023yours"
+  ],
+  [
+   "Frisby2026multidimensional",
+   "Cox2024representational"
+  ],
+  [
+   "Frisby2026multidimensional",
+   "Frisby2025comparative"
+  ],
+  [
+   "Frisby2026multidimensional",
+   "Rogers2021evidence"
+  ],
+  [
+   "Frisby2026multidimensional",
+   "Frisby2023decoding"
+  ],
+  [
+   "Frisby2026multidimensional",
+   "Xu2012metric"
+  ],
+  [
+   "Frisby2026multidimensional",
+   "Stilp2010rapid"
+  ],
+  [
+   "Frisby2026multidimensional",
+   "Stilp2010efficient"
+  ],
+  [
+   "Frisby2026multidimensional",
+   "Stilp2009efficient"
+  ],
+  [
+   "Frisby2026multidimensional",
+   "Stilp2008rapid"
+  ],
+  [
+   "Rogers2026understanding",
+   "Rogers2024human"
+  ],
+  [
+   "Rogers2026understanding",
+   "Rogers2004semantic"
+  ],
+  [
+   "Rogers2026understanding",
+   "Rogers2016conceptual"
+  ],
+  [
+   "Rogers2026understanding",
+   "Frisby2023decoding"
+  ],
+  [
+   "Rogers2026understanding",
+   "McClelland2009semantic"
+  ],
+  [
+   "Rogers2026understanding",
+   "Giallanza2025integrated"
+  ],
+  [
+   "Rogers2026understanding",
+   "Suresh2023conceptual"
+  ],
+  [
+   "Rogers2026understanding",
+   "Musslick2019understanding"
+  ],
+  [
+   "Rogers2026understanding",
+   "Ralph2017neural"
+  ],
+  [
+   "Mukherjee2026large",
+   "Mukherjee2024estimating"
+  ],
+  [
+   "Mukherjee2026large",
+   "Mukherjee2021mapping"
+  ],
+  [
+   "Mukherjee2026large",
+   "Mukherjee2022colorconcept"
+  ],
+  [
+   "Mukherjee2026large",
+   "Zimnicki2025triadic"
+  ],
+  [
+   "Mukherjee2026large",
+   "Zhou2025bridging"
+  ],
+  [
+   "Mukherjee2026large",
+   "Zhang2024humor"
+  ],
+  [
+   "Mukherjee2026large",
+   "Sen2018machine"
+  ],
+  [
+   "Rouse2026social",
+   "Rouse2024socialsemantic"
+  ],
+  [
+   "Rouse2026social",
+   "Adlam2005semantic"
+  ],
+  [
+   "Rouse2026social",
+   "Rogers2006semantic"
+  ],
+  [
+   "Rouse2026social",
+   "Rogers2022semantic"
+  ],
+  [
+   "Rouse2026social",
+   "Adlam2006semantic"
+  ],
+  [
+   "Frisby2026optimising",
+   "Cox2018connecting"
+  ],
+  [
+   "Frisby2026optimising",
+   "Cox2015connecting"
+  ],
+  [
+   "Frisby2026optimising",
+   "Frisby2025comparative"
+  ],
+  [
+   "Frisby2026optimising",
+   "Liknow"
+  ],
+  [
+   "Frisby2026optimising",
+   "Cox2021finding"
+  ],
+  [
+   "Li2025iterated",
+   "Cox2021finding"
+  ],
+  [
+   "Li2025iterated",
+   "Liknow"
+  ],
+  [
+   "Li2025iterated",
+   "Oswal2016representational"
+  ],
+  [
+   "Li2025iterated",
+   "Rao2013sparse"
+  ],
+  [
+   "Li2025iterated",
+   "Cox2018connecting"
+  ],
+  [
+   "Li2025iterated",
+   "Rao2016classification"
+  ],
+  [
+   "Zimnicki2025triadic",
+   "Mukherjee2022colorconcept"
+  ],
+  [
+   "Zimnicki2025triadic",
+   "Mukherjee2021mapping"
+  ],
+  [
+   "Zimnicki2025triadic",
+   "Coln2025finding"
+  ],
+  [
+   "Zimnicki2025triadic",
+   "Mukherjee2024estimating"
+  ],
+  [
+   "Zimnicki2025triadic",
+   "Colon2023yours"
+  ],
+  [
+   "Zimnicki2025triadic",
+   "Murphy2015beyond"
+  ],
+  [
+   "Mukherjee2025using",
+   "Mukherjee2020finding"
+  ],
+  [
+   "Mukherjee2025using",
+   "Suresh2023deep"
+  ],
+  [
+   "Mukherjee2025using",
+   "Suresh2024categories"
+  ],
+  [
+   "Mukherjee2025using",
+   "Jensen2023human"
+  ],
+  [
+   "Mukherjee2025using",
+   "Mukherjee2020task"
+  ],
+  [
+   "Mukherjee2025using",
+   "Jensen2024unfolding"
+  ],
+  [
+   "Mukherjee2025using",
+   "Mukherjee2022images"
+  ],
+  [
+   "Mukherjee2025using",
+   "Campbell2020disentangling"
+  ],
+  [
+   "Mukherjee2025using",
+   "Rogers2006looking"
+  ],
+  [
+   "Mukherjee2025using",
+   "Rogers2003simple"
+  ],
+  [
+   "Chuang2025delusional",
+   "Frigo2023evidence"
+  ],
+  [
+   "Chuang2025delusional",
+   "Frigo2020cognitive"
+  ],
+  [
+   "Chuang2025delusional",
+   "Frigo2018other"
+  ],
+  [
+   "Chuang2025delusional",
+   "Chuang2023wisdom"
+  ],
+  [
+   "Chuang2025delusional",
+   "Chuang2024simulating"
+  ],
+  [
+   "Chuang2025delusional",
+   "Chuang2026debate"
+  ],
+  [
+   "Chuang2025delusional",
+   "Frigo2019investigating"
+  ],
+  [
+   "Jensen2025better",
+   "Jensen2023human"
+  ],
+  [
+   "Jensen2025better",
+   "Jensen2024unfolding"
+  ],
+  [
+   "Jensen2025better",
+   "Mukherjee2022images"
+  ],
+  [
+   "Jensen2025better",
+   "Bozeat2003duck"
+  ],
+  [
+   "Jensen2025better",
+   "Jensen2018children"
+  ],
+  [
+   "Coln2025finding",
+   "Rogers2021evidence"
+  ],
+  [
+   "Coln2025finding",
+   "Chen2012knowing"
+  ],
+  [
+   "Coln2025finding",
+   "Hauk2007camel"
+  ],
+  [
+   "Zhou2025bridging",
+   "Zhang2024humor"
+  ],
+  [
+   "Zhou2025bridging",
+   "Vartanian2023learning"
+  ],
+  [
+   "Zhou2025bridging",
+   "Studdiford2026uncovering"
+  ],
+  [
+   "Zhou2025bridging",
+   "Chuang2025probing"
+  ],
+  [
+   "Zhou2025bridging",
+   "Chuang2023evolving"
+  ],
+  [
+   "Studdiford2026uncovering",
+   "Studdiford2026evaluating"
+  ],
+  [
+   "Studdiford2026uncovering",
+   "Suresh2023conceptual"
+  ],
+  [
+   "Studdiford2026uncovering",
+   "Suresh2023semantic"
+  ],
+  [
+   "Studdiford2026uncovering",
+   "Chuang2025probing"
+  ],
+  [
+   "Studdiford2026uncovering",
+   "Zhang2024humor"
+  ],
+  [
+   "Studdiford2026uncovering",
+   "Mukherjee2023humanmachine"
+  ],
+  [
+   "Studdiford2026uncovering",
+   "Chuang2023evolving"
+  ],
+  [
+   "Chuang2026debate",
+   "Chuang2024simulating"
+  ],
+  [
+   "Chuang2026debate",
+   "Chuang2023wisdom"
+  ],
+  [
+   "Chuang2026debate",
+   "Chuang2024beyond"
+  ],
+  [
+   "Chuang2026debate",
+   "Chuang2023computational"
+  ],
+  [
+   "Chuang2026debate",
+   "Chuang2023evolving"
+  ],
+  [
+   "Chuang2025probing",
+   "Chuang2023wisdom"
+  ],
+  [
+   "Chuang2025probing",
+   "Chuang2024beyond"
+  ],
+  [
+   "Chuang2025probing",
+   "Chuang2024simulating"
+  ],
+  [
+   "Chuang2025probing",
+   "Zhang2024humor"
+  ],
+  [
+   "Chuang2025probing",
+   "Sievert2023efficiently"
+  ],
+  [
+   "Giallanza2025integrated",
+   "Rogers2024human"
+  ],
+  [
+   "Giallanza2025integrated",
+   "Jackson2021reverseengineering"
+  ],
+  [
+   "Giallanza2025integrated",
+   "Musslick2019understanding"
+  ],
+  [
+   "Jackson2025late",
+   "Jackson2020positive"
+  ],
+  [
+   "Jackson2025late",
+   "Rogers2004semantic"
+  ],
+  [
+   "Jackson2025late",
+   "McClelland2009semantic"
+  ],
+  [
+   "Jackson2025late",
+   "Jackson2021reverseengineering"
+  ],
+  [
+   "Jackson2025late",
+   "McClelland2003parallel"
+  ],
+  [
+   "Jackson2025late",
+   "Musslick2019understanding"
+  ],
+  [
+   "Jackson2025late",
+   "Rogers2004curves"
+  ],
+  [
+   "Jackson2025late",
+   "Rogers2002goal"
+  ],
+  [
+   "Studdiford2026evaluating",
+   "Suresh2023conceptual"
+  ],
+  [
+   "Studdiford2026evaluating",
+   "Suresh2023semantic"
+  ],
+  [
+   "Studdiford2026evaluating",
+   "Chuang2024beyond"
+  ],
+  [
+   "Studdiford2026evaluating",
+   "Mukherjee2023humanmachine"
+  ],
+  [
+   "Frisby2025comparative",
+   "Frisby2023decoding"
+  ],
+  [
+   "Frisby2025comparative",
+   "Cox2024representational"
+  ],
+  [
+   "Frisby2025comparative",
+   "Rogers2021evidence"
+  ],
+  [
+   "Frisby2025comparative",
+   "Rogers2022semantic"
+  ],
+  [
+   "Frisby2025comparative",
+   "Rogers2016understanding"
+  ],
+  [
+   "Frisby2025comparative",
+   "Cox2015connecting"
+  ],
+  [
+   "Coln2024semanticb",
+   "Coln2024semantic"
+  ],
+  [
+   "Coln2024semanticb",
+   "Rouse2024socialsemantic"
+  ],
+  [
+   "Coln2024semanticb",
+   "Patterson2006cognition"
+  ],
+  [
+   "Coln2024semanticb",
+   "Jefferies2011premorbid"
+  ],
+  [
+   "Coln2024semanticb",
+   "Hornberger2009judgments"
+  ],
+  [
+   "Cox2024representational",
+   "Rogers2021evidence"
+  ],
+  [
+   "Cox2024representational",
+   "Frisby2023decoding"
+  ],
+  [
+   "Cox2024representational",
+   "Chen2017unified"
+  ],
+  [
+   "Cox2024representational",
+   "Suresh2024categories"
+  ],
+  [
+   "Cox2024representational",
+   "Schapiro2013neural"
+  ],
+  [
+   "Cox2024representational",
+   "Schapiro2010structure"
+  ],
+  [
+   "Jensen2024unfolding",
+   "Jensen2023human"
+  ],
+  [
+   "Jensen2024unfolding",
+   "Mukherjee2022images"
+  ],
+  [
+   "Jensen2024unfolding",
+   "Mukherjee2020finding"
+  ],
+  [
+   "Suresh2024categories",
+   "Suresh2023deep"
+  ],
+  [
+   "Suresh2024categories",
+   "Mukherjee2020finding"
+  ],
+  [
+   "Suresh2024categories",
+   "Mukherjee2020task"
+  ],
+  [
+   "Suresh2024categories",
+   "Campbell2020disentangling"
+  ],
+  [
+   "Suresh2024categories",
+   "Rogers2003simple"
+  ],
+  [
+   "Rouse2024socialsemantic",
+   "Rogers2006semantic"
+  ],
+  [
+   "Rouse2024socialsemantic",
+   "LambonRalph2012semantic"
+  ],
+  [
+   "Rouse2024socialsemantic",
+   "Rogers2015disorders"
+  ],
+  [
+   "Rouse2024socialsemantic",
+   "Adlam2005semantic"
+  ],
+  [
+   "Rouse2024socialsemantic",
+   "Bak2005cognitive"
+  ],
+  [
+   "Coln2024semantic",
+   "Hornberger2009judgments"
+  ],
+  [
+   "Coln2024semantic",
+   "Patterson2006cognition"
+  ],
+  [
+   "Coln2024semantic",
+   "Rogers2003there"
+  ],
+  [
+   "Coln2024semantic",
+   "Colon2023yours"
+  ],
+  [
+   "Coln2024semantic",
+   "Hoffman2013semantic"
+  ],
+  [
+   "Coln2024semantic",
+   "Hornberger2004judgments"
+  ],
+  [
+   "Chuang2024beyond",
+   "Chuang2023wisdom"
+  ],
+  [
+   "Chuang2024beyond",
+   "Chuang2024simulating"
+  ],
+  [
+   "Chuang2024beyond",
+   "Chuang2023computational"
+  ],
+  [
+   "Chuang2024beyond",
+   "Frigo2019investigating"
+  ],
+  [
+   "Zhang2024humor",
+   "Vartanian2023learning"
+  ],
+  [
+   "Mukherjee2024estimating",
+   "Mukherjee2022colorconcept"
+  ],
+  [
+   "Mukherjee2024estimating",
+   "Mukherjee2021mapping"
+  ],
+  [
+   "Chuang2024simulating",
+   "Chuang2023wisdom"
+  ],
+  [
+   "Chuang2024simulating",
+   "Chuang2023computational"
+  ],
+  [
+   "Chuang2024simulating",
+   "Frigo2020cognitive"
+  ],
+  [
+   "Chuang2024simulating",
+   "Chuang2023evolving"
+  ],
+  [
+   "Rogers2024human",
+   "Rogers2004semantic"
+  ],
+  [
+   "Rogers2024human",
+   "Chen2014revisiting"
+  ],
+  [
+   "Rogers2024human",
+   "Patterson2007where"
+  ],
+  [
+   "Rogers2024human",
+   "Rogers2008ofsemantic"
+  ],
+  [
+   "Rogers2024human",
+   "Murphy2022models"
+  ],
+  [
+   "Rogers2024human",
+   "Jackson2021reverseengineering"
+  ],
+  [
+   "Rogers2024human",
+   "Jackson2020positive"
+  ],
+  [
+   "Rogers2024human",
+   "Rogers2020neural"
+  ],
+  [
+   "Rogers2024human",
+   "Musslick2019understanding"
+  ],
+  [
+   "Rogers2024human",
+   "Rogers2016conceptual"
+  ],
+  [
+   "Rogers2024human",
+   "Alibali2015connecting"
+  ],
+  [
+   "Rogers2024human",
+   "Rogers2015neural"
+  ],
+  [
+   "Rogers2024human",
+   "Rogers2011semantics"
+  ],
+  [
+   "Rogers2024human",
+   "Schapiro2010structure"
+  ],
+  [
+   "Rogers2024human",
+   "Rogers2008computational"
+  ],
+  [
+   "Rogers2024human",
+   "Rogers2006semanticb"
+  ],
+  [
+   "Rogers2024human",
+   "Rogers2005parallel"
+  ],
+  [
+   "Rogers2024human",
+   "Rogers2000theories"
+  ],
+  [
+   "Jensen2023human",
+   "Mukherjee2020finding"
+  ],
+  [
+   "Jensen2023human",
+   "Mukherjee2022images"
+  ],
+  [
+   "Jensen2023human",
+   "Sen2018machine"
+  ],
+  [
+   "Frisby2023decoding",
+   "Chen2017unified"
+  ],
+  [
+   "Frisby2023decoding",
+   "Chen2014revisiting"
+  ],
+  [
+   "Frisby2023decoding",
+   "Ralph2017neural"
+  ],
+  [
+   "Frisby2023decoding",
+   "Rogers2022semantic"
+  ],
+  [
+   "Frisby2023decoding",
+   "Jackson2021reverseengineering"
+  ],
+  [
+   "Frisby2023decoding",
+   "Rogers2020neural"
+  ],
+  [
+   "Frisby2023decoding",
+   "Schapiro2018human"
+  ],
+  [
+   "Frisby2023decoding",
+   "Rogers2016understanding"
+  ],
+  [
+   "Mukherjee2023humanmachine",
+   "Suresh2023semantic"
+  ],
+  [
+   "Mukherjee2023humanmachine",
+   "Suresh2023conceptual"
+  ],
+  [
+   "Mukherjee2023humanmachine",
+   "Jun2013learning"
+  ],
+  [
+   "Sievert2023efficiently",
+   "Xu2012metric"
+  ],
+  [
+   "Sievert2023efficiently",
+   "Castro2008human"
+  ],
+  [
+   "Sievert2023efficiently",
+   "Suresh2023deep"
+  ],
+  [
+   "Frigo2023evidence",
+   "Frigo2020cognitive"
+  ],
+  [
+   "Frigo2023evidence",
+   "Frigo2018other"
+  ],
+  [
+   "Frigo2023evidence",
+   "Frigo2019investigating"
+  ],
+  [
+   "Frigo2023evidence",
+   "Kalish2011semisupervised"
+  ],
+  [
+   "Frigo2023evidence",
+   "Rogers2011distinguishing"
+  ],
+  [
+   "Colon2023yours",
+   "Mukherjee2022colorconcept"
+  ],
+  [
+   "Colon2023yours",
+   "Xu2012metric"
+  ],
+  [
+   "Suresh2023semantic",
+   "Suresh2023conceptual"
+  ],
+  [
+   "Vartanian2023learning",
+   "Jun2013learning"
+  ],
+  [
+   "Vartanian2023learning",
+   "Rogers2017lucid"
+  ],
+  [
+   "Vartanian2023learning",
+   "Mukherjee2022images"
+  ],
+  [
+   "Chuang2023wisdom",
+   "Frigo2020cognitive"
+  ],
+  [
+   "Chuang2023wisdom",
+   "Chuang2023computational"
+  ],
+  [
+   "Chuang2023wisdom",
+   "Chuang2023evolving"
+  ],
+  [
+   "Suresh2023conceptual",
+   "Rogers2016conceptual"
+  ],
+  [
+   "Chuang2023computational",
+   "Frigo2020cognitive"
+  ],
+  [
+   "Chuang2023computational",
+   "Rogers2011distinguishing"
+  ],
+  [
+   "Suresh2023deep",
+   "Mukherjee2020finding"
+  ],
+  [
+   "Suresh2023deep",
+   "Mukherjee2020task"
+  ],
+  [
+   "Suresh2023deep",
+   "Campbell2020disentangling"
+  ],
+  [
+   "Suresh2023deep",
+   "Rao2010using"
+  ],
+  [
+   "Suresh2023deep",
+   "Rogers2006looking"
+  ],
+  [
+   "Suresh2023deep",
+   "Rogers2003simple"
+  ],
+  [
+   "Rogers2022semantic",
+   "Chen2017unified"
+  ],
+  [
+   "Rogers2022semantic",
+   "Patterson2007where"
+  ],
+  [
+   "Rogers2022semantic",
+   "Jackson2021reverseengineering"
+  ],
+  [
+   "Rogers2022semantic",
+   "Rogers2021evidence"
+  ],
+  [
+   "Rogers2022semantic",
+   "ROGERS2018x"
+  ],
+  [
+   "Rogers2022semantic",
+   "Chen2015model"
+  ],
+  [
+   "Rogers2022semantic",
+   "Schapiro2013bilateral"
+  ],
+  [
+   "Rogers2022semantic",
+   "Ueno2011lichtheim"
+  ],
+  [
+   "Rogers2022semantic",
+   "Rogers2006anterior"
+  ],
+  [
+   "Mukherjee2022images",
+   "Mukherjee2020finding"
+  ],
+  [
+   "Mukherjee2022images",
+   "Sen2018machine"
+  ],
+  [
+   "Murphy2022models",
+   "Alibali2015connecting"
+  ],
+  [
+   "Murphy2022models",
+   "Jensen2019symbol"
+  ],
+  [
+   "Murphy2022models",
+   "Murphy2015beyond"
+  ],
+  [
+   "Murphy2022models",
+   "Rogers2000theories"
+  ],
+  [
+   "Mukherjee2022colorconcept",
+   "Mukherjee2021mapping"
+  ],
+  [
+   "Mukherjee2022colorconcept",
+   "Hoffman2021semantic"
+  ],
+  [
+   "Mukherjee2022colorconcept",
+   "Hoffman2013semantic"
+  ],
+  [
+   "Jackson2021reverseengineering",
+   "Chen2017unified"
+  ],
+  [
+   "Jackson2021reverseengineering",
+   "Rogers2021evidence"
+  ],
+  [
+   "Cox2021finding",
+   "Cox2018connecting"
+  ],
+  [
+   "Cox2021finding",
+   "Oswal2016representational"
+  ],
+  [
+   "Cox2021finding",
+   "Liknow"
+  ],
+  [
+   "Cox2021finding",
+   "Poldrack2019importance"
+  ],
+  [
+   "Cox2021finding",
+   "Rao2016classification"
+  ],
+  [
+   "Cox2021finding",
+   "Cox2015connecting"
+  ],
+  [
+   "Cox2021finding",
+   "Rao2013sparse"
+  ],
+  [
+   "Hoffman2021semantic",
+   "Hoffman2013semantic"
+  ],
+  [
+   "Hoffman2021semantic",
+   "Hoffman2011semantic"
+  ],
+  [
+   "Hoffman2021semantic",
+   "Rogers2016understanding"
+  ],
+  [
+   "Rogers2021evidence",
+   "Chen2017unified"
+  ],
+  [
+   "Rogers2021evidence",
+   "Patterson2007where"
+  ],
+  [
+   "Rogers2021evidence",
+   "Lu2016interactive"
+  ],
+  [
+   "Rogers2021evidence",
+   "Rogers2016understanding"
+  ],
+  [
+   "Rogers2021evidence",
+   "Cox2015connecting"
+  ],
+  [
+   "Rogers2021evidence",
+   "Schapiro2013neural"
+  ],
+  [
+   "Rogers2021evidence",
+   "Hauk2007camel"
+  ],
+  [
+   "Campbell2020disentangling",
+   "Mukherjee2020task"
+  ],
+  [
+   "Campbell2020disentangling",
+   "Mukherjee2020finding"
+  ],
+  [
+   "Jackson2020positive",
+   "Musslick2019understanding"
+  ],
+  [
+   "Jackson2020positive",
+   "Rogers2004semantic"
+  ],
+  [
+   "Jackson2020positive",
+   "McClelland2009semantic"
+  ],
+  [
+   "Jackson2020positive",
+   "Rogers2004curves"
+  ],
+  [
+   "Jackson2020positive",
+   "Rogers2002goal"
+  ],
+  [
+   "Mukherjee2020task",
+   "Mukherjee2020finding"
+  ],
+  [
+   "Mukherjee2020task",
+   "Rogers2003simple"
+  ],
+  [
+   "Mukherjee2020finding",
+   "Rao2010using"
+  ],
+  [
+   "Frigo2020cognitive",
+   "Frigo2019investigating"
+  ],
+  [
+   "Frigo2020cognitive",
+   "Frigo2018other"
+  ],
+  [
+   "Rogers2020neural",
+   "Chen2017unified"
+  ],
+  [
+   "Rogers2020neural",
+   "Patterson2007where"
+  ],
+  [
+   "Rogers2020neural",
+   "Rogers2014parallel"
+  ],
+  [
+   "Rogers2020neural",
+   "Poldrack2019importance"
+  ],
+  [
+   "Rogers2020neural",
+   "Schapiro2013bilateral"
+  ],
+  [
+   "Rogers2020neural",
+   "McClelland2010letting"
+  ],
+  [
+   "Rogers2020neural",
+   "Rogers2009connectionist"
+  ],
+  [
+   "Rogers2020neural",
+   "Rogers2008simple"
+  ],
+  [
+   "Jensen2019symbol",
+   "Alibali2015connecting"
+  ],
+  [
+   "Jensen2019symbol",
+   "Murphy2015beyond"
+  ],
+  [
+   "Jensen2019symbol",
+   "Rogers2000theories"
+  ],
+  [
+   "Jensen2019symbol",
+   "Rogers2002connectionist"
+  ],
+  [
+   "Frigo2019investigating",
+   "Frigo2018other"
+  ],
+  [
+   "Poldrack2019importance",
+   "Cox2015connecting"
+  ],
+  [
+   "Poldrack2019importance",
+   "Cox2018connecting"
+  ],
+  [
+   "Poldrack2019importance",
+   "ROGERS2018x"
+  ],
+  [
+   "Poldrack2019importance",
+   "Rogers2011distinguishing"
+  ],
+  [
+   "Musslick2019understanding",
+   "Rogers2002goal"
+  ],
+  [
+   "Musslick2019understanding",
+   "BulmanFleming1997mouse"
+  ],
+  [
+   "ROGERS2018x",
+   "Chen2017unified"
+  ],
+  [
+   "ROGERS2018x",
+   "Patterson2007where"
+  ],
+  [
+   "ROGERS2018x",
+   "Chen2014revisiting"
+  ],
+  [
+   "ROGERS2018x",
+   "Rogers2004semantic"
+  ],
+  [
+   "ROGERS2018x",
+   "Cox2015connecting"
+  ],
+  [
+   "Jensen2018children",
+   "Rogers2003object"
+  ],
+  [
+   "Jensen2018children",
+   "Jensen2016modeling"
+  ],
+  [
+   "Jensen2018children",
+   "Rogers2007object"
+  ],
+  [
+   "Jensen2018children",
+   "Rogers2007colour"
+  ],
+  [
+   "Jensen2018children",
+   "Rogers2003colour"
+  ],
+  [
+   "Jensen2018children",
+   "Kalish2015drift"
+  ],
+  [
+   "Jensen2018children",
+   "Rogers2004curves"
+  ],
+  [
+   "Jensen2018children",
+   "Rogers2001modeling"
+  ],
+  [
+   "Frigo2018other",
+   "Kalish2011semisupervised"
+  ],
+  [
+   "Frigo2018other",
+   "Kalish2015drift"
+  ],
+  [
+   "Schapiro2018human",
+   "Schapiro2013role"
+  ],
+  [
+   "Schapiro2018human",
+   "Barense2005functional"
+  ],
+  [
+   "Schapiro2018human",
+   "Schapiro2017sleep"
+  ],
+  [
+   "Schapiro2018human",
+   "Schapiro2010structure"
+  ],
+  [
+   "Cox2018connecting",
+   "Cox2015connecting"
+  ],
+  [
+   "Cox2018connecting",
+   "Liknow"
+  ],
+  [
+   "Cox2018connecting",
+   "Oswal2016representational"
+  ],
+  [
+   "Sen2018machine",
+   "Rogers2017lucid"
+  ],
+  [
+   "Sen2018machine",
+   "Jun2013learning"
+  ],
+  [
+   "Rogers2017lucid",
+   "Castro2008human"
+  ],
+  [
+   "Rogers2017lucid",
+   "Zhu2007humans"
+  ],
+  [
+   "Rogers2017lucid",
+   "Zhu2011human"
+  ],
+  [
+   "Rogers2017lucid",
+   "Gibson2013human"
+  ],
+  [
+   "Ralph2017neural",
+   "McClelland2009semantic"
+  ],
+  [
+   "Ralph2017neural",
+   "Chen2014revisiting"
+  ],
+  [
+   "Ralph2017neural",
+   "Rogers2004semantic"
+  ],
+  [
+   "Ralph2017neural",
+   "Rogers2016understanding"
+  ],
+  [
+   "Ralph2017neural",
+   "Ueno2011lichtheim"
+  ],
+  [
+   "Ralph2017neural",
+   "Rogers2000parallel"
+  ],
+  [
+   "Schapiro2017sleep",
+   "Schapiro2013role"
+  ],
+  [
+   "Schapiro2017sleep",
+   "Rogers2000theories"
+  ],
+  [
+   "Schapiro2017sleep",
+   "Chen2014revisiting"
+  ],
+  [
+   "Schapiro2017sleep",
+   "Rogers2002connectionist"
+  ],
+  [
+   "Schapiro2017sleep",
+   "Rogers2004semantic"
+  ],
+  [
+   "Chen2017unified",
+   "Chen2014revisiting"
+  ],
+  [
+   "Chen2017unified",
+   "Rogers2004semantic"
+  ],
+  [
+   "Chen2017unified",
+   "Rogers2016understanding"
+  ],
+  [
+   "Chen2017unified",
+   "Rogers2015neural"
+  ],
+  [
+   "Chen2017unified",
+   "Chen2015model"
+  ],
+  [
+   "Chen2017unified",
+   "Schapiro2013neural"
+  ],
+  [
+   "Chen2017unified",
+   "Ueno2011lichtheim"
+  ],
+  [
+   "Chen2017unified",
+   "Jefferies2011premorbid"
+  ],
+  [
+   "Chen2017unified",
+   "McClelland2009semantic"
+  ],
+  [
+   "Chen2017unified",
+   "Patterson2007where"
+  ],
+  [
+   "Chen2017unified",
+   "LambonRalph2006neural"
+  ],
+  [
+   "Chen2017unified",
+   "Rogers2002connectionist"
+  ],
+  [
+   "Jensen2016modeling",
+   "Rogers2005parallel"
+  ],
+  [
+   "Jensen2016modeling",
+   "Kalish2015drift"
+  ],
+  [
+   "Jensen2016modeling",
+   "Rogers2000theories"
+  ],
+  [
+   "Jensen2016modeling",
+   "Rogers2007object"
+  ],
+  [
+   "Jensen2016modeling",
+   "Rogers2004curves"
+  ],
+  [
+   "Lu2016interactive",
+   "Rogers2007object"
+  ],
+  [
+   "Lu2016interactive",
+   "Rogers2005basiclevel"
+  ],
+  [
+   "Lu2016interactive",
+   "Verheyen2008learningb"
+  ],
+  [
+   "Lu2016interactive",
+   "Verheyen2008learning"
+  ],
+  [
+   "Lu2016interactive",
+   "Rogers2006looking"
+  ],
+  [
+   "Rao2016classification",
+   "Rao2013sparse"
+  ],
+  [
+   "Rao2016classification",
+   "Oswal2016representational"
+  ],
+  [
+   "Rao2016classification",
+   "Liknow"
+  ],
+  [
+   "Rogers2016understanding",
+   "Hoffman2013semantic"
+  ],
+  [
+   "Oswal2016representational",
+   "Rao2013sparse"
+  ],
+  [
+   "Oswal2016representational",
+   "Liknow"
+  ],
+  [
+   "Oswal2016representational",
+   "Xu2012metric"
+  ],
+  [
+   "Rogers2016conceptual",
+   "McClelland2009semantic"
+  ],
+  [
+   "Rogers2016conceptual",
+   "Rogers2004semantic"
+  ],
+  [
+   "Rogers2016conceptual",
+   "Patterson2007where"
+  ],
+  [
+   "Rogers2016conceptual",
+   "Rogers2015neural"
+  ],
+  [
+   "Rogers2016conceptual",
+   "Chen2012knowing"
+  ],
+  [
+   "Alibali2015connecting",
+   "Rogers2000theories"
+  ],
+  [
+   "Alibali2015connecting",
+   "Murphy2015beyond"
+  ],
+  [
+   "Rogers2015neural",
+   "McClelland2009semantic"
+  ],
+  [
+   "Rogers2015neural",
+   "Patterson2007where"
+  ],
+  [
+   "Gibson2015causes",
+   "Zhu2007humans"
+  ],
+  [
+   "Gibson2015causes",
+   "Gibson2013human"
+  ],
+  [
+   "Gibson2015causes",
+   "Zhu2010cognitive"
+  ],
+  [
+   "Gibson2015causes",
+   "Rogers2010semisupervised"
+  ],
+  [
+   "Gibson2015causes",
+   "Kalish2011semisupervised"
+  ],
+  [
+   "Gibson2015causes",
+   "Jun2013learning"
+  ],
+  [
+   "Gibson2015causes",
+   "Zhu2011human"
+  ],
+  [
+   "Gibson2015causes",
+   "Rogers2010humans"
+  ],
+  [
+   "Gibson2015causes",
+   "Zhu2009human"
+  ],
+  [
+   "Gibson2015causes",
+   "Verheyen2008learningb"
+  ],
+  [
+   "Gibson2015causes",
+   "Castro2008human"
+  ],
+  [
+   "Jun2015human",
+   "Rogers2005basiclevel"
+  ],
+  [
+   "Jun2015human",
+   "Rogers2008computational"
+  ],
+  [
+   "Jun2015human",
+   "Rogers2006semanticb"
+  ],
+  [
+   "Jun2015human",
+   "Jun2013learning"
+  ],
+  [
+   "Brown2015impact",
+   "Sahni2008sound"
+  ],
+  [
+   "Brown2015impact",
+   "Kluender2009vowelinherent"
+  ],
+  [
+   "Brown2015impact",
+   "Chen2010nonverbal"
+  ],
+  [
+   "Brown2015impact",
+   "Hauk2005early"
+  ],
+  [
+   "Brown2015impact",
+   "Hauk2006would"
+  ],
+  [
+   "Chen2015model",
+   "Rogers2004semantic"
+  ],
+  [
+   "Chen2015model",
+   "Chen2014revisiting"
+  ],
+  [
+   "Chen2015model",
+   "Rogers2002connectionist"
+  ],
+  [
+   "Chen2015model",
+   "Rogers2005fusiform"
+  ],
+  [
+   "Chen2015model",
+   "Hocking2003fusiform"
+  ],
+  [
+   "Kalish2015drift",
+   "Kalish2011semisupervised"
+  ],
+  [
+   "Kalish2015drift",
+   "Rogers2000theories"
+  ],
+  [
+   "Kalish2015drift",
+   "Rogers2008ofsemantic"
+  ],
+  [
+   "Kalish2015drift",
+   "Rogers2004curves"
+  ],
+  [
+   "Rogers2015disorders",
+   "Jefferies2010cognition"
+  ],
+  [
+   "Rogers2015disorders",
+   "Adlam2006semantic"
+  ],
+  [
+   "Rogers2015disorders",
+   "Adlam2005semantic"
+  ],
+  [
+   "Rogers2015disorders",
+   "Rogers2006semantic"
+  ],
+  [
+   "Rogers2015disorders",
+   "Patterson2006cognition"
+  ],
+  [
+   "Rogers2015disorders",
+   "LambonRalph2012semantic"
+  ],
+  [
+   "Rogers2015disorders",
+   "Hoffman2011semantic"
+  ],
+  [
+   "Rogers2015disorders",
+   "Barense2010influence"
+  ],
+  [
+   "Rogers2015disorders",
+   "Verheyen2010using"
+  ],
+  [
+   "Rogers2015disorders",
+   "Rogers2006anterior"
+  ],
+  [
+   "Rogers2015semantic",
+   "Rogers2007colour"
+  ],
+  [
+   "Rogers2015semantic",
+   "Rogers2003colour"
+  ],
+  [
+   "Rogers2015semantic",
+   "Adlam2005semantic"
+  ],
+  [
+   "Rogers2015semantic",
+   "Patterson2006cognition"
+  ],
+  [
+   "Rogers2015semantic",
+   "Rogers2005basiclevel"
+  ],
+  [
+   "Chen2014revisiting",
+   "Rogers2002connectionist"
+  ],
+  [
+   "Chen2014revisiting",
+   "Rogers2004semantic"
+  ],
+  [
+   "Chen2014revisiting",
+   "Rogers2011semantics"
+  ],
+  [
+   "Chen2014revisiting",
+   "Jefferies2011premorbid"
+  ],
+  [
+   "Chen2014revisiting",
+   "McClelland2009semantic"
+  ],
+  [
+   "Chen2014revisiting",
+   "Patterson2007where"
+  ],
+  [
+   "Chen2014revisiting",
+   "LambonRalph2006neural"
+  ],
+  [
+   "Chen2014revisiting",
+   "Hocking2003fusiform"
+  ],
+  [
+   "Rogers2014parallel",
+   "Rogers2008simple"
+  ],
+  [
+   "Rogers2014parallel",
+   "McClelland2003parallel"
+  ],
+  [
+   "Rogers2014parallel",
+   "Rogers2004semantic"
+  ],
+  [
+   "Rogers2014parallel",
+   "Rogers2008ofsemantic"
+  ],
+  [
+   "Rogers2014parallel",
+   "Rogers2009connectionist"
+  ],
+  [
+   "Schapiro2013neural",
+   "Schapiro2010structure"
+  ],
+  [
+   "Schapiro2013neural",
+   "Rogers2004semantic"
+  ],
+  [
+   "Rao2013sparse",
+   "Liknow"
+  ],
+  [
+   "Gibson2013human",
+   "Zhu2007humans"
+  ],
+  [
+   "Gibson2013human",
+   "Zhu2010cognitive"
+  ],
+  [
+   "Gibson2013human",
+   "Rogers2010semisupervised"
+  ],
+  [
+   "Gibson2013human",
+   "Castro2008human"
+  ],
+  [
+   "Gibson2013human",
+   "Jun2013learning"
+  ],
+  [
+   "Gibson2013human",
+   "Zhu2011human"
+  ],
+  [
+   "Gibson2013human",
+   "Rogers2010humans"
+  ],
+  [
+   "Jun2013learning",
+   "Castro2008human"
+  ],
+  [
+   "Jun2013learning",
+   "Zhu2009human"
+  ],
+  [
+   "Schapiro2013bilateral",
+   "Barense2005feature"
+  ],
+  [
+   "Schapiro2013bilateral",
+   "Barense2005functional"
+  ],
+  [
+   "Schapiro2013bilateral",
+   "Ueno2011lichtheim"
+  ],
+  [
+   "Schapiro2013bilateral",
+   "Rogers1998arousal"
+  ],
+  [
+   "Schapiro2013bilateral",
+   "BulmanFleming1997mouse"
+  ],
+  [
+   "Hoffman2013semantic",
+   "Hoffman2011semantic"
+  ],
+  [
+   "Schapiro2013role",
+   "Rogers2004semantic"
+  ],
+  [
+   "Schapiro2013role",
+   "Patterson2007where"
+  ],
+  [
+   "Schapiro2013role",
+   "Rogers2002connectionist"
+  ],
+  [
+   "LambonRalph2012semantic",
+   "Adlam2006semantic"
+  ],
+  [
+   "LambonRalph2012semantic",
+   "Rogers2006semantic"
+  ],
+  [
+   "LambonRalph2012semantic",
+   "Adlam2005semantic"
+  ],
+  [
+   "Chen2012knowing",
+   "Rogers2007object"
+  ],
+  [
+   "Chen2012knowing",
+   "Rogers2000theories"
+  ],
+  [
+   "Chen2012knowing",
+   "Rogers2001modeling"
+  ],
+  [
+   "Chen2012knowing",
+   "Rao2010using"
+  ],
+  [
+   "Chen2012knowing",
+   "Rogers2006looking"
+  ],
+  [
+   "Xu2012metric",
+   "Rogers2010humans"
+  ],
+  [
+   "Rogers2011distinguishing",
+   "Rogers2008simple"
+  ],
+  [
+   "Rogers2011distinguishing",
+   "McClelland2010letting"
+  ],
+  [
+   "Kalish2011semisupervised",
+   "Rogers2010semisupervised"
+  ],
+  [
+   "Kalish2011semisupervised",
+   "Zhu2007humans"
+  ],
+  [
+   "Kalish2011semisupervised",
+   "Zhu2010cognitive"
+  ],
+  [
+   "Rogers2011semantics",
+   "Rogers2008ofsemantic"
+  ],
+  [
+   "Rogers2011semantics",
+   "Rogers2000theories"
+  ],
+  [
+   "Rogers2011semantics",
+   "Rogers2002connectionist"
+  ],
+  [
+   "Zhu2011human",
+   "Castro2008human"
+  ],
+  [
+   "Zhu2011human",
+   "Zhu2010cognitive"
+  ],
+  [
+   "Zhu2011human",
+   "Zhu2007humans"
+  ],
+  [
+   "Ueno2011lichtheim",
+   "Adlam2005semantic"
+  ],
+  [
+   "Ueno2011lichtheim",
+   "Adlam2006semantic"
+  ],
+  [
+   "Jefferies2011premorbid",
+   "Rogers2002connectionist"
+  ],
+  [
+   "Jefferies2011premorbid",
+   "Rogers2005basiclevel"
+  ],
+  [
+   "Jefferies2011premorbid",
+   "Verheyen2010using"
+  ],
+  [
+   "Jefferies2011premorbid",
+   "Rogers2007object"
+  ],
+  [
+   "Jefferies2011premorbid",
+   "LambonRalph2006neural"
+  ],
+  [
+   "Hoffman2011semantic",
+   "Jefferies2010cognition"
+  ],
+  [
+   "Hoffman2011semantic",
+   "Rogers2006semantic"
+  ],
+  [
+   "Hoffman2011semantic",
+   "Adlam2006semantic"
+  ],
+  [
+   "Rogers2010humans",
+   "Zhu2007humans"
+  ],
+  [
+   "Rogers2010humans",
+   "Rogers2010semisupervised"
+  ],
+  [
+   "Rogers2010humans",
+   "Zhu2010cognitive"
+  ],
+  [
+   "Rogers2010humans",
+   "Zhu2009human"
+  ],
+  [
+   "Chen2010nonverbal",
+   "Rogers2002recognition"
+  ],
+  [
+   "Chen2010nonverbal",
+   "Hauk2005early"
+  ],
+  [
+   "Chen2010nonverbal",
+   "Hauk2006would"
+  ],
+  [
+   "Chen2010nonverbal",
+   "Patterson2006cognition"
+  ],
+  [
+   "Chen2010nonverbal",
+   "Rogers2004natural"
+  ],
+  [
+   "Schapiro2010structure",
+   "Rogers2004semantic"
+  ],
+  [
+   "Schapiro2010structure",
+   "Rogers2007object"
+  ],
+  [
+   "Zhu2010cognitive",
+   "Zhu2007humans"
+  ],
+  [
+   "Zhu2010cognitive",
+   "Rogers2010semisupervised"
+  ],
+  [
+   "Zhu2010cognitive",
+   "Verheyen2008learning"
+  ],
+  [
+   "Zhu2010cognitive",
+   "Verheyen2008learningb"
+  ],
+  [
+   "Zhu2010cognitive",
+   "Castro2008human"
+  ],
+  [
+   "Jefferies2010cognition",
+   "Patterson2006cognition"
+  ],
+  [
+   "Jefferies2010cognition",
+   "Rogers2006semantic"
+  ],
+  [
+   "Jefferies2010cognition",
+   "Adlam2005semantic"
+  ],
+  [
+   "Jefferies2010cognition",
+   "Verheyen2010using"
+  ],
+  [
+   "Jefferies2010cognition",
+   "Adlam2006semantic"
+  ],
+  [
+   "Jefferies2010cognition",
+   "Bozeat2003duck"
+  ],
+  [
+   "Jefferies2010cognition",
+   "Rogers2002recognition"
+  ],
+  [
+   "Rogers2010semisupervised",
+   "Zhu2007humans"
+  ],
+  [
+   "Rogers2010semisupervised",
+   "Verheyen2008learning"
+  ],
+  [
+   "Barense2010influence",
+   "Rogers2003object"
+  ],
+  [
+   "Barense2010influence",
+   "Adlam2005semantic"
+  ],
+  [
+   "Barense2010influence",
+   "Rogers2006anterior"
+  ],
+  [
+   "Barense2010influence",
+   "Patterson2006cognition"
+  ],
+  [
+   "Barense2010influence",
+   "Barense2005feature"
+  ],
+  [
+   "Barense2010influence",
+   "Barense2005functional"
+  ],
+  [
+   "Barense2010influence",
+   "Rogers2001modeling"
+  ],
+  [
+   "Rao2010using",
+   "Rogers2003simple"
+  ],
+  [
+   "Rao2010using",
+   "Rogers2006looking"
+  ],
+  [
+   "Stilp2010rapid",
+   "Stilp2008rapid"
+  ],
+  [
+   "Stilp2010rapid",
+   "Stilp2010efficient"
+  ],
+  [
+   "Stilp2010rapid",
+   "Stilp2009efficient"
+  ],
+  [
+   "Stilp2010rapid",
+   "Kluender2009vowelinherent"
+  ],
+  [
+   "Verheyen2010using",
+   "Patterson2006cognition"
+  ],
+  [
+   "Verheyen2010using",
+   "McClelland2009semantic"
+  ],
+  [
+   "McClelland2010letting",
+   "Rogers2008simple"
+  ],
+  [
+   "McClelland2010letting",
+   "Rogers2009connectionist"
+  ],
+  [
+   "McClelland2010letting",
+   "Rogers2004semantic"
+  ],
+  [
+   "McClelland2010letting",
+   "Rogers2000theories"
+  ],
+  [
+   "Stilp2010efficient",
+   "Stilp2009efficient"
+  ],
+  [
+   "Stilp2010efficient",
+   "Stilp2008rapid"
+  ],
+  [
+   "Stilp2010efficient",
+   "Kluender2009vowelinherent"
+  ],
+  [
+   "Kluender2009vowelinherent",
+   "Stilp2008rapid"
+  ],
+  [
+   "Kluender2009vowelinherent",
+   "Sahni2008sound"
+  ],
+  [
+   "Rogers2009connectionist",
+   "Rogers2008simple"
+  ],
+  [
+   "Rogers2009connectionist",
+   "Rogers2000theories"
+  ],
+  [
+   "Zhu2009human",
+   "Castro2008human"
+  ],
+  [
+   "Zhu2009human",
+   "Zhu2007humans"
+  ],
+  [
+   "Hornberger2009judgments",
+   "Rogers2003there"
+  ],
+  [
+   "Hornberger2009judgments",
+   "Hornberger2004judgments"
+  ],
+  [
+   "Hornberger2009judgments",
+   "Rogers2004natural"
+  ],
+  [
+   "Hornberger2009judgments",
+   "Patterson2006cognition"
+  ],
+  [
+   "Stilp2009efficient",
+   "Stilp2008rapid"
+  ],
+  [
+   "McClelland2009semantic",
+   "Rogers2004semantic"
+  ],
+  [
+   "McClelland2009semantic",
+   "McClelland2003parallel"
+  ],
+  [
+   "McClelland2009semantic",
+   "Sahni2008sound"
+  ],
+  [
+   "McClelland2009semantic",
+   "LambonRalph2006neural"
+  ],
+  [
+   "McClelland2009semantic",
+   "Rogers2004structure"
+  ],
+  [
+   "Verheyen2008learningb",
+   "Verheyen2008learning"
+  ],
+  [
+   "Verheyen2008learningb",
+   "Rogers2007object"
+  ],
+  [
+   "Verheyen2008learningb",
+   "Zhu2007humans"
+  ],
+  [
+   "Verheyen2008learning",
+   "Rogers2007object"
+  ],
+  [
+   "Verheyen2008learning",
+   "Zhu2007humans"
+  ],
+  [
+   "Castro2008human",
+   "Zhu2007humans"
+  ],
+  [
+   "Rogers2008computational",
+   "Rogers2006semanticb"
+  ],
+  [
+   "Rogers2008computational",
+   "Rogers2005parallel"
+  ],
+  [
+   "Rogers2008computational",
+   "Rogers2000theories"
+  ],
+  [
+   "Rogers2008computational",
+   "McClelland2003parallel"
+  ],
+  [
+   "Rogers2008ofsemantic",
+   "Rogers2004semantic"
+  ],
+  [
+   "Rogers2008ofsemantic",
+   "McClelland2003parallel"
+  ],
+  [
+   "Rogers2008ofsemantic",
+   "Rogers2005parallel"
+  ],
+  [
+   "Rogers2008ofsemantic",
+   "Rogers2000theories"
+  ],
+  [
+   "Rogers2008ofsemantic",
+   "Rogers2008simple"
+  ],
+  [
+   "Rogers2008ofsemantic",
+   "Sahni2008sound"
+  ],
+  [
+   "Rogers2008ofsemantic",
+   "Rogers2002connectionist"
+  ],
+  [
+   "Rogers2008ofsemantic",
+   "Rogers2000parallel"
+  ],
+  [
+   "Rogers2008simple",
+   "McClelland2003parallel"
+  ],
+  [
+   "Sahni2008sound",
+   "Rogers2005parallel"
+  ],
+  [
+   "Sahni2008sound",
+   "Rogers2002recognition"
+  ],
+  [
+   "Rogers2007colour",
+   "Rogers2003colour"
+  ],
+  [
+   "Rogers2007colour",
+   "Adlam2005semantic"
+  ],
+  [
+   "Rogers2007colour",
+   "Rogers2003object"
+  ],
+  [
+   "Rogers2007colour",
+   "Rogers2004natural"
+  ],
+  [
+   "Rogers2007colour",
+   "Bozeat2003duck"
+  ],
+  [
+   "Rogers2007object",
+   "Rogers2005basiclevel"
+  ],
+  [
+   "Rogers2007object",
+   "Rogers2003object"
+  ],
+  [
+   "Rogers2007object",
+   "Rogers2004semantic"
+  ],
+  [
+   "Rogers2007object",
+   "Rogers2005fusiform"
+  ],
+  [
+   "Rogers2007object",
+   "Hocking2003fusiform"
+  ],
+  [
+   "Hauk2007camel",
+   "Hauk2006would"
+  ],
+  [
+   "Hauk2007camel",
+   "Hocking2003fusiform"
+  ],
+  [
+   "Hauk2007camel",
+   "Rogers2005fusiform"
+  ],
+  [
+   "Hauk2007camel",
+   "Hauk2005early"
+  ],
+  [
+   "Patterson2007where",
+   "Rogers2004semantic"
+  ],
+  [
+   "Rogers2006looking",
+   "Rogers2003simple"
+  ],
+  [
+   "Rogers2006semantic",
+   "Adlam2006semantic"
+  ],
+  [
+   "Rogers2006semantic",
+   "Adlam2005semantic"
+  ],
+  [
+   "Rogers2006semantic",
+   "Patterson2006cognition"
+  ],
+  [
+   "Rogers2006semantic",
+   "Bak2005cognitive"
+  ],
+  [
+   "Rogers2006semanticb",
+   "Rogers2000parallel"
+  ],
+  [
+   "Rogers2006semanticb",
+   "Rogers2004structure"
+  ],
+  [
+   "Rogers2006semanticb",
+   "Rogers2002connectionist"
+  ],
+  [
+   "Patterson2006cognition",
+   "Bozeat2003duck"
+  ],
+  [
+   "Patterson2006cognition",
+   "Rogers2004natural"
+  ],
+  [
+   "Patterson2006cognition",
+   "Adlam2006semantic"
+  ],
+  [
+   "Patterson2006cognition",
+   "Adlam2005semantic"
+  ],
+  [
+   "Patterson2006cognition",
+   "Bak2005cognitive"
+  ],
+  [
+   "Patterson2006cognition",
+   "Rogers2003object"
+  ],
+  [
+   "Patterson2006cognition",
+   "Rogers2003there"
+  ],
+  [
+   "Patterson2006cognition",
+   "Rogers2002recognition"
+  ],
+  [
+   "Adlam2006semantic",
+   "Adlam2005semantic"
+  ],
+  [
+   "Adlam2006semantic",
+   "Bak2005cognitive"
+  ],
+  [
+   "LambonRalph2006neural",
+   "Rogers2002connectionist"
+  ],
+  [
+   "LambonRalph2006neural",
+   "Rogers1999recurrent"
+  ],
+  [
+   "LambonRalph2006neural",
+   "Hornberger2004judgments"
+  ],
+  [
+   "Hauk2006would",
+   "Hauk2005early"
+  ],
+  [
+   "Hauk2006would",
+   "Rogers2002recognition"
+  ],
+  [
+   "Rogers2006anterior",
+   "Adlam2005semantic"
+  ],
+  [
+   "Rogers2006anterior",
+   "Rogers2005basiclevel"
+  ],
+  [
+   "Rogers2006anterior",
+   "Barense2005feature"
+  ],
+  [
+   "Rogers2006anterior",
+   "Barense2005functional"
+  ],
+  [
+   "Rogers2006anterior",
+   "Rogers2005fusiform"
+  ],
+  [
+   "Rogers2006anterior",
+   "Hocking2003fusiform"
+  ],
+  [
+   "Adlam2005semantic",
+   "Bak2005cognitive"
+  ],
+  [
+   "Adlam2005semantic",
+   "Rogers2003colour"
+  ],
+  [
+   "Barense2005feature",
+   "Barense2005functional"
+  ],
+  [
+   "Barense2005feature",
+   "Hocking2003fusiform"
+  ],
+  [
+   "Barense2005feature",
+   "Rogers2005fusiform"
+  ],
+  [
+   "Rogers2005basiclevel",
+   "Rogers2002connectionist"
+  ],
+  [
+   "Rogers2005basiclevel",
+   "Rogers2003object"
+  ],
+  [
+   "Rogers2005basiclevel",
+   "Rogers1999recurrent"
+  ],
+  [
+   "Rogers2005basiclevel",
+   "Hornberger2004judgments"
+  ],
+  [
+   "Barense2005functional",
+   "Rogers2002connectionist"
+  ],
+  [
+   "Rogers2005parallel",
+   "Rogers2004semantic"
+  ],
+  [
+   "Rogers2005parallel",
+   "Rogers2000theories"
+  ],
+  [
+   "Rogers2005parallel",
+   "McClelland2003parallel"
+  ],
+  [
+   "Rogers2005parallel",
+   "Rogers2002goal"
+  ],
+  [
+   "Rogers2005fusiform",
+   "Hocking2003fusiform"
+  ],
+  [
+   "Rogers2005fusiform",
+   "Rogers1998arousal"
+  ],
+  [
+   "Rogers2004curves",
+   "BulmanFleming1997mouse"
+  ],
+  [
+   "Rogers2004structure",
+   "Rogers2002connectionist"
+  ],
+  [
+   "Rogers2004structure",
+   "Rogers2004semantic"
+  ],
+  [
+   "Rogers2004structure",
+   "McClelland2003parallel"
+  ],
+  [
+   "Rogers2004structure",
+   "Rogers1999recurrent"
+  ],
+  [
+   "Rogers2004structure",
+   "Rogers2000parallel"
+  ],
+  [
+   "Rogers2004semantic",
+   "McClelland2003parallel"
+  ],
+  [
+   "Rogers2004semantic",
+   "Rogers2002connectionist"
+  ],
+  [
+   "Rogers2004semantic",
+   "Rogers2000theories"
+  ],
+  [
+   "Rogers2004natural",
+   "Rogers2003object"
+  ],
+  [
+   "Rogers2004natural",
+   "Rogers2003colour"
+  ],
+  [
+   "Rogers2004natural",
+   "Rogers2003there"
+  ],
+  [
+   "Rogers2004natural",
+   "Rogers2002recognition"
+  ],
+  [
+   "Rogers2004natural",
+   "Rogers2001modeling"
+  ],
+  [
+   "Bozeat2003duck",
+   "Rogers2003object"
+  ],
+  [
+   "Bozeat2003duck",
+   "Rogers2003colour"
+  ],
+  [
+   "Bozeat2003duck",
+   "Rogers1999recurrent"
+  ],
+  [
+   "Rogers2003object",
+   "Rogers2001modeling"
+  ],
+  [
+   "Rogers2003object",
+   "Rogers2003colour"
+  ],
+  [
+   "Rogers2003object",
+   "Rogers2003there"
+  ],
+  [
+   "Rogers2003object",
+   "Rogers2002recognition"
+  ],
+  [
+   "Rogers2003there",
+   "Hornberger2004judgments"
+  ],
+  [
+   "Rogers2002goal",
+   "Rogers2000theories"
+  ],
+  [
+   "Rogers2002connectionist",
+   "Rogers2000parallel"
+  ],
+  [
+   "Rogers2002connectionist",
+   "Rogers2000theories"
+  ],
+  [
+   "Rogers2002connectionist",
+   "Rogers1999recurrent"
+  ],
+  [
+   "Rogers1998arousal",
+   "BulmanFleming1997mouse"
+  ],
+  [
+   "Rogers1998arousal",
+   "Hocking2003fusiform"
+  ],
+  [
+   "BulmanFleming1997mouse",
+   "Hocking2003fusiform"
+  ],
+  [
+   "Hauk2005early",
+   "Rogers2002recognition"
+  ],
+  [
+   "Hauk2005early",
+   "Rogers2001modeling"
+  ],
+  [
+   "Rogers2002recognition",
+   "Rogers2001modeling"
+  ]
+ ]
+}

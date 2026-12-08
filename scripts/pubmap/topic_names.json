@@ -1,0 +1,11 @@
+[
+ {"name": "Semantic cognition: theory and models", "anchors": ["Rogers2024human", "Rogers2008ofsemantic", "Rogers2000theories"]},
+ {"name": "Semantic impairment: dementia and aphasia", "anchors": ["Patterson2006cognition", "Jefferies2010cognition", "Rogers2015disorders"]},
+ {"name": "Language models, agents and beliefs", "anchors": ["Chuang2024beyond", "Chuang2023wisdom", "Chuang2025probing"]},
+ {"name": "Category and semi-supervised learning", "anchors": ["Zhu2007humans", "Gibson2015causes", "Zhu2010cognitive"]},
+ {"name": "Vision, drawings and deep networks", "anchors": ["Mukherjee2025using", "Jensen2024unfolding", "Rogers2003simple"]},
+ {"name": "Colour concepts and mental representation", "anchors": ["Mukherjee2026colorconcept", "Zimnicki2025triadic", "Mukherjee2021mapping"]},
+ {"name": "Distributed codes in brain imaging", "anchors": ["Cox2021finding", "Li2025iterated", "Rao2013sparse"]},
+ {"name": "Animals, objects and the fusiform", "anchors": ["Hocking2003fusiform", "Rogers2005fusiform", "Barense2005feature"]},
+ {"name": "Auditory perception and efficient coding", "anchors": ["Stilp2010rapid", "Stilp2009efficient", "Stilp2008rapid"]}
+]

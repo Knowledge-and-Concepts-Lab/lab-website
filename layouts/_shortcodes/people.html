@@ -38,7 +38,7 @@
     <tbody>
       {{ range $d.alumni }}
         <tr>
-          <td>{{ with .url }}<a href="{{ . }}">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}</td>
+          <td><span class="who">{{ partial "avatar.html" . }}<span>{{ with .url }}<a href="{{ . }}">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}</span></span></td>
           <td>{{ .role }}{{ with .year }}, {{ . }}{{ end }}</td>
           <td>{{ with .now_url }}<a href="{{ . }}">{{ end }}{{ .now }}{{ with .now_url }}</a>{{ end }}</td>
         </tr>
@@ -54,7 +54,7 @@
       <tbody>
         {{ range . }}
           <tr>
-            <td>{{ with .url }}<a href="{{ . }}">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}</td>
+            <td><span class="who">{{ partial "avatar.html" . }}<span>{{ with .url }}<a href="{{ . }}">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}</span></span></td>
             <td>{{ .home }}{{ with .year }}, {{ . }}{{ end }}{{ with .supervisor }}<br><span class="muted">Primary supervisor: {{ . }}</span>{{ end }}</td>
             <td>{{ with .now_url }}<a href="{{ . }}">{{ end }}{{ .now }}{{ with .now_url }}</a>{{ end }}</td>
           </tr>
@@ -67,7 +67,7 @@
 <section class="people-group">
   <h2 id="former-members">Former research assistants, staff and visitors</h2>
   <ul class="former">
-    {{ range $d.former }}<li>{{ .name }}{{ with .role }} <span class="muted">({{ . }})</span>{{ end }}{{ with .now }}, now {{ . }}{{ end }}</li>{{ end }}
+    {{ range $d.former }}<li class="who">{{ partial "avatar.html" . }}<span>{{ .name }}{{ with .role }} <span class="muted">({{ . }})</span>{{ end }}{{ with .now }}, now {{ . }}{{ end }}</span></li>{{ end }}
   </ul>
   <p class="muted">Are you a former member of the lab? <a href="mailto:{{ site.Params.email }}">Get in touch</a> and let us know what you're up to.</p>
 </section>

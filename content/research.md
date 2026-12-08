@@ -5,7 +5,7 @@ lede: Building a computational account of human semantic cognition, and testing 
 
 ## Consider the predicament…
 
-…of a young infant recently arrived in the world and trying to make sense of it. She has some resources at her
+{{< inset src="images/brain.jpg" alt="Illustration of a human brain in pale, softly lit colours" width="190" >}}…of a young infant recently arrived in the world and trying to make sense of it. She has some resources at her
 disposal: sensory information about her environment, the ability to act on it, and in most cases a surrounding
 linguistic environment, family and culture that can help to teach her what she needs to know. Nevertheless the task
 is daunting. Suppose on one occasion that daddy gestures out the window and says "Look, a bunny!" To what is he

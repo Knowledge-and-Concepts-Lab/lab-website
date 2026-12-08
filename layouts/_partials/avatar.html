@@ -1,0 +1,12 @@
+{{- /*
+  Small round photo shown before a person's name in lists (People alumni and former members, Network).
+  Call with a person from data/people.yaml or data/network.yaml: uses its "photo" (a file in
+  assets/images/people/), or shows the person's initial in a circle when there is no photo.
+*/ -}}
+{{- $img := "" -}}
+{{- with .photo }}{{ with resources.Get (printf "images/people/%s" .) }}{{ $img = .Fill "96x96 Center webp q80" }}{{ end }}{{ end -}}
+{{- if $img -}}
+<img class="avatar" src="{{ $img.RelPermalink }}" width="48" height="48" alt="" loading="lazy">
+{{- else -}}
+<span class="avatar avatar-blank" aria-hidden="true">{{ substr .name 0 1 }}</span>
+{{- end -}}

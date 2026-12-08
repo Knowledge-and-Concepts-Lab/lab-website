@@ -17,6 +17,14 @@ and affiliate labs, and is the starting point for shared projects, code and data
 
 {{< network >}}
 
+## Mentors
+
+{{< network "mentors" >}}
+
+## Prior collaborators
+
+{{< network "prior" >}}
+
 ## Training programs
 
 The lab has been closely involved in several cross-disciplinary training programs at UW–Madison, including the LUCID
