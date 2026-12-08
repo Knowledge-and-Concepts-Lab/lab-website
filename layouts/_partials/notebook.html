@@ -1,0 +1,87 @@
+{{- /*
+  Renders a Jupyter notebook stored in the page bundle (front matter: notebook) as HTML, preceded by a box
+  of links: Open in Colab (only when site.Params.colab is true), download links for the notebook, the
+  in-class exercise version (front matter: exercise) and any other files (front matter: downloads).
+  Figures saved in the notebook are written out as PNG files next to the page.
+*/ -}}
+{{- $p := . -}}
+{{- with .Params.notebook -}}
+{{- $nbres := $p.Resources.Get . -}}
+{{- if not $nbres }}{{ errorf "notebook %q not found in %s" . $p.File.Path }}{{ end -}}
+{{- $dir := replace $p.File.Dir "\\" "/" -}}
+{{- $colab := printf "https://colab.research.google.com/github/%s/content/%s" site.Params.notebookRepo $dir -}}
+
+<aside class="nb-actions">
+  <p class="nb-actions-head">Run it yourself</p>
+  <ul>
+    {{- if site.Params.colab }}
+    <li><a class="btn" href="{{ $colab }}{{ $nbres.Name }}">Open in Colab</a></li>
+    {{- end }}
+    <li><a href="{{ $nbres.RelPermalink }}" download>Download this notebook</a> (.ipynb)</li>
+    {{- with $p.Params.exercise }}{{ with $p.Resources.Get . }}
+    <li><strong>Try it yourself:</strong> <a href="{{ .RelPermalink }}" download>in-class version</a> with the explanations but the code left for you to write{{ if site.Params.colab }} (<a href="{{ $colab }}{{ .Name }}">open in Colab</a>){{ end }}</li>
+    {{- end }}{{ end }}
+    {{- range $d := $p.Params.downloads }}{{ with $p.Resources.Get $d.file }}
+    <li><a href="{{ .RelPermalink }}" download>{{ .Name }}</a>{{ with $d.label }}: {{ . }}{{ end }}</li>
+    {{- end }}{{ end }}
+  </ul>
+</aside>
+
+{{- $nb := $nbres.Content | transform.Unmarshal -}}
+<div class="notebook prose">
+{{- range $ci, $cell := $nb.cells -}}
+  {{- $src := $cell.source -}}
+  {{- if reflect.IsSlice $src }}{{ $src = delimit $src "" }}{{ end -}}
+  {{- if eq $cell.cell_type "markdown" -}}
+    {{- /* The page title replaces the notebook's own title line. */ -}}
+    {{- if eq $ci 0 }}{{ $src = replaceRE `^\s*#[^\n]*\n?` "" $src }}{{ end -}}
+    {{- if trim $src " \n\r\t" -}}
+      {{- $h := $p.RenderString (dict "display" "block") $src -}}
+      {{- range slice "5" "4" "3" "2" "1" -}}
+        {{- $h = replace $h (printf "<h%s" .) (printf "<h%d" (add (int .) 1)) -}}
+        {{- $h = replace $h (printf "</h%s>" .) (printf "</h%d>" (add (int .) 1)) -}}
+      {{- end }}
+  <div class="nb-md">{{ $h | safeHTML }}</div>
+    {{- end -}}
+  {{- else if eq $cell.cell_type "code" -}}
+    {{- if trim $src " \n\r\t" }}
+  <div class="nb-in">{{ transform.Highlight $src "python" "style=github" }}</div>
+    {{- end -}}
+    {{- range $oi, $o := $cell.outputs -}}
+      {{- $text := "" -}}
+      {{- $img := "" -}}
+      {{- if eq $o.output_type "stream" -}}
+        {{- $text = $o.text -}}
+      {{- else if in (slice "execute_result" "display_data") $o.output_type -}}
+        {{- with index $o.data "image/png" -}}
+          {{- $b := . }}{{ if reflect.IsSlice $b }}{{ $b = delimit $b "" }}{{ end -}}
+          {{- $name := printf "%sfig-%d-%d.png" (strings.TrimPrefix "/" $p.RelPermalink) $ci $oi -}}
+          {{- $img = resources.FromString $name (base64Decode (replace $b "\n" "")) -}}
+        {{- else -}}
+          {{- with index $o.data "text/plain" }}{{ $text = . }}{{ end -}}
+        {{- end -}}
+      {{- end -}}
+      {{- if reflect.IsSlice $text }}{{ $text = delimit $text "" }}{{ end -}}
+      {{- if $img }}
+  <figure class="nb-fig"><img src="{{ $img.RelPermalink }}" alt="Output of the code above" loading="lazy"></figure>
+      {{- else if $text -}}
+        {{- /* Tidy terminal output: drop colour codes and backspaces, keep only the last state of progress-bar lines. */ -}}
+        {{- $text = replace $text "\r\n" "\n" -}}
+        {{- $text = replaceRE "\x1b\\[[0-9;]*[A-Za-z]" "" $text -}}
+        {{- $text = replaceRE "[\x08]" "" $text -}}
+        {{- $text = replaceRE "(?m)^[^\n]*\r" "" $text -}}
+        {{- $text = trim $text "\n" -}}
+        {{- /* Skip bare object reprs such as <matplotlib.image.AxesImage at 0x7f...>. */ -}}
+        {{- if not (findRE `^(\[?<[^\n]* at 0x[0-9a-f]+>\]?|Text\([^\n]*\))$` $text) -}}
+          {{- $lines := split $text "\n" -}}
+          {{- if gt (len $lines) 30 -}}
+            {{- $text = printf "%s\n… (%d lines omitted) …\n%s" (delimit (first 12 $lines) "\n") (sub (len $lines) 18) (delimit (last 6 $lines) "\n") -}}
+          {{- end }}
+  <pre class="nb-out">{{ $text }}</pre>
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end }}
+</div>
+{{- end -}}

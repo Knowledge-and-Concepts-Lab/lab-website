@@ -21,7 +21,7 @@
     {{ with .Pages.ByWeight }}
       <h2>{{ if $series }}Tutorials in this series{{ else }}In this section{{ end }}</h2>
       {{ if $series }}<ol class="resource-list series-list">{{ else }}<ul class="resource-list">{{ end }}
-        {{ range . }}<li><a class="resource-name" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ if and .Params.legacy (not $series) }} <span class="tag">legacy</span>{{ end }}</li>{{ end }}
+        {{ range . }}<li><a class="resource-name" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ if and .Params.legacy (not $series) }} <span class="tag">legacy</span>{{ end }}</li>{{ end }}
       {{ if $series }}</ol>{{ else }}</ul>{{ end }}
       {{ if $series }}<p class="crumb"><a href="{{ "resources/" | relURL }}">← All resources</a></p>{{ end }}
     {{ end }}

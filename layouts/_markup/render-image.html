@@ -1,0 +1,12 @@
+{{- /* Markdown images. Pictures embedded as data URIs (as Jupyter notebooks store them) are written out as files. */ -}}
+{{- $u := .Destination -}}
+{{- $src := $u -}}
+{{- with findRESubmatch `^data:image/(png|jpeg|gif|webp);base64,(.+)$` $u 1 -}}
+  {{- $m := index . 0 -}}
+  {{- $ext := cond (eq (index $m 1) "jpeg") "jpg" (index $m 1) -}}
+  {{- $name := printf "%simage-%s.%s" (strings.TrimPrefix "/" $.PageInner.RelPermalink) (md5 (index $m 2)) $ext -}}
+  {{- $src = (resources.FromString $name (base64Decode (index $m 2))).RelPermalink -}}
+{{- else -}}
+  {{- with $.PageInner.Resources.Get $u }}{{ $src = .RelPermalink }}{{ end -}}
+{{- end -}}
+<img src="{{ $src }}" alt="{{ .PlainText }}"{{ with .Title }} title="{{ . }}"{{ end }} loading="lazy">

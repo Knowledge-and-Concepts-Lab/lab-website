@@ -10,6 +10,10 @@ enableRobotsTXT = true
   email = "timothy.rogers@ucl.ac.uk"
   github = "https://github.com/Knowledge-and-Concepts-Lab"
   address = ["Institute of Cognitive Neuroscience", "University College London", "17 Queen Square", "London WC1N 3AZ", "United Kingdom"]
+  # "Open in Colab" buttons on the TensorFlow tutorials. Colab opens notebooks from GitHub, so turn this on
+  # only once the lab-website repository is public (at launch).
+  colab = false
+  notebookRepo = "Knowledge-and-Concepts-Lab/lab-website/blob/main"
 
 [menus]
   [[menus.main]]

@@ -8,6 +8,7 @@
   {{ partial "legacy-note.html" . }}
   {{ partial "series-nav.html" (dict "page" . "where" "top") }}
   <div class="prose">{{ .Content }}</div>
+  {{ partial "notebook.html" . }}
   {{ partial "series-nav.html" (dict "page" . "where" "bottom") }}
   {{ if .Params.migrated }}<p class="crumb"><a href="{{ "resources/" | relURL }}">← All resources</a></p>{{ end }}
 </article>

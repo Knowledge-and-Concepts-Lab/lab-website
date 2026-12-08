@@ -8,7 +8,7 @@
       <p class="series-title">Part of <a href="{{ .RelPermalink }}">{{ .Title }}</a></p>
       <ol>
         {{ range $pages }}
-          <li>{{ if eq .RelPermalink $cur.RelPermalink }}<strong aria-current="page">{{ .Title }}</strong>{{ else }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</li>
+          <li>{{ if eq .RelPermalink $cur.RelPermalink }}<strong aria-current="page">{{ .LinkTitle }}</strong>{{ else }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}</li>
         {{ end }}
       </ol>
     </nav>
@@ -20,8 +20,8 @@
       {{ else if not $next }}{{ $next = . }}{{ end }}
     {{ end }}
     <nav class="series-pager">
-      {{ with $prev }}<a class="prev" href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ else }}<span></span>{{ end }}
-      {{ with $next }}<a class="next" href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}
+      {{ with $prev }}<a class="prev" href="{{ .RelPermalink }}">← {{ .LinkTitle }}</a>{{ else }}<span></span>{{ end }}
+      {{ with $next }}<a class="next" href="{{ .RelPermalink }}">{{ .LinkTitle }} →</a>{{ end }}
     </nav>
   {{ end }}
 {{ end }}{{ end }}

@@ -172,6 +172,17 @@ h3 { font-size: 1.15rem; margin: 0 0 .4rem; }
 .series-list li { list-style: decimal; }
 .series-pager { max-width: 48rem; display: flex; justify-content: space-between; gap: 1rem; margin: 2rem 0 1rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .95rem; }
 .series-pager .next { margin-left: auto; text-align: right; }
+/* Jupyter notebooks rendered by _partials/notebook.html */
+.nb-actions { max-width: 48rem; box-sizing: border-box; background: var(--sage-soft); border-radius: var(--radius); padding: .8rem 1.1rem; margin: 1.4rem 0 2rem; font-size: .92rem; }
+.nb-actions-head { margin: 0 0 .3rem; font-weight: 600; }
+.nb-actions ul { margin: 0; padding-left: 1.2rem; }
+.nb-actions li { margin: .25rem 0; }
+.nb-actions .btn { display: inline-block; background: var(--sage); color: #fff; text-decoration: none; padding: .3rem .8rem; border-radius: 6px; font-weight: 600; }
+.notebook .nb-in pre { border-left: 3px solid var(--violet); margin: 1rem 0 .4rem; }
+.notebook pre.nb-out { background: var(--surface); border-style: dashed; color: var(--ink-soft); font-size: .8rem; margin: .4rem 0 1rem; max-height: 28rem; overflow: auto; }
+.notebook .nb-fig { margin: .4rem 0 1.2rem; }
+.notebook .nb-fig img { max-width: 100%; height: auto; }
+.notebook .nb-md img { max-width: 100%; height: auto; }
 .funding-head { margin: 1.4rem 0 .2rem; font-size: 1.05rem; }
 
 /* Footer */

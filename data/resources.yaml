@@ -41,8 +41,11 @@ tutorials:
     description: >-
       A six-part series: installing LENS, building feed-forward, simple recurrent and fully recurrent networks,
       and looking at model data with R (with an R cheat sheet).
-  - name: Building a classic feed-forward model in Keras/TensorFlow
-    url: /resources/keras-feed-forward/
+  - name: Neural network models in TensorFlow
+    url: /resources/tensorflow/
+    description: >-
+      A four-part series of Python notebooks: the Rumelhart feed-forward network, simple recurrent networks,
+      continuous-time recurrence and deep convolutional networks, each with a try-it-yourself version.
   - name: Visualising the delta rule
     url: /delta-rule/
     description: An Excel workbook that plots error surfaces for a three-unit network, to show gradient descent in error.
