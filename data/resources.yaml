@@ -1,10 +1,18 @@
 software:
+  - name: DEBATE benchmark explorer
+    url: https://debate-llm-benchmark.vercel.app/
+    description: >-
+      Interactive explorer for the DEBATE benchmark: a model leaderboard, plus browsers for the human and
+      LLM-generated conversations, participant personas and discussion topics.
   - name: tripletTools
     url: https://github.com/Knowledge-and-Concepts-Lab/tripletTools
     description: R functions for analysing triplet (triadic comparison) similarity judgements.
   - name: Triplet experiment template
     url: https://github.com/Knowledge-and-Concepts-Lab/triplet_experiment_template
-    description: A jsPsych template for triplet judgement tasks with random sampling, as used in the lab.
+    description: >-
+      A jsPsych template for running triplet judgement experiments online with random sampling, as used in the lab,
+      with a [step-by-step guide](https://knowledge-and-concepts-lab.github.io/triplet_experiment_template/) to setting
+      up and running your own study.
   - name: Triplet experiment with validation and feedback
     url: https://github.com/Knowledge-and-Concepts-Lab/triplet_experiment_wpm
     description: An example triadic judgement experiment with validation triplets and trial feedback that saves data to OSF with DataPipe.
@@ -76,3 +84,18 @@ learning:
   - name: CHILDES
     url: https://childes.talkbank.org/
     description: Child language data exchange.
+
+data:
+  - name: "DEBATE: opinion dynamics in human and LLM-agent discussions"
+    url: https://huggingface.co/datasets/seantw/DEBATE_LLM
+    description: >-
+      Human discussions on 107 topics from 2,788 participants in four-person groups: public posts, paired chats, and
+      private opinions before and after each discussion, with matched LLM-agent simulations and evaluation splits.
+      Accompanies [Chuang et al.](https://arxiv.org/abs/2510.25110), NeurIPS 2026 (Evaluations & Datasets track).
+      Hosted on Hugging Face, for non-commercial research use.
+  - name: "Long-term memory for famous faces, places and common objects (fMRI)"
+    url: https://openneuro.org/datasets/ds001497/versions/1.0.2
+    description: >-
+      fMRI data from the stimulus judgement task of [Lewis-Peacock & Postle (2008)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2699183/),
+      *Journal of Neuroscience*, reanalysed and organised in BIDS format by Chris Cox and Tim Rogers with the original
+      authors' permission. Hosted on OpenNeuro (DOI [10.18112/openneuro.ds001497.v1.0.2](https://doi.org/10.18112/openneuro.ds001497.v1.0.2)).

@@ -79,7 +79,7 @@ cosupervised:
 
 former:
   - { name: Claire Peplinski, role: research assistant }
-  - { name: Zach Studdiford, role: research assistant }
+  - { name: Zach Studdiford, role: undergraduate RA, bib: "Studdiford, Z.", now: "graduate student, UC San Diego" }
   - { name: Declan Campbell, role: undergraduate RA, now: "PhD student, Princeton University" }
   - { name: Qihong Lu, role: undergraduate RA, now: "PhD, Princeton University" }
   - { name: Laura Battaglia, role: undergraduate RA, now: "PhD student, University of Manchester" }

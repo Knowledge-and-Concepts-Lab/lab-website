@@ -1,0 +1,40 @@
+{{- /*
+  Jump links to a long page's sections, pinned under the site header while scrolling.
+  Called with a page: shows its h2 headings, if the page has "sectionNav: true" in its front matter.
+  Called with (dict "items" (slice (dict "id" "x" "title" "X") ...)): shows those, for pages whose
+  sections come from a shortcode (such as the People page).
+*/ -}}
+{{- $items := slice -}}
+{{- if reflect.IsMap . -}}
+  {{- $items = .items -}}
+{{- else if .Params.sectionNav -}}
+  {{- range .Fragments.Headings -}}
+    {{- if and .ID (eq .Level 2) }}{{ $items = $items | append (dict "id" .ID "title" (.Title | plainify)) }}{{ end -}}
+    {{- range .Headings }}{{ if and .ID (eq .Level 2) }}{{ $items = $items | append (dict "id" .ID "title" (.Title | plainify)) }}{{ end }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- with $items }}
+<nav class="section-nav" aria-label="On this page">
+  <ul class="chips">
+    {{- range . }}
+    <li><a class="chip" href="#{{ .id }}">{{ .title }}</a></li>
+    {{- end }}
+  </ul>
+</nav>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var links = document.querySelectorAll('.section-nav a');
+  var map = {};
+  links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+  var heads = Object.keys(map).map(function (id) { return document.getElementById(id); }).filter(Boolean);
+  function update() {
+    var current = heads[0];
+    heads.forEach(function (h) { if (h.getBoundingClientRect().top < 160) current = h; });
+    links.forEach(function (a) { a.removeAttribute('aria-current'); });
+    if (current) map[current.id].setAttribute('aria-current', 'true');
+  }
+  window.addEventListener('scroll', update, { passive: true });
+  update();
+});
+</script>
+{{- end -}}

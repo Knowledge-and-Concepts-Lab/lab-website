@@ -5,6 +5,7 @@
     <h1>{{ .Title }}</h1>
     {{ with .Params.lede }}<p class="lede">{{ . | markdownify }}</p>{{ end }}
   </header>
+  {{ partial "section-nav.html" . }}
   {{ partial "legacy-note.html" . }}
   {{ partial "series-nav.html" (dict "page" . "where" "top") }}
   <div class="prose">{{ .Content }}</div>

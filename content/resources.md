@@ -1,6 +1,7 @@
 ---
 title: Resources
 lede: Software, tutorials and data from the lab, free for anyone to use.
+sectionNav: true
 ---
 
 ## Software
@@ -12,8 +13,9 @@ Highlights:
 
 ## Data
 
-Datasets will be listed here with permanent DOIs as they are deposited (for example on [OSF](https://osf.io) or
-[Zenodo](https://zenodo.org)).
+Datasets from the lab's projects, free for research use under the licence given with each.
+
+{{< resource-list "data" >}}
 
 ## Tutorials
 

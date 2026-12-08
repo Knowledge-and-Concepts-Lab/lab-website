@@ -126,6 +126,13 @@ h3 { font-size: 1.15rem; margin: 0 0 .4rem; }
 .chip span { color: var(--muted); margin-left: .2rem; }
 .chip[aria-pressed="true"] { background: var(--violet); color: #fff; border-color: var(--violet); }
 .chip[aria-pressed="true"] span { color: #ddd8f0; }
+/* Jump links at the top of long pages (_partials/section-nav.html) */
+.section-nav { position: sticky; top: 4.25rem; z-index: 2; background: var(--bg); padding: .7rem 0; margin: 0 0 .5rem; border-bottom: 1px solid var(--line); }
+.section-nav .chips { list-style: none; margin: 0; padding: 0; }
+.section-nav a.chip { display: inline-block; text-decoration: none; }
+.section-nav a.chip:hover { border-color: var(--violet); color: var(--violet); }
+.section-nav a.chip[aria-current] { background: var(--violet); color: #fff; border-color: var(--violet); }
+.prose h2[id], .prose h3[id] { scroll-margin-top: 8.5rem; }
 .pub-note { font-size: .8rem; color: var(--muted); margin: .5rem 0 0; }
 .pub-year-head { font-size: 1.25rem; color: var(--violet); margin: 2rem 0 .2rem; }
 .pub-list.compact .pub { padding: .55rem 0; font-size: .92rem; }

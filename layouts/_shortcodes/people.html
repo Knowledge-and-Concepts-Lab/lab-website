@@ -1,7 +1,13 @@
 {{ $d := hugo.Data.people }}
+{{ $nav := slice }}
+{{ range $d.groups }}{{ $nav = $nav | append (dict "id" (anchorize .title) "title" .title) }}{{ end }}
+{{ $nav = $nav | append (dict "id" "alumni" "title" "Alumni") }}
+{{ with $d.cosupervised }}{{ $nav = $nav | append (dict "id" "co-supervised" "title" "Co-supervised") }}{{ end }}
+{{ $nav = $nav | append (dict "id" "former-members" "title" "Former members") }}
+{{ partial "section-nav.html" (dict "items" $nav) }}
 {{ range $d.groups }}
   <section class="people-group">
-    <h2>{{ .title }}</h2>
+    <h2 id="{{ anchorize .title }}">{{ .title }}</h2>
     <div class="people-grid">
       {{ range .members }}
         <article class="person">
@@ -26,7 +32,7 @@
 {{ end }}
 
 <section class="people-group">
-  <h2>Alumni</h2>
+  <h2 id="alumni">Alumni</h2>
   <table class="alumni">
     <thead><tr><th scope="col">Name</th><th scope="col">With the lab</th><th scope="col">Next</th></tr></thead>
     <tbody>
@@ -41,7 +47,7 @@
   </table>
 
   {{ with $d.cosupervised }}
-    <h3 class="people-subhead">Co-supervised</h3>
+    <h3 class="people-subhead" id="co-supervised">Co-supervised</h3>
     <p class="muted">PhD graduates who worked closely with the lab while their primary supervisor was in another department or institution.</p>
     <table class="alumni">
       <thead><tr><th scope="col">Name</th><th scope="col">PhD</th><th scope="col">Next</th></tr></thead>
@@ -59,7 +65,7 @@
 </section>
 
 <section class="people-group">
-  <h2>Former research assistants, staff and visitors</h2>
+  <h2 id="former-members">Former research assistants, staff and visitors</h2>
   <ul class="former">
     {{ range $d.former }}<li>{{ .name }}{{ with .role }} <span class="muted">({{ . }})</span>{{ end }}{{ with .now }}, now {{ . }}{{ end }}</li>{{ end }}
   </ul>

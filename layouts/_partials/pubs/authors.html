@@ -3,6 +3,7 @@
 {{ range hugo.Data.people.groups }}{{ range .members }}{{ with .bib }}{{ $lab = $lab | append . }}{{ end }}{{ end }}{{ end }}
 {{ range hugo.Data.people.alumni }}{{ with .bib }}{{ $lab = $lab | append . }}{{ end }}{{ end }}
 {{ range hugo.Data.people.cosupervised }}{{ with .bib }}{{ $lab = $lab | append . }}{{ end }}{{ end }}
+{{ range hugo.Data.people.former }}{{ with .bib }}{{ $lab = $lab | append . }}{{ end }}{{ end }}
 {{ $fmt := slice }}
 {{ range split . " and " }}
   {{ $n := strings.TrimSpace . }}
